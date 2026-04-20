@@ -1,0 +1,6 @@
+openai
+python-docx
+streamlit
+plotly
+pandas
+python-dotenv

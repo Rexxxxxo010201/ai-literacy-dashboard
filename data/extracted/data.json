@@ -1,0 +1,2943 @@
+[
+  {
+    "student_id": "S1",
+    "session_id": "S1 Interview Transcript",
+    "literacy_start": "basic",
+    "literacy_start_reasoning": "The student said their AI literacy at the start of the semester was limited, basic, and focused on surface-level general queries and brainstorming rather than deeper use.",
+    "literacy_end": "advanced",
+    "literacy_end_reasoning": "By the end, the student described using AI critically and ethically, tailoring prompts, cross-checking outputs, citing AI properly, and using it for summarising, research, and structured academic work.",
+    "overall_sentiment": "positive",
+    "overall_sentiment_reasoning": "The overall arc is strongly positive, with repeated claims that AI was useful, efficient, helpful for assignments, and a valuable skill for future courses and work despite some cautions.",
+    "prior_ai_context": "personal_only",
+    "prior_ai_context_reasoning": "Before the course the student used ChatGPT for general queries, brainstorming, and personal/fact-checking questions, with no workplace use mentioned.",
+    "student_background": "unknown",
+    "student_background_reasoning": "There is no clear signal that the student is domestic or international, and no country, language, or cultural background is explicitly stated.",
+    "preferred_tool": "ChatGPT_free",
+    "tutor_role": "positively_credited",
+    "tutor_role_reasoning": "The student said the course template and guidance gave a very good understanding of how to cite generated content, indicating helpful tutor-provided support.",
+    "template_helpful": "yes",
+    "template_helpful_reasoning": "The student explicitly said the weekly template was really useful for understanding how to cite AI use and structure the required disclosure.",
+    "group_vs_individual_difference": "more_in_individual",
+    "tools_used": [
+      "ChatGPT_free",
+      "ChatGPT_plus",
+      "Copilot"
+    ],
+    "prior_use_cases": [
+      "personal_queries",
+      "other"
+    ],
+    "academic_use_cases": [
+      "brainstorming",
+      "grammar_polish",
+      "summarising",
+      "research",
+      "reference_finding",
+      "idea_validation",
+      "weekly_tasks",
+      "individual_assignment",
+      "group_assignment"
+    ],
+    "human_in_loop_mentioned": true,
+    "cultural_shift_mentioned": true,
+    "avoided_ai_in_course": false,
+    "avoided_ai_in_course_reasoning": "The student did use AI in the course, but described it as secondary and cautious rather than intentionally avoiding it.",
+    "prompt_engineering_mentioned": true,
+    "cross_tool_verification": true,
+    "ai_replaces_thinking_concern": true,
+    "language_support_user": false,
+    "ai_for_language_not_ideas": false,
+    "themes": {
+      "q3_strengths": [
+        {
+          "raw": "making everything really efficient",
+          "coded": "efficiency",
+          "novel": false
+        },
+        {
+          "raw": "enhances whatever you put in",
+          "coded": "output_enhancement",
+          "novel": true
+        },
+        {
+          "raw": "much more opinionated and stronger in analysis",
+          "coded": "stronger_analysis",
+          "novel": false
+        },
+        {
+          "raw": "had things more up to date",
+          "coded": "more_current_information",
+          "novel": false
+        },
+        {
+          "raw": "making my content much more structured",
+          "coded": "structuring_content",
+          "novel": false
+        },
+        {
+          "raw": "make it into summaries and make it into tables",
+          "coded": "summarisation_and_tabulation",
+          "novel": false
+        },
+        {
+          "raw": "it did potentially make my work much more enhanced and efficient",
+          "coded": "enhanced_efficiency",
+          "novel": false
+        },
+        {
+          "raw": "very relevant content instead of us having to go through the whole 60 page document",
+          "coded": "document_summarisation",
+          "novel": false
+        },
+        {
+          "raw": "really efficiently producing or better output of what you initially put in",
+          "coded": "better_output_generation",
+          "novel": false
+        },
+        {
+          "raw": "more coherent and concise",
+          "coded": "coherence_and_conciseness",
+          "novel": false
+        }
+      ],
+      "q4_limitations": [
+        {
+          "raw": "not a lot of updated information",
+          "coded": "outdated_information",
+          "novel": false
+        },
+        {
+          "raw": "occasional inaccuracies in the outputs",
+          "coded": "output_inaccuracy",
+          "novel": false
+        },
+        {
+          "raw": "answer was quite biassed and different",
+          "coded": "biased_output",
+          "novel": false
+        },
+        {
+          "raw": "if it just lacks proper references",
+          "coded": "missing_references",
+          "novel": false
+        },
+        {
+          "raw": "kind of got away from what I was asking",
+          "coded": "off_topic_output",
+          "novel": false
+        },
+        {
+          "raw": "gives really detailed answers",
+          "coded": "overly_detailed_answers",
+          "novel": true
+        },
+        {
+          "raw": "same answers",
+          "coded": "repeated_outputs",
+          "novel": true
+        },
+        {
+          "raw": "it sort of gave us the same answers",
+          "coded": "repetitive_group_outputs",
+          "novel": true
+        },
+        {
+          "raw": "some of the answers were wrong",
+          "coded": "wrong_answers",
+          "novel": false
+        }
+      ],
+      "q6_ethics": [
+        {
+          "raw": "I was just afraid if there are ... prompt engineering they'd be providing would be ... plagiarised",
+          "coded": "plagiarised_prompting_concern",
+          "novel": false
+        },
+        {
+          "raw": "ethically use it, which I think was a really good exposure",
+          "coded": "ethical_use_exposure",
+          "novel": false
+        },
+        {
+          "raw": "always like fact checking it with my other academic resources",
+          "coded": "cross_checking_sources",
+          "novel": false
+        },
+        {
+          "raw": "I was unaware of how to actually ... show that I use generative AI",
+          "coded": "unclear_ai_citation",
+          "novel": false
+        },
+        {
+          "raw": "I will have to Fact Check and cross reference each and everything that I source",
+          "coded": "mandatory_cross_reference",
+          "novel": false
+        },
+        {
+          "raw": "I was more afraid that I would be plagiarised",
+          "coded": "plagiarism_fear",
+          "novel": false
+        },
+        {
+          "raw": "did I really have to use when Google has better resources",
+          "coded": "guilt_about_ai_use",
+          "novel": true
+        },
+        {
+          "raw": "reducing risks of bias or plagiarism in the content",
+          "coded": "bias_and_plagiarism_reduction",
+          "novel": false
+        },
+        {
+          "raw": "did not have any understanding even halfway through the course of how to incorporate it",
+          "coded": "peer_ai_understanding_gap",
+          "novel": true
+        }
+      ],
+      "q7_recommendations": [
+        {
+          "raw": "a template was really useful in using it every week for all of the reports",
+          "coded": "citation_template_support",
+          "novel": false
+        },
+        {
+          "raw": "maybe real world case studies or just articles in general on how AI can be implemented",
+          "coded": "case_studies_for_implementation",
+          "novel": false
+        },
+        {
+          "raw": "a really small like zoom session webinar that could go over it",
+          "coded": "intro_workshop_webinar",
+          "novel": false
+        },
+        {
+          "raw": "focusing on the whole like, you know, the ethical decision making thing of generative AI could improve",
+          "coded": "ethics_focused_curriculum",
+          "novel": false
+        },
+        {
+          "raw": "providing ... how AI can be implemented would be helpful",
+          "coded": "ai_implementation_examples",
+          "novel": false
+        },
+        {
+          "raw": "prompt engineering is really, really important",
+          "coded": "prompt_engineering_training",
+          "novel": false
+        },
+        {
+          "raw": "better understanding of which on so am I personally more inclined towards then",
+          "coded": "tool_comparison_learning",
+          "novel": true
+        }
+      ],
+      "preferred_tool_reason": {
+        "raw": "I found copilot to be much more quicker and just much more ... efficient",
+        "coded": "copilot_faster_and_more_efficient",
+        "novel": false
+      }
+    }
+  },
+  {
+    "student_id": "S12",
+    "session_id": "S12-S13 Interview Transcript",
+    "literacy_start": "intermediate",
+    "literacy_start_reasoning": "The student explicitly described their understanding of AI tools as intermediate and said they already used ChatGPT for translation and proofreading before the course.",
+    "literacy_end": "no_change",
+    "literacy_end_reasoning": "They repeatedly said the course did not really improve their AI understanding and that their literacy remained intermediate.",
+    "overall_sentiment": "mixed",
+    "overall_sentiment_reasoning": "The student describes useful benefits such as weekly submissions, brainstorming, and better citation awareness, but also stresses limitations, privacy concerns, laziness, and that the course did not greatly improve their AI literacy.",
+    "prior_ai_context": "both",
+    "prior_ai_context_reasoning": "They used AI personally for translation, proofreading, and message tone, and also mentioned prior workplace experience in a software company where generative AI was encouraged personally but not for company data upload.",
+    "student_background": "international",
+    "student_background_reasoning": "They referred to checking in with their grandma, proofreading English messages, and discussed prior work in a global company, with language support needs strongly suggesting an international background.",
+    "preferred_tool": "ChatGPT_plus",
+    "tutor_role": "positively_credited",
+    "tutor_role_reasoning": "They said the subject helped them understand how to cite AI and properly introduce it into academic study, indicating tutor or course guidance was useful.",
+    "template_helpful": "yes",
+    "template_helpful_reasoning": "They explicitly said the template was definitely good and the training was enough, and that it helped them with academic formatting.",
+    "group_vs_individual_difference": "more_in_individual",
+    "tools_used": [
+      "ChatGPT_plus",
+      "Copilot"
+    ],
+    "prior_use_cases": [
+      "personal_queries",
+      "translation",
+      "social_info",
+      "work_tasks"
+    ],
+    "academic_use_cases": [
+      "weekly_tasks",
+      "group_assignment",
+      "brainstorming",
+      "individual_assignment",
+      "research"
+    ],
+    "human_in_loop_mentioned": true,
+    "cultural_shift_mentioned": true,
+    "avoided_ai_in_course": false,
+    "avoided_ai_in_course_reasoning": "They did not avoid AI in the course; they used ChatGPT for weekly submissions, assignments, and brainstorming.",
+    "prompt_engineering_mentioned": true,
+    "cross_tool_verification": true,
+    "ai_replaces_thinking_concern": true,
+    "language_support_user": true,
+    "ai_for_language_not_ideas": true,
+    "themes": {
+      "q3_strengths": [
+        {
+          "raw": "help me to brainstorm me or get the overview",
+          "coded": "brainstorming_overview_support",
+          "novel": false
+        },
+        {
+          "raw": "helps me like really breaks down all the concepts",
+          "coded": "concept_breakdown_support",
+          "novel": false
+        },
+        {
+          "raw": "something that I am not very familiar with",
+          "coded": "unfamiliar_topic_support",
+          "novel": false
+        },
+        {
+          "raw": "it pretty much cover everything that I thought about",
+          "coded": "idea_coverage",
+          "novel": false
+        },
+        {
+          "raw": "it can read the screenshots that I provided to to it",
+          "coded": "screenshot_understanding",
+          "novel": true
+        }
+      ],
+      "q4_limitations": [
+        {
+          "raw": "I still need to do like like the proper like academic research",
+          "coded": "needs_academic_research",
+          "novel": false
+        },
+        {
+          "raw": "I cannot understand, I think the AI tool like helps me like really breaks down all the concepts",
+          "coded": "insufficient_depth_without_ai",
+          "novel": false
+        },
+        {
+          "raw": "I encountered the problem with creating the diagram",
+          "coded": "diagram_generation_failure",
+          "novel": true
+        },
+        {
+          "raw": "I haven't got a chance to try 'cause I tried and I failed",
+          "coded": "prompt_failure_after_attempt",
+          "novel": true
+        },
+        {
+          "raw": "I'm getting lazy by using using AI to generated tools",
+          "coded": "automation_induced_laziness",
+          "novel": true
+        },
+        {
+          "raw": "I don't know the ethic issues of using AI tools",
+          "coded": "limited_ethics_knowledge",
+          "novel": false
+        }
+      ],
+      "q6_ethics": [
+        {
+          "raw": "my charge BT knows me too much",
+          "coded": "privacy_personalization_concern",
+          "novel": true
+        },
+        {
+          "raw": "I have concerns to this problems",
+          "coded": "privacy_concern",
+          "novel": false
+        },
+        {
+          "raw": "being properly cited",
+          "coded": "citation_for_ai_use",
+          "novel": false
+        },
+        {
+          "raw": "I believe in the academic integrity",
+          "coded": "academic_integrity_commitment",
+          "novel": false
+        },
+        {
+          "raw": "we cannot really prevent it, prevent plagiarism",
+          "coded": "plagiarism_unpreventability",
+          "novel": true
+        },
+        {
+          "raw": "concern with uploading your database to to the you know the the tools",
+          "coded": "data_upload_security_risk",
+          "novel": true
+        }
+      ],
+      "q7_recommendations": [
+        {
+          "raw": "more reading materials",
+          "coded": "more_reading_materials",
+          "novel": false
+        },
+        {
+          "raw": "give us the ideas about the Advanced Research of generative AI tools",
+          "coded": "advanced_research_guidance",
+          "novel": true
+        },
+        {
+          "raw": "the academia or the teachers can provide those kind of things",
+          "coded": "teacher_provided_guidelines",
+          "novel": false
+        },
+        {
+          "raw": "more check in",
+          "coded": "more_checkins",
+          "novel": true
+        },
+        {
+          "raw": "templates and training is very important",
+          "coded": "templates_and_training",
+          "novel": false
+        },
+        {
+          "raw": "how to like write things properly, especially in academic format",
+          "coded": "academic_writing_support",
+          "novel": false
+        }
+      ],
+      "preferred_tool_reason": {
+        "raw": "I will like trust myself more",
+        "coded": "self_reliance_over_ai",
+        "novel": false
+      }
+    }
+  },
+  {
+    "student_id": "S13",
+    "session_id": "S12-S13 Interview Transcript",
+    "literacy_start": "basic",
+    "literacy_start_reasoning": "The student could describe simple uses of AI for summaries, translation, and help with homework, but the initial explanation shows limited, task-focused understanding rather than broader AI literacy.",
+    "literacy_end": "intermediate",
+    "literacy_end_reasoning": "By the end, the student demonstrates more developed skills such as comparing AI output with Google, selecting relevant points, feeding their own ideas into GPT, and using AI differently across tasks and fields, showing progression beyond basic use.",
+    "overall_sentiment": "mixed",
+    "overall_sentiment_reasoning": "The student emphasizes many benefits like better understanding, saving time, translation, and idea generation, but also repeatedly raises concerns about restrictions, reduced creativity, and needing to verify outputs, creating a genuinely mixed tone.",
+    "prior_ai_context": "personal_only",
+    "prior_ai_context_reasoning": "The transcript only shows academic and personal-style learning use of AI, with no evidence of workplace or paid professional use before the course.",
+    "student_background": "international",
+    "student_background_reasoning": "The student explicitly says, 'I am international student,' and mentions translating into Chinese, which is a clear signal of international background.",
+    "preferred_tool": "ChatGPT_free",
+    "tutor_role": "not_mentioned",
+    "template_helpful": "not_mentioned",
+    "group_vs_individual_difference": "not_mentioned",
+    "tools_used": [
+      "ChatGPT_free",
+      "Copilot"
+    ],
+    "prior_use_cases": [
+      "personal_queries"
+    ],
+    "academic_use_cases": [
+      "summarising",
+      "translation",
+      "reference_finding",
+      "brainstorming",
+      "idea_validation",
+      "weekly_tasks",
+      "individual_assignment"
+    ],
+    "human_in_loop_mentioned": true,
+    "cultural_shift_mentioned": true,
+    "avoided_ai_in_course": false,
+    "avoided_ai_in_course_reasoning": "The student describes frequent use of AI in coursework and never indicates deliberately avoiding it.",
+    "prompt_engineering_mentioned": true,
+    "cross_tool_verification": true,
+    "ai_replaces_thinking_concern": true,
+    "language_support_user": true,
+    "ai_for_language_not_ideas": false,
+    "themes": {
+      "q3_strengths": [
+        {
+          "raw": "help me to get a better understanding, to reduce my time",
+          "coded": "better_understanding_and_time_saving",
+          "novel": false
+        },
+        {
+          "raw": "help me to make a better plan",
+          "coded": "planning_support",
+          "novel": false
+        },
+        {
+          "raw": "help me to translate into my language",
+          "coded": "translation_support",
+          "novel": false
+        },
+        {
+          "raw": "find some familiar files in China",
+          "coded": "localized_source_finding",
+          "novel": true
+        },
+        {
+          "raw": "help me have a better understanding",
+          "coded": "understanding_support",
+          "novel": false
+        },
+        {
+          "raw": "different part or different topic that I didn't notice",
+          "coded": "idea_expansion",
+          "novel": false
+        },
+        {
+          "raw": "help me to increase my graph",
+          "coded": "improve_diagram_ideas",
+          "novel": true
+        },
+        {
+          "raw": "better frying for the for this assignment",
+          "coded": "assignment_refinement",
+          "novel": true
+        },
+        {
+          "raw": "more sub get some more answers",
+          "coded": "answer_generation",
+          "novel": false
+        },
+        {
+          "raw": "make me have a deeper understanding of the practical rules of AI in very various fields",
+          "coded": "cross_domain_ai_understanding",
+          "novel": true
+        }
+      ],
+      "q4_limitations": [
+        {
+          "raw": "there was a copyright restrictions",
+          "coded": "copyright_restrictions",
+          "novel": false
+        },
+        {
+          "raw": "it's becomes ... more and more restriction",
+          "coded": "increasing_content_restrictions",
+          "novel": true
+        },
+        {
+          "raw": "not so good because there will be more restrict for the Picture or diagrams",
+          "coded": "restricted_visual_outputs",
+          "novel": false
+        },
+        {
+          "raw": "I think it's getting better ... more and more restriction for the aesthetic condition",
+          "coded": "aesthetic_constraint_on_outputs",
+          "novel": true
+        },
+        {
+          "raw": "I think checking is good is good enough",
+          "coded": "insufficient_depth",
+          "novel": false
+        },
+        {
+          "raw": "I think AI should be more considerate for the its outputs",
+          "coded": "output_quality_limit",
+          "novel": false
+        },
+        {
+          "raw": "the earlier of the new, the news is better for the lettuce information",
+          "coded": "needs_recent_information",
+          "novel": true
+        },
+        {
+          "raw": "Sometimes it it work close stop my creativity",
+          "coded": "creativity_suppression",
+          "novel": false
+        }
+      ],
+      "q6_ethics": [
+        {
+          "raw": "copyright restrictions",
+          "coded": "copyright_compliance",
+          "novel": false
+        },
+        {
+          "raw": "avoid the current collusion",
+          "coded": "avoid_plagiarism",
+          "novel": false
+        },
+        {
+          "raw": "pick up the GPT 30% of the their idea and makes my own own idea",
+          "coded": "partial_ai_use_with_original_work",
+          "novel": false
+        },
+        {
+          "raw": "I will always mix them together",
+          "coded": "human_ai_combination",
+          "novel": false
+        },
+        {
+          "raw": "I was a little worried about my creativity if I lost this",
+          "coded": "creativity_dependency_concern",
+          "novel": true
+        },
+        {
+          "raw": "be more considerate for the aesthetic considerations",
+          "coded": "ethical_design_consideration",
+          "novel": true
+        }
+      ],
+      "q7_recommendations": [
+        {
+          "raw": "AI should be more considerate for the its outputs",
+          "coded": "improve_output_consideration",
+          "novel": false
+        },
+        {
+          "raw": "it will be more better if that if the generator AI told me some that is the information",
+          "coded": "provide_more_source_information",
+          "novel": true
+        },
+        {
+          "raw": "wider idea",
+          "coded": "increase_idea_breadth",
+          "novel": false
+        },
+        {
+          "raw": "more deeper thinking",
+          "coded": "improve_reasoning_depth",
+          "novel": false
+        },
+        {
+          "raw": "I think I should put the all the all my idea with the assignment tool to feed the GPT",
+          "coded": "prompt_with_student_ideas",
+          "novel": true
+        },
+        {
+          "raw": "let him become thinking like me",
+          "coded": "personalized_prompting",
+          "novel": true
+        },
+        {
+          "raw": "make me think for a long time",
+          "coded": "encourage_longer_reflection",
+          "novel": true
+        }
+      ],
+      "preferred_tool_reason": {
+        "raw": "I usually use chatter gbt and I also use corpora to sell them",
+        "coded": "uses_chatgpt_and_copilot_like_tools",
+        "novel": false
+      }
+    }
+  },
+  {
+    "student_id": "S14",
+    "session_id": "S14-S15 Interview Transcript",
+    "literacy_start": "basic",
+    "literacy_start_reasoning": "The student reported a starting level of about 3-4 out of 10 and described mostly personal/work use rather than academic use, indicating beginner-level literacy at the outset.",
+    "literacy_end": "intermediate",
+    "literacy_end_reasoning": "By the end they described improved understanding, better prompting, more filtering of outputs, and a rise from about 4/10 to 7/10, showing clear progression to an intermediate level.",
+    "overall_sentiment": "positive",
+    "overall_sentiment_reasoning": "The dominant tone is appreciative of generative AI as a useful academic and practical support tool, with concerns framed mainly as cautions rather than complaints.",
+    "prior_ai_context": "both",
+    "prior_ai_context_reasoning": "Before the course they used ChatGPT for daily-life tasks like travel tips and restaurant recommendations and for work tasks like email refinement and advice, showing both personal and professional use.",
+    "student_background": "unknown",
+    "student_background_reasoning": "The transcript does not clearly identify the student as domestic or international, and no explicit country, language, or migration signal is stated.",
+    "preferred_tool": "ChatGPT_free",
+    "tutor_role": "positively_credited",
+    "tutor_role_reasoning": "The student said the tutor provided angles, aspects, and recommendations for using generative AI in projects, which helped improve their knowledge and understanding.",
+    "template_helpful": "yes",
+    "template_helpful_reasoning": "The student explicitly said the templates really helped a lot and discussed the Week 2-style guidance as useful.",
+    "group_vs_individual_difference": "more_in_individual",
+    "tools_used": [
+      "ChatGPT_free",
+      "Copilot"
+    ],
+    "prior_use_cases": [
+      "personal_queries",
+      "work_tasks",
+      "social_info"
+    ],
+    "academic_use_cases": [
+      "brainstorming",
+      "grammar_polish",
+      "reference_finding",
+      "weekly_tasks",
+      "individual_assignment",
+      "group_assignment"
+    ],
+    "human_in_loop_mentioned": true,
+    "cultural_shift_mentioned": true,
+    "avoided_ai_in_course": false,
+    "avoided_ai_in_course_reasoning": "They did use generative AI in the course, but in a moderated way with checking and discussion rather than deliberately avoiding it.",
+    "prompt_engineering_mentioned": true,
+    "cross_tool_verification": false,
+    "ai_replaces_thinking_concern": true,
+    "language_support_user": false,
+    "ai_for_language_not_ideas": false,
+    "themes": {
+      "q3_strengths": [
+        {
+          "raw": "very strong in finding source references",
+          "coded": "source_reference_finding",
+          "novel": false
+        },
+        {
+          "raw": "very strong in refining the project or refining maybe some grammar check",
+          "coded": "grammar_and_drafting_refinement",
+          "novel": false
+        },
+        {
+          "raw": "it can also remember the previous conversation",
+          "coded": "conversation_memory_support",
+          "novel": true
+        },
+        {
+          "raw": "give me some thoughts or some ideas that I never think about",
+          "coded": "idea_expansion",
+          "novel": false
+        },
+        {
+          "raw": "more practical",
+          "coded": "practical_for_task_completion",
+          "novel": false
+        }
+      ],
+      "q4_limitations": [
+        {
+          "raw": "it may change your statement",
+          "coded": "meaning_shift_during_refinement",
+          "novel": false
+        },
+        {
+          "raw": "makes makes using different sources for one statement",
+          "coded": "source_mismatch_or_made_up_references",
+          "novel": false
+        },
+        {
+          "raw": "lead by chat GPD",
+          "coded": "overreliance_in_group_work",
+          "novel": false
+        },
+        {
+          "raw": "if you just ask a generative AI to generate some content for you",
+          "coded": "insufficient_user_understanding",
+          "novel": false
+        }
+      ],
+      "q6_ethics": [
+        {
+          "raw": "it is also very important to aware that sometimes it may change your statement",
+          "coded": "meaning_distortion_risk",
+          "novel": false
+        },
+        {
+          "raw": "always check before copy past",
+          "coded": "verify_before_reuse",
+          "novel": false
+        },
+        {
+          "raw": "it should have some understanding before using it",
+          "coded": "prior_knowledge_required",
+          "novel": false
+        },
+        {
+          "raw": "those kind of actions will be very dangerous when using generative AI",
+          "coded": "danger_of_blind_trust",
+          "novel": true
+        },
+        {
+          "raw": "don\u2019t just like, take all the points that generative AI give to me",
+          "coded": "avoid_uncritical_acceptance",
+          "novel": false
+        },
+        {
+          "raw": "tag generative AI as a reference and not just ... copy past all the contact",
+          "coded": "cite_ai_as_reference_not_copy_paste",
+          "novel": false
+        },
+        {
+          "raw": "I will still take it as a refining tool when it comes to academic work",
+          "coded": "tool_as_support_not_substitute",
+          "novel": false
+        }
+      ],
+      "q7_recommendations": [
+        {
+          "raw": "the introduction can be more clearly",
+          "coded": "clearer_intro_to_ai_use",
+          "novel": false
+        },
+        {
+          "raw": "we should tag generative AI as a reference",
+          "coded": "teach_ai_citation_practice",
+          "novel": false
+        },
+        {
+          "raw": "better, better one",
+          "coded": "improve_first_tutorial_explanation",
+          "novel": false
+        },
+        {
+          "raw": "always have some basic understanding before you are asking a new question",
+          "coded": "teach_prior_research_before_prompting",
+          "novel": true
+        },
+        {
+          "raw": "make some better prompts",
+          "coded": "prompting_skill_development",
+          "novel": false
+        },
+        {
+          "raw": "the tutor also provide us some angle and some aspect or even some actions",
+          "coded": "tutor_guided_ai_workflows",
+          "novel": true
+        },
+        {
+          "raw": "for some very simple task like organising the reference index",
+          "coded": "use_ai_for_simple_admin_tasks",
+          "novel": true
+        }
+      ],
+      "preferred_tool_reason": {
+        "raw": "generative AI is more practical ... it will extend my opinions about smart office and generate some different ideas",
+        "coded": "practicality_and_idea_extension_over_search_engine",
+        "novel": false
+      }
+    }
+  },
+  {
+    "student_id": "S15",
+    "session_id": "S14-S15 Interview Transcript",
+    "literacy_start": "intermediate",
+    "literacy_start_reasoning": "The student described prior use of generative AI for refining paragraphs, resumes, cover letters, academic research, language support, and news summaries, indicating more than basic familiarity before the course.",
+    "literacy_end": "advanced",
+    "literacy_end_reasoning": "By the end, the student reported being more aware of limitations, checking validity and sources, understanding prompting, and using AI more responsibly and selectively, showing clear progression in capability and judgement.",
+    "overall_sentiment": "positive",
+    "overall_sentiment_reasoning": "Although the student noted limitations and risks, the dominant arc was that the course created an encouraging environment, improved their understanding, and they still wanted to keep using the tools.",
+    "prior_ai_context": "both",
+    "prior_ai_context_reasoning": "The student referenced using ChatGPT and Copilot before the semester for academic tasks as well as for social-life uses like checking meanings, news, and country explanations.",
+    "student_background": "international",
+    "student_background_reasoning": "The student explicitly referred to translating between their mother's tongue and English, indicating a non-English home language and international background.",
+    "preferred_tool": "ChatGPT_free",
+    "tutor_role": "positively_credited",
+    "tutor_role_reasoning": "The student said the tutor\u2019s opinions and recommendations for new ideas were more valuable and relevant than ChatGPT, and also noted the tutor explained appendix and resource rules.",
+    "template_helpful": "yes",
+    "template_helpful_reasoning": "The student said the template was not provided at first, caused confusion, and then \u201cdefinitely helps a lot\u201d once received.",
+    "group_vs_individual_difference": "more_in_group",
+    "tools_used": [
+      "ChatGPT_free",
+      "Copilot"
+    ],
+    "prior_use_cases": [
+      "personal_queries",
+      "translation",
+      "social_info",
+      "other"
+    ],
+    "academic_use_cases": [
+      "brainstorming",
+      "grammar_polish",
+      "summarising",
+      "research",
+      "translation",
+      "reference_finding",
+      "idea_validation",
+      "weekly_tasks",
+      "individual_assignment",
+      "group_assignment"
+    ],
+    "human_in_loop_mentioned": true,
+    "cultural_shift_mentioned": true,
+    "avoided_ai_in_course": false,
+    "avoided_ai_in_course_reasoning": "The student did not avoid AI in the course; instead they used it because the subject required it and said the tutorial class encouraged them to try it out.",
+    "prompt_engineering_mentioned": true,
+    "cross_tool_verification": true,
+    "ai_replaces_thinking_concern": true,
+    "language_support_user": true,
+    "ai_for_language_not_ideas": true,
+    "themes": {
+      "q3_strengths": [
+        {
+          "raw": "refining or improving my paragraph",
+          "coded": "language_refinement",
+          "novel": false
+        },
+        {
+          "raw": "shorten it to be more concise, more precise",
+          "coded": "conciseness_improvement",
+          "novel": false
+        },
+        {
+          "raw": "use chativity for like some kind of dictionary real quick",
+          "coded": "quick_word_lookup",
+          "novel": false
+        },
+        {
+          "raw": "compile the new the latest news",
+          "coded": "news_summarisation",
+          "novel": true
+        },
+        {
+          "raw": "compile resources",
+          "coded": "resource_compilation",
+          "novel": false
+        },
+        {
+          "raw": "provide really nice meaning of the word",
+          "coded": "word_meaning_explanation",
+          "novel": false
+        },
+        {
+          "raw": "can summarise",
+          "coded": "summarisation",
+          "novel": false
+        },
+        {
+          "raw": "uploading, then they can summarise",
+          "coded": "pdf_summarisation",
+          "novel": false
+        }
+      ],
+      "q4_limitations": [
+        {
+          "raw": "the made-up content",
+          "coded": "hallucinated_content",
+          "novel": false
+        },
+        {
+          "raw": "unable to keep the original resources maybe",
+          "coded": "source_loss",
+          "novel": true
+        },
+        {
+          "raw": "numbers or statistics or any kind of details",
+          "coded": "factual_inaccuracy_in_details",
+          "novel": false
+        },
+        {
+          "raw": "the result is not as precise",
+          "coded": "imprecise_output",
+          "novel": false
+        },
+        {
+          "raw": "I cannot really use that content or that data because it's not original somewhere",
+          "coded": "unusable_generated_sources",
+          "novel": false
+        },
+        {
+          "raw": "when I ask that directly, then it will answer around that area only",
+          "coded": "narrow_response_scope",
+          "novel": true
+        },
+        {
+          "raw": "they can give a very reasonable. It seems reasonable, and it seems logical",
+          "coded": "persuasive_but_wrong",
+          "novel": true
+        },
+        {
+          "raw": "grown to rely more on the generative AI, which I think is not a good thing",
+          "coded": "overreliance_risk",
+          "novel": false
+        }
+      ],
+      "q6_ethics": [
+        {
+          "raw": "not rely on it too much for doing my, you know, writing writing reports",
+          "coded": "avoid_overreliance_in_writing",
+          "novel": false
+        },
+        {
+          "raw": "I cannot use that. If I still put the resource into the references. Oh, maybe I should not rely on it anymore",
+          "coded": "no_ai_generated_references",
+          "novel": false
+        },
+        {
+          "raw": "I want to develop my own understanding",
+          "coded": "independent_understanding",
+          "novel": false
+        },
+        {
+          "raw": "I want to look up why that it gives me the answer like that",
+          "coded": "understand_answer_reasoning",
+          "novel": true
+        },
+        {
+          "raw": "plagiarism is something I also want to avoid",
+          "coded": "plagiarism_avoidance",
+          "novel": false
+        },
+        {
+          "raw": "we need to have basic knowledge or understanding about the subject or fact",
+          "coded": "need_foundational_knowledge",
+          "novel": true
+        },
+        {
+          "raw": "not to be deceived by the generative AI",
+          "coded": "avoid_ai_deception",
+          "novel": true
+        },
+        {
+          "raw": "they emphasise more on the larger reason and bias that the tool can create",
+          "coded": "awareness_of_bias",
+          "novel": false
+        },
+        {
+          "raw": "we also developed the habit to check the sources, the validity of the answer",
+          "coded": "source_and_answer_verification",
+          "novel": false
+        },
+        {
+          "raw": "we need to respect the any kind of resources we need to generate our own work",
+          "coded": "academic_integrity",
+          "novel": false
+        }
+      ],
+      "q7_recommendations": [
+        {
+          "raw": "good to have like introduction to the basic what we mechanism of how generative AI works",
+          "coded": "ai_mechanism_intro",
+          "novel": false
+        },
+        {
+          "raw": "they can know that OK, so if I want to create something new, maybe this just last tool",
+          "coded": "tool_as_last_resort_for_creation",
+          "novel": true
+        },
+        {
+          "raw": "maybe guiding on on prompting",
+          "coded": "prompting_guidance",
+          "novel": false
+        },
+        {
+          "raw": "the template definitely helps a lot",
+          "coded": "provide_assignment_template",
+          "novel": true
+        },
+        {
+          "raw": "the tutor also asked her to research. Look up these with generated by eye to understand",
+          "coded": "encourage_research_then_use_ai",
+          "novel": true
+        }
+      ],
+      "preferred_tool_reason": {
+        "raw": "I would prefer captivity for quick explanation",
+        "coded": "prefers_chatgpt_for_quick_explanations",
+        "novel": false
+      }
+    }
+  },
+  {
+    "student_id": "S2",
+    "session_id": "S2 Interview Transcript",
+    "literacy_start": "basic",
+    "literacy_start_reasoning": "The student said they had never used any AI tool before the course and initially found prompting, phrasing questions, and using references difficult.",
+    "literacy_end": "intermediate",
+    "literacy_end_reasoning": "By the end of the semester they said they understood how to use AI in the curriculum, when to use it, how to present answers, and how to adapt prompts, showing clear progression from initial difficulty.",
+    "overall_sentiment": "positive",
+    "overall_sentiment_reasoning": "Although they described early stress, the dominant arc was that templates, lectures, and practice made AI use easier and more helpful over time.",
+    "prior_ai_context": "both",
+    "prior_ai_context_reasoning": "They reported using ChatGPT occasionally in the workplace before the master's and also using ChatGPT for personal/non-academic purposes before the course.",
+    "student_background": "international",
+    "student_background_reasoning": "They said they worked in India for two years and were studying after coming to the university, indicating an international background.",
+    "preferred_tool": "ChatGPT_free",
+    "tutor_role": "positively_credited",
+    "tutor_role_reasoning": "They explicitly said the subject coordinator and tutor helped by introducing the template and clear explanations, which made the assignments much easier.",
+    "template_helpful": "yes",
+    "template_helpful_reasoning": "They said the Week 2 template made weekly submissions and assignment formatting much easier and clearer.",
+    "group_vs_individual_difference": "more_in_individual",
+    "tools_used": [
+      "ChatGPT_free",
+      "Copilot"
+    ],
+    "prior_use_cases": [
+      "personal_queries",
+      "work_tasks"
+    ],
+    "academic_use_cases": [
+      "weekly_tasks",
+      "group_assignment",
+      "brainstorming",
+      "idea_validation",
+      "individual_assignment",
+      "research",
+      "reference_finding"
+    ],
+    "human_in_loop_mentioned": true,
+    "cultural_shift_mentioned": true,
+    "avoided_ai_in_course": false,
+    "avoided_ai_in_course_reasoning": "They did use AI in the course, though selectively and with caution, so they did not intentionally avoid it altogether.",
+    "prompt_engineering_mentioned": true,
+    "cross_tool_verification": true,
+    "ai_replaces_thinking_concern": true,
+    "language_support_user": false,
+    "ai_for_language_not_ideas": false,
+    "themes": {
+      "q3_strengths": [
+        {
+          "raw": "it gives me some ideas",
+          "coded": "idea_generation",
+          "novel": false
+        },
+        {
+          "raw": "the approach the AI tool can give that to me",
+          "coded": "problem_starting_support",
+          "novel": true
+        },
+        {
+          "raw": "it's both ways",
+          "coded": "combined_resource_use",
+          "novel": true
+        },
+        {
+          "raw": "if it's aligning with our curriculum",
+          "coded": "curriculum_alignment_filter",
+          "novel": false
+        },
+        {
+          "raw": "we have to reference it",
+          "coded": "referencing_support",
+          "novel": false
+        }
+      ],
+      "q4_limitations": [
+        {
+          "raw": "everyone is getting the same answer",
+          "coded": "generic_outputs",
+          "novel": false
+        },
+        {
+          "raw": "I wouldn't take it blindly",
+          "coded": "needs_human_judgment",
+          "novel": false
+        },
+        {
+          "raw": "I did not know how to present it",
+          "coded": "format_uncertainty",
+          "novel": true
+        },
+        {
+          "raw": "first week was very stressful",
+          "coded": "initial_learning_difficulty",
+          "novel": false
+        },
+        {
+          "raw": "if I'm not satisfied with the answer",
+          "coded": "insufficient_answer_quality",
+          "novel": false
+        }
+      ],
+      "q6_ethics": [
+        {
+          "raw": "you just cannot copy paste",
+          "coded": "no_copy_paste",
+          "novel": false
+        },
+        {
+          "raw": "you have to rephrase it and try to get just the ideas",
+          "coded": "idea_only_use",
+          "novel": false
+        },
+        {
+          "raw": "we have to acknowledge that we have used this tool",
+          "coded": "acknowledgement_requirement",
+          "novel": false
+        },
+        {
+          "raw": "they should definitely have some restrictions",
+          "coded": "use_restrictions_needed",
+          "novel": false
+        },
+        {
+          "raw": "make students aware that these are the rules and restrictions",
+          "coded": "rule_awareness",
+          "novel": true
+        }
+      ],
+      "q7_recommendations": [
+        {
+          "raw": "the template we got it after that it made much more easier",
+          "coded": "provide_assignment_template",
+          "novel": false
+        },
+        {
+          "raw": "they had proper format",
+          "coded": "clear_format_guidance",
+          "novel": false
+        },
+        {
+          "raw": "a simple one page... Do's don't's",
+          "coded": "concise_guidelines",
+          "novel": true
+        },
+        {
+          "raw": "you can allow them but with minimum restriction",
+          "coded": "limited_ai_use_policy",
+          "novel": false
+        },
+        {
+          "raw": "according to the rubrics",
+          "coded": "rubric_aligned_guidance",
+          "novel": false
+        }
+      ],
+      "preferred_tool_reason": {
+        "raw": "I think it was a copilot that we were allowed as per my knowledge",
+        "coded": "course_allowed_tool",
+        "novel": false
+      }
+    }
+  },
+  {
+    "student_id": "S4",
+    "session_id": "S3-S4 Interview Transcript",
+    "literacy_start": "intermediate",
+    "literacy_start_reasoning": "The student describes using AI quite often to refine paragraphs, summarize content, brainstorm, and assist with coding, which shows more than basic familiarity.",
+    "literacy_end": "intermediate",
+    "literacy_end_reasoning": "They say they are still intermediate but getting better, and the transcript shows ongoing use of multiple AI-supported practices rather than a clearly higher level.",
+    "overall_sentiment": "positive",
+    "overall_sentiment_reasoning": "The dominant tone is that AI is helpful, like a 24-hour tutor, useful for limited time and learning new content, despite some caution about creativity and incomplete information.",
+    "prior_ai_context": "both",
+    "prior_ai_context_reasoning": "They mention using AI in online courses and that teachers also use AI tools, plus they reference using it for coding and other tasks beyond the course, indicating multiple contexts.",
+    "student_background": "international",
+    "student_background_reasoning": "They explicitly say they are not in Sydney right now and are flying back tomorrow, which is a strong signal of being an international or non-domestic student.",
+    "preferred_tool": "ChatGPT_free",
+    "tutor_role": "positively_credited",
+    "tutor_role_reasoning": "The student says teachers use AI tools and teach how to use them to elaborate their work, which credits tutor guidance as helpful.",
+    "template_helpful": "not_mentioned",
+    "template_helpful_reasoning": "The transcript does not mention the week 2 guidelines or answer template.",
+    "group_vs_individual_difference": "more_in_group",
+    "tools_used": [
+      "ChatGPT_free"
+    ],
+    "prior_use_cases": [
+      "work_tasks",
+      "other"
+    ],
+    "academic_use_cases": [
+      "grammar_polish",
+      "summarising",
+      "brainstorming",
+      "research",
+      "coding",
+      "weekly_tasks",
+      "group_assignment",
+      "individual_assignment"
+    ],
+    "human_in_loop_mentioned": true,
+    "cultural_shift_mentioned": false,
+    "avoided_ai_in_course": false,
+    "avoided_ai_in_course_reasoning": "They do not avoid AI; instead they use it frequently while keeping themselves in the loop by writing first and then asking for feedback or refinement.",
+    "prompt_engineering_mentioned": false,
+    "cross_tool_verification": false,
+    "ai_replaces_thinking_concern": true,
+    "language_support_user": false,
+    "ai_for_language_not_ideas": false,
+    "themes": {
+      "q3_strengths": [
+        {
+          "raw": "refine my paragraph",
+          "coded": "writing_refinement",
+          "novel": false
+        },
+        {
+          "raw": "a 24 hours tutor for me",
+          "coded": "always_available_tutor",
+          "novel": true
+        },
+        {
+          "raw": "I also use it to summarize stuff for me",
+          "coded": "summarization_support",
+          "novel": false
+        },
+        {
+          "raw": "it is quite useful because it's time consuming to start coding from scratch",
+          "coded": "coding_starter_help",
+          "novel": false
+        },
+        {
+          "raw": "give us some options so we can just discuss which one is better",
+          "coded": "idea_generation_for_group_choice",
+          "novel": false
+        }
+      ],
+      "q4_limitations": [
+        {
+          "raw": "I don't really ask it to generate something from scratch for me",
+          "coded": "avoids_zero_shot_generation",
+          "novel": false
+        },
+        {
+          "raw": "I don't like don't want to use it that much in this part because it will kind of constraint my creativity",
+          "coded": "creativity_constraint",
+          "novel": true
+        },
+        {
+          "raw": "the information gave it's not that holistic",
+          "coded": "non_holistic_information",
+          "novel": true
+        },
+        {
+          "raw": "it might just giving something based on what you ask",
+          "coded": "prompt_bound_output",
+          "novel": true
+        },
+        {
+          "raw": "I still write the answer myself 1st",
+          "coded": "needs_human_authorship",
+          "novel": false
+        }
+      ],
+      "q6_ethics": [
+        {
+          "raw": "human is still quite important in the process",
+          "coded": "human_in_the_loop",
+          "novel": false
+        },
+        {
+          "raw": "AI, they just gave us a lot of information and suggestion. But human is still the one who make the decision",
+          "coded": "human_decision_authority",
+          "novel": false
+        },
+        {
+          "raw": "I can judge by myself",
+          "coded": "self_judgement_over_ai",
+          "novel": true
+        },
+        {
+          "raw": "I can think about is there any other things I need to take care of as well",
+          "coded": "reflective_cross_checking",
+          "novel": true
+        },
+        {
+          "raw": "I can just keep asking for further information or confirmation",
+          "coded": "iterative_verification",
+          "novel": false
+        }
+      ],
+      "q7_recommendations": [
+        {
+          "raw": "I feel like it's like a 24 hours tutor for me and I can check everything if it's correct",
+          "coded": "use_ai_as_tutor_with_verification",
+          "novel": true
+        },
+        {
+          "raw": "I took quite many online courses and some of them, like the teacher. They also use AI tools so they will teach how to use these tool",
+          "coded": "integrate_ai_training_in_courses",
+          "novel": false
+        },
+        {
+          "raw": "I think it's very useful to use dosai tool",
+          "coded": "keep_ai_in_coursework",
+          "novel": false
+        },
+        {
+          "raw": "it will be more like structured",
+          "coded": "structure_information_workflow",
+          "novel": true
+        }
+      ],
+      "preferred_tool_reason": {
+        "raw": "because the time is very limited, so it's very useful to use dosai tool",
+        "coded": "time_efficiency_for_tool_choice",
+        "novel": false
+      }
+    }
+  },
+  {
+    "student_id": "S3",
+    "session_id": "S3-S4 Interview Transcript",
+    "literacy_start": "advanced",
+    "literacy_start_reasoning": "The student explicitly described themselves as having a strong or advanced level of generative AI literacy and reported extensive prior use across tools and contexts.",
+    "literacy_end": "no_change",
+    "literacy_end_reasoning": "Although the student discussed many uses of AI, they explicitly framed their position as already advanced and did not describe gaining new capabilities, only using and critiquing the tools.",
+    "overall_sentiment": "negative",
+    "overall_sentiment_reasoning": "The dominant arc is strongly critical, with repeated claims that AI damages learning, encourages cheating, and makes education worse despite occasional acknowledgment of time-saving benefits.",
+    "prior_ai_context": "both",
+    "prior_ai_context_reasoning": "The student mentioned using ChatGPT and Copilot in work as a software engineer and also using ChatGPT personally for fun, research, and searches.",
+    "student_background": "international",
+    "student_background_reasoning": "The student explicitly said their group member was Chinese and referred to themselves as coming from a Middle Eastern culture, indicating an international background.",
+    "preferred_tool": "ChatGPT_plus",
+    "tutor_role": "negatively_noted",
+    "tutor_role_reasoning": "The student complained about a subject coordinator using AI in emails and implied that tutor oversight was insufficient to stop AI misuse during quizzes.",
+    "template_helpful": "yes",
+    "template_helpful_reasoning": "The student referenced the week 2 guidelines/template and said the initial guidance would give awareness, indicating the template/guidelines were helpful.",
+    "group_vs_individual_difference": "more_in_individual",
+    "tools_used": [
+      "ChatGPT_plus",
+      "Copilot"
+    ],
+    "prior_use_cases": [
+      "work_tasks",
+      "personal_queries",
+      "other"
+    ],
+    "academic_use_cases": [
+      "brainstorming",
+      "summarising",
+      "research",
+      "translation",
+      "reference_finding",
+      "individual_assignment",
+      "group_assignment",
+      "weekly_tasks",
+      "idea_validation"
+    ],
+    "human_in_loop_mentioned": true,
+    "cultural_shift_mentioned": true,
+    "avoided_ai_in_course": true,
+    "avoided_ai_in_course_reasoning": "The student explicitly said they tried not to use generative AI throughout the course and wanted to avoid it in order to learn properly.",
+    "prompt_engineering_mentioned": true,
+    "cross_tool_verification": true,
+    "ai_replaces_thinking_concern": true,
+    "language_support_user": true,
+    "ai_for_language_not_ideas": true,
+    "themes": {
+      "q3_strengths": [
+        {
+          "raw": "saving time",
+          "coded": "time_saving",
+          "novel": false
+        },
+        {
+          "raw": "resource gathering",
+          "coded": "resource_gathering",
+          "novel": false
+        },
+        {
+          "raw": "helps me dissect existing articles",
+          "coded": "article_summarization",
+          "novel": false
+        },
+        {
+          "raw": "language conversion",
+          "coded": "language_conversion",
+          "novel": true
+        },
+        {
+          "raw": "clean her up",
+          "coded": "grammar_polishing",
+          "novel": false
+        },
+        {
+          "raw": "really good at programming to subjects",
+          "coded": "coding_support",
+          "novel": false
+        },
+        {
+          "raw": "website crawler built in",
+          "coded": "web_browsing",
+          "novel": true
+        },
+        {
+          "raw": "more advanced than GPT",
+          "coded": "paid_version_advantage",
+          "novel": false
+        }
+      ],
+      "q4_limitations": [
+        {
+          "raw": "doesn't really justify its actions",
+          "coded": "lacks_transparency",
+          "novel": true
+        },
+        {
+          "raw": "very prompt reliant",
+          "coded": "prompt_reliance",
+          "novel": true
+        },
+        {
+          "raw": "I never really asked it to source material",
+          "coded": "weak_source_sourcing",
+          "novel": false
+        },
+        {
+          "raw": "takes away from the learning experience",
+          "coded": "learning_tradeoff",
+          "novel": false
+        },
+        {
+          "raw": "the worse the quality of its output",
+          "coded": "context_window_limits",
+          "novel": true
+        },
+        {
+          "raw": "can't process the best way",
+          "coded": "limited_context_processing",
+          "novel": false
+        },
+        {
+          "raw": "it sounds robotic",
+          "coded": "robotic_style",
+          "novel": true
+        },
+        {
+          "raw": "it can only take so much information",
+          "coded": "limited_input_capacity",
+          "novel": false
+        },
+        {
+          "raw": "I don't feel like I get to be creative",
+          "coded": "reduced_creativity",
+          "novel": false
+        }
+      ],
+      "q6_ethics": [
+        {
+          "raw": "if it answers the question... then it's unethical",
+          "coded": "direct_answer_cheating",
+          "novel": false
+        },
+        {
+          "raw": "using the large language model to answer the question for you",
+          "coded": "outsourcing_learning",
+          "novel": false
+        },
+        {
+          "raw": "I don't appreciate people not putting in effort into emails",
+          "coded": "ai_email_disrespect",
+          "novel": true
+        },
+        {
+          "raw": "I don't feel like I'm being respected",
+          "coded": "lack_of_respect",
+          "novel": true
+        },
+        {
+          "raw": "it did not get flagged for plagiarism",
+          "coded": "plagiarism_evasion",
+          "novel": false
+        },
+        {
+          "raw": "I strongly believe this, but this isn't based on learning",
+          "coded": "anti_learning_ethic",
+          "novel": true
+        },
+        {
+          "raw": "people will find a way to sort of cheat the system",
+          "coded": "cheating_incentive",
+          "novel": false
+        }
+      ],
+      "q7_recommendations": [
+        {
+          "raw": "separated completely from the curriculum",
+          "coded": "remove_ai_from_curriculum",
+          "novel": false
+        },
+        {
+          "raw": "teach AI separately",
+          "coded": "separate_ai_subject",
+          "novel": false
+        },
+        {
+          "raw": "have one dedicated subject for that",
+          "coded": "dedicated_ai_course",
+          "novel": false
+        },
+        {
+          "raw": "don't allow students to bring their own computer",
+          "coded": "controlled_assessment_devices",
+          "novel": true
+        },
+        {
+          "raw": "book a room and make sure that the software on the computer doesn't let you change pages",
+          "coded": "locked_down_testing_environment",
+          "novel": true
+        },
+        {
+          "raw": "one week at the beginning regarding the do's and don'ts of chatting",
+          "coded": "introductory_ai_guidance",
+          "novel": false
+        },
+        {
+          "raw": "you haven't removed the incentive",
+          "coded": "address_incentives",
+          "novel": true
+        },
+        {
+          "raw": "call it prompt engineering training",
+          "coded": "prompt_engineering_training",
+          "novel": false
+        }
+      ],
+      "preferred_tool_reason": {
+        "raw": "ChatGPT is just simply better",
+        "coded": "chatgpt_preferred_for_quality",
+        "novel": false
+      }
+    }
+  },
+  {
+    "student_id": "S5",
+    "session_id": "S5 Interview transcript",
+    "literacy_start": "basic",
+    "literacy_start_reasoning": "The student describes having little prior experience with AI and rates their starting AI literacy as 3/10, indicating low initial competence.",
+    "literacy_end": "advanced",
+    "literacy_end_reasoning": "The student says their AI literacy rose from 3/10 to a solid 8/10 and describes learning prompt use, evaluating outputs, and knowing when not to trust AI, showing clear progression.",
+    "overall_sentiment": "positive",
+    "overall_sentiment_reasoning": "The dominant tone is appreciative and optimistic, with repeated praise for AI, tutors, templates, and the course benefits, despite some cautions about limitations and ethics.",
+    "prior_ai_context": "personal_only",
+    "prior_ai_context_reasoning": "They mention occasional pre-course use of ChatGPT for personal queries such as figuring things out and understanding song lyrics, with no work use described.",
+    "student_background": "international",
+    "student_background_reasoning": "The student explicitly says they are from Bangladesh and notes they are not a native English speaker.",
+    "preferred_tool": "ChatGPT_free",
+    "tutor_role": "positively_credited",
+    "template_helpful": "yes",
+    "group_vs_individual_difference": "more_in_group",
+    "tools_used": [
+      "ChatGPT_free",
+      "Copilot"
+    ],
+    "prior_use_cases": [
+      "personal_queries",
+      "translation"
+    ],
+    "academic_use_cases": [
+      "brainstorming",
+      "grammar_polish",
+      "summarising",
+      "research",
+      "weekly_tasks",
+      "individual_assignment",
+      "group_assignment"
+    ],
+    "human_in_loop_mentioned": true,
+    "cultural_shift_mentioned": true,
+    "avoided_ai_in_course": false,
+    "avoided_ai_in_course_reasoning": "They explicitly say they used generative AI for daily classwork and some assignments, though they limited use for certain specific assignments rather than avoiding AI altogether.",
+    "prompt_engineering_mentioned": true,
+    "cross_tool_verification": true,
+    "ai_replaces_thinking_concern": true,
+    "language_support_user": true,
+    "ai_for_language_not_ideas": true,
+    "themes": {
+      "q3_strengths": [
+        {
+          "raw": "ChatGPT had better understanding of what I actually wanted to ask for",
+          "coded": "better_prompt_understanding",
+          "novel": false
+        },
+        {
+          "raw": "Copilot used to give me more detailed information",
+          "coded": "more_detailed_information",
+          "novel": false
+        },
+        {
+          "raw": "it's more human to talk to ChatGPT",
+          "coded": "human_like_interaction",
+          "novel": true
+        },
+        {
+          "raw": "ChatGPT didn't give me any hyperlinks or something, but copilot did",
+          "coded": "copilot_provided_links",
+          "novel": false
+        },
+        {
+          "raw": "chatGPT helps in this case a lot because it knows the exact meaning",
+          "coded": "translation_support",
+          "novel": false
+        },
+        {
+          "raw": "really important to use shared GPT for brainstorming sessions",
+          "coded": "brainstorming_support",
+          "novel": false
+        },
+        {
+          "raw": "it's a huge thing",
+          "coded": "idea_generation_help",
+          "novel": false
+        },
+        {
+          "raw": "I would believe it really, really really helped me to understand what I am going for",
+          "coded": "academic_understanding_support",
+          "novel": false
+        }
+      ],
+      "q4_limitations": [
+        {
+          "raw": "copilot needs to be a bit more specific",
+          "coded": "needs_more_specific_prompts",
+          "novel": false
+        },
+        {
+          "raw": "I don't want to give you the wrong information",
+          "coded": "uncertainty_about_accuracy",
+          "novel": false
+        },
+        {
+          "raw": "AI is totally automated",
+          "coded": "automation_limitations",
+          "novel": true
+        },
+        {
+          "raw": "they have the limitations",
+          "coded": "general_ai_limitations",
+          "novel": false
+        },
+        {
+          "raw": "AI is really capable of introducing new things to us",
+          "coded": "limited_novel_creativity",
+          "novel": false
+        },
+        {
+          "raw": "ChatGPT doesn't give you any hyperlinks",
+          "coded": "no_source_links",
+          "novel": false
+        },
+        {
+          "raw": "Copilot is not human enough in my point of view",
+          "coded": "less_human_interaction",
+          "novel": true
+        },
+        {
+          "raw": "it needs to be more accurate",
+          "coded": "accuracy_limitations",
+          "novel": false
+        }
+      ],
+      "q6_ethics": [
+        {
+          "raw": "I can just copy everything from ChatGPT, use it in a Grammarly or something else, to paraphrase my whole thing",
+          "coded": "paraphrase_to_disguise_ai_use",
+          "novel": false
+        },
+        {
+          "raw": "there's no way to check it right",
+          "coded": "detection_difficulty",
+          "novel": false
+        },
+        {
+          "raw": "ethically, copying ChatGPT, or taking helpful ChatGPT is completely fine, but you need to mention that in your reports",
+          "coded": "disclose_ai_use",
+          "novel": false
+        },
+        {
+          "raw": "there should be a a line which you should not cross",
+          "coded": "ethical_boundary",
+          "novel": true
+        },
+        {
+          "raw": "you should know what to do and what not to do",
+          "coded": "responsible_use",
+          "novel": false
+        },
+        {
+          "raw": "if you use it for good purposes, it's good for you",
+          "coded": "good_vs_bad_use",
+          "novel": true
+        },
+        {
+          "raw": "you should mention it",
+          "coded": "transparency_requirement",
+          "novel": false
+        },
+        {
+          "raw": "you have to be responsible",
+          "coded": "responsible_use",
+          "novel": false
+        }
+      ],
+      "q7_recommendations": [
+        {
+          "raw": "the templates that Fabian gave us was really very, very, very helpful",
+          "coded": "provide_prompt_templates",
+          "novel": false
+        },
+        {
+          "raw": "He explained it to me that this is not how it works",
+          "coded": "teach_proper_prompting",
+          "novel": false
+        },
+        {
+          "raw": "I would believe yes it would, because ... it was pretty easy for me to catch up",
+          "coded": "offer_preclass_training",
+          "novel": false
+        },
+        {
+          "raw": "More training for chat gpty guess because it needs to be more human",
+          "coded": "more_ai_training",
+          "novel": false
+        },
+        {
+          "raw": "it needs to be more accurate",
+          "coded": "improve_accuracy",
+          "novel": false
+        },
+        {
+          "raw": "integration of new Data",
+          "coded": "update_training_data",
+          "novel": false
+        },
+        {
+          "raw": "you have to be more specific",
+          "coded": "be_more_specific",
+          "novel": false
+        },
+        {
+          "raw": "if it's working on any serious issues ... you should not trust them",
+          "coded": "use_caution_on_important_tasks",
+          "novel": false
+        }
+      ],
+      "preferred_tool_reason": {
+        "raw": "ChatGPT had better understanding of what I actually wanted to ask for",
+        "coded": "better_prompt_understanding",
+        "novel": false
+      }
+    }
+  },
+  {
+    "student_id": "S6",
+    "session_id": "S6 Interview Transcript",
+    "literacy_start": "basic",
+    "literacy_start_reasoning": "The student described themselves as a beginner at the beginning of the semester and said they had not used ChatGPT much before the course.",
+    "literacy_end": "intermediate",
+    "literacy_end_reasoning": "They explicitly said they moved from beginner to intermediate and described new abilities such as using prompts, comparing tools, verifying hyperlinks, and applying AI for assignments and daily life.",
+    "overall_sentiment": "positive",
+    "overall_sentiment_reasoning": "Although they noted limitations and ethical concerns, the dominant tone was that AI was helpful for understanding questions, saving time, brainstorming, and learning new skills.",
+    "prior_ai_context": "personal_only",
+    "prior_ai_context_reasoning": "They mentioned using ChatGPT before for a summer project and in daily life questions, with no workplace or professional use described.",
+    "student_background": "international",
+    "student_background_reasoning": "They referred to there being many Chinese groups in class, which is a clear cultural/language background signal.",
+    "preferred_tool": "ChatGPT_free",
+    "tutor_role": "positively_credited",
+    "tutor_role_reasoning": "They said the lecturer and tutorial suggested Copilot and that this guidance led them to start using it, which credits tutors for their learning.",
+    "template_helpful": "yes",
+    "template_helpful_reasoning": "They explicitly said the template was very useful for assignment declarations and that they would choose to use it because it is very helpful.",
+    "group_vs_individual_difference": "more_in_group",
+    "tools_used": [
+      "ChatGPT_free",
+      "Copilot"
+    ],
+    "prior_use_cases": [
+      "personal_queries",
+      "other"
+    ],
+    "academic_use_cases": [
+      "brainstorming",
+      "grammar_polish",
+      "summarising",
+      "research",
+      "reference_finding",
+      "idea_validation",
+      "weekly_tasks",
+      "individual_assignment",
+      "group_assignment"
+    ],
+    "human_in_loop_mentioned": true,
+    "cultural_shift_mentioned": false,
+    "avoided_ai_in_course": false,
+    "avoided_ai_in_course_reasoning": "They repeatedly described using AI in the course and said they started using it more after the semester began, with no indication of deliberate avoidance.",
+    "prompt_engineering_mentioned": true,
+    "cross_tool_verification": true,
+    "ai_replaces_thinking_concern": true,
+    "language_support_user": false,
+    "ai_for_language_not_ideas": false,
+    "themes": {
+      "q3_strengths": [
+        {
+          "raw": "helped me with my assignments",
+          "coded": "assignment_support",
+          "novel": false
+        },
+        {
+          "raw": "if I didn't understand any questions of the assignments",
+          "coded": "question_elaboration",
+          "novel": false
+        },
+        {
+          "raw": "it was kind of brainstorming type of questions",
+          "coded": "brainstorming_support",
+          "novel": false
+        },
+        {
+          "raw": "it gives me some ideas to how do I give the presentations",
+          "coded": "presentation_ideation",
+          "novel": false
+        },
+        {
+          "raw": "saving time sometimes",
+          "coded": "time_saving",
+          "novel": false
+        },
+        {
+          "raw": "the hyperlink is the most important",
+          "coded": "source_traceability",
+          "novel": true
+        },
+        {
+          "raw": "it helped me to summarize everything",
+          "coded": "summarization_support",
+          "novel": false
+        }
+      ],
+      "q4_limitations": [
+        {
+          "raw": "we cannot rely on the chat GP",
+          "coded": "cannot_fully_rely",
+          "novel": false
+        },
+        {
+          "raw": "it doesn't give the right now answers",
+          "coded": "weak_current_info",
+          "novel": false
+        },
+        {
+          "raw": "it gives past answers",
+          "coded": "outdated_information",
+          "novel": false
+        },
+        {
+          "raw": "sometimes I feel that it is affecting my creativity",
+          "coded": "creativity_impact",
+          "novel": true
+        },
+        {
+          "raw": "it doesn't even give the hyperlink",
+          "coded": "missing_citations",
+          "novel": false
+        },
+        {
+          "raw": "the different answers",
+          "coded": "inconsistent_outputs",
+          "novel": false
+        },
+        {
+          "raw": "I can't trust it fully",
+          "coded": "low_trust",
+          "novel": false
+        },
+        {
+          "raw": "it needs more checking",
+          "coded": "needs_verification",
+          "novel": false
+        }
+      ],
+      "q6_ethics": [
+        {
+          "raw": "it's ethical to do that",
+          "coded": "self_checking_correctness",
+          "novel": false
+        },
+        {
+          "raw": "we just wanted if our idea is correct or not",
+          "coded": "idea_validation",
+          "novel": true
+        },
+        {
+          "raw": "copying the ChatGPT is of course unethical",
+          "coded": "copying_is_unethical",
+          "novel": false
+        },
+        {
+          "raw": "taking the difference of the ChatGPT is ethical",
+          "coded": "comparing_outputs_for_learning",
+          "novel": true
+        },
+        {
+          "raw": "sometimes it ethical and sometimes it's unethical",
+          "coded": "context_dependent_ethics",
+          "novel": true
+        },
+        {
+          "raw": "they should introduce what ChatGPT is, how to use that, and how to use the prompt",
+          "coded": "prompt_training_needed",
+          "novel": false
+        },
+        {
+          "raw": "it was kind of brainstorming type of questions",
+          "coded": "brainstorming_use",
+          "novel": false
+        }
+      ],
+      "q7_recommendations": [
+        {
+          "raw": "they should introduce what ChatGPT is, how to use that, and how to use the prompt",
+          "coded": "intro_and_prompt_training",
+          "novel": false
+        },
+        {
+          "raw": "template were very useful",
+          "coded": "template_usefulness",
+          "novel": true
+        },
+        {
+          "raw": "it gives me some ideas to how do I give the presentations",
+          "coded": "presentation_support",
+          "novel": false
+        },
+        {
+          "raw": "the questions sometimes is very understandable",
+          "coded": "question_clarification",
+          "novel": false
+        },
+        {
+          "raw": "we can verify that with the ChatGPT",
+          "coded": "verification_practice",
+          "novel": false
+        },
+        {
+          "raw": "it should be in the 1 2 3 4 5",
+          "coded": "structured_skill_progression",
+          "novel": true
+        },
+        {
+          "raw": "I think it's good because we are just taking the difference how we take the difference of",
+          "coded": "compare_tools_in_course",
+          "novel": true
+        }
+      ],
+      "preferred_tool_reason": {
+        "raw": "I found chatty more easier because ChatGPT could understand because of my history that ChatGPT had always been tracking",
+        "coded": "history_based_personalization",
+        "novel": true
+      }
+    }
+  },
+  {
+    "student_id": "S7",
+    "session_id": "S7 Transcript",
+    "literacy_start": "basic",
+    "literacy_start_reasoning": "The student describes their initial AI knowledge as very beginner level, knowing only how to type queries and get responses.",
+    "literacy_end": "intermediate",
+    "literacy_end_reasoning": "They say their AI literacy increased quite a lot through tutorials, moving from beginner to at least an intermediate level with better prompting and cross-checking.",
+    "overall_sentiment": "mixed",
+    "overall_sentiment_reasoning": "The student is strongly positive about AI's usefulness for extracting information and assignment support, but also repeatedly raises concerns about creativity, ethics, privacy, and overreliance.",
+    "prior_ai_context": "both",
+    "prior_ai_context_reasoning": "They report using AI professionally back in India and also for personal-type general understanding, while saying they did not use it academically before the course.",
+    "student_background": "international",
+    "student_background_reasoning": "They explicitly say they are from India and contrast Indian academic norms with the course context.",
+    "preferred_tool": "Copilot",
+    "tutor_role": "positively_credited",
+    "tutor_role_reasoning": "They say the tutors encouraged students to extract information from AI and use their own mind to present it, and that tutorials helped them learn to use AI better.",
+    "template_helpful": "yes",
+    "template_helpful_reasoning": "They refer to the course template/guidelines as helpful when shaping weekly tutorial assignments and using the information to answer questions.",
+    "group_vs_individual_difference": "more_in_individual",
+    "tools_used": [
+      "ChatGPT_free",
+      "Copilot"
+    ],
+    "prior_use_cases": [
+      "work_tasks"
+    ],
+    "academic_use_cases": [
+      "weekly_tasks",
+      "individual_assignment",
+      "group_assignment",
+      "research",
+      "reference_finding",
+      "summarising"
+    ],
+    "human_in_loop_mentioned": true,
+    "cultural_shift_mentioned": true,
+    "avoided_ai_in_course": false,
+    "avoided_ai_in_course_reasoning": "They describe using AI in the course, albeit cautiously and with cross-checking, rather than deliberately avoiding it.",
+    "prompt_engineering_mentioned": true,
+    "cross_tool_verification": true,
+    "ai_replaces_thinking_concern": true,
+    "language_support_user": false,
+    "ai_for_language_not_ideas": false,
+    "themes": {
+      "q3_strengths": [
+        {
+          "raw": "very much on point with getting that information to us very quickly",
+          "coded": "fast_pointed_information_retrieval",
+          "novel": false
+        },
+        {
+          "raw": "it helped me to extract that data",
+          "coded": "data_extraction_support",
+          "novel": false
+        },
+        {
+          "raw": "copilot was very good at that",
+          "coded": "copilot_linked_sources",
+          "novel": false
+        },
+        {
+          "raw": "it help me to make that information concise",
+          "coded": "concise_summarization",
+          "novel": false
+        },
+        {
+          "raw": "my literacy increased quite a lot when it came to AI",
+          "coded": "ai_literacy_growth",
+          "novel": false
+        }
+      ],
+      "q4_limitations": [
+        {
+          "raw": "it also restricts your creativity",
+          "coded": "creativity_constraint",
+          "novel": false
+        },
+        {
+          "raw": "it doesn't have a mind of its own",
+          "coded": "lack_of_human_judgment",
+          "novel": false
+        },
+        {
+          "raw": "it will just leave us in this state where we are so used to getting a quick response",
+          "coded": "overreliance_on_quick_answers",
+          "novel": false
+        },
+        {
+          "raw": "I don't know what kind of usage we will be able to make of AI in helping us out",
+          "coded": "unclear_sensitive_data_use",
+          "novel": true
+        },
+        {
+          "raw": "it just through more, more like websites and it captures that response",
+          "coded": "broad_web_scraping_style",
+          "novel": true
+        }
+      ],
+      "q6_ethics": [
+        {
+          "raw": "I'm not too sure how safe that data is once you put it into the AI tools",
+          "coded": "data_safety_concern",
+          "novel": false
+        },
+        {
+          "raw": "we also had AI cheques",
+          "coded": "ai_detection_thresholds",
+          "novel": false
+        },
+        {
+          "raw": "up to a certain percentage which is approved by the industry",
+          "coded": "acceptable_ai_use_threshold",
+          "novel": false
+        },
+        {
+          "raw": "There, AI can only help you so much. You'll have to use your mind",
+          "coded": "human_judgment_required",
+          "novel": false
+        },
+        {
+          "raw": "is it ethically right or not? When I'm answering mess",
+          "coded": "ethics_of_using_ai_for_answers",
+          "novel": false
+        }
+      ],
+      "q7_recommendations": [
+        {
+          "raw": "just one or two workshops on how we can understand and use AI in our assignments",
+          "coded": "introductory_ai_workshops",
+          "novel": false
+        },
+        {
+          "raw": "it took me to three classes to understand that and actually begin to use AI",
+          "coded": "more_time_for_onboarding",
+          "novel": true
+        },
+        {
+          "raw": "the tutors encouraged us to do ... use our mind to present the information",
+          "coded": "teach_ai_plus_human_presentation",
+          "novel": true
+        },
+        {
+          "raw": "I think it should be limited to a certain extent",
+          "coded": "limit_ai_usage",
+          "novel": false
+        },
+        {
+          "raw": "Going on certain websites ... it's good to cross check the information that's generated",
+          "coded": "teach_cross_checking",
+          "novel": false
+        }
+      ],
+      "preferred_tool_reason": {
+        "raw": "copilot was very good at that and mostly we used copilot in our assignments",
+        "coded": "preferred_due_to_linked_sources",
+        "novel": false
+      }
+    }
+  },
+  {
+    "student_id": "S8",
+    "session_id": "S8-S9-S10-S11 Interview Transcript",
+    "literacy_start": "advanced",
+    "literacy_start_reasoning": "The student reported using ChatGPT and Copilot before the semester in everyday life and for brainstorming, and described their AI literacy as quite high.",
+    "literacy_end": "intermediate",
+    "literacy_end_reasoning": "By the end they said they learned how to use generative AI for studies rather than just design, but they still framed their skill as needing heavy fact-checking and not fully expert-level use.",
+    "overall_sentiment": "mixed",
+    "overall_sentiment_reasoning": "The student saw AI as useful for ideas and brainstorming but repeatedly emphasized guilt, distrust, and the extra time required for fact-checking, creating a balanced positive-negative tone.",
+    "prior_ai_context": "personal_only",
+    "prior_ai_context_reasoning": "Before the course they used AI for hobby design ideas, brainstorming, and everyday tools, with no workplace or professional use mentioned.",
+    "student_background": "unknown",
+    "student_background_reasoning": "The transcript contains no clear signal about nationality, language background, or domestic/international status.",
+    "preferred_tool": "ChatGPT_free",
+    "tutor_role": "positively_credited",
+    "tutor_role_reasoning": "The student referred to library guidelines and recommendations for using AI responsibly, indicating course guidance was helpful in shaping their approach.",
+    "template_helpful": "not_mentioned",
+    "template_helpful_reasoning": "The transcript never references the Week 2 template or answer template specifically.",
+    "group_vs_individual_difference": "not_mentioned",
+    "tools_used": [
+      "ChatGPT_free",
+      "Copilot"
+    ],
+    "prior_use_cases": [
+      "personal_queries",
+      "other"
+    ],
+    "academic_use_cases": [
+      "brainstorming",
+      "idea_validation"
+    ],
+    "human_in_loop_mentioned": true,
+    "cultural_shift_mentioned": false,
+    "avoided_ai_in_course": true,
+    "avoided_ai_in_course_reasoning": "The student explicitly said they avoided AI to the best of their ability and preferred not to use it for studies except for ideas.",
+    "prompt_engineering_mentioned": false,
+    "cross_tool_verification": true,
+    "ai_replaces_thinking_concern": true,
+    "language_support_user": false,
+    "ai_for_language_not_ideas": false,
+    "themes": {
+      "q3_strengths": [
+        {
+          "raw": "definitely useful in terms of just ideas and brainstorming",
+          "coded": "idea_brainstorming_support",
+          "novel": false
+        },
+        {
+          "raw": "it can help with fact checking",
+          "coded": "fact_checking_support",
+          "novel": false
+        }
+      ],
+      "q4_limitations": [
+        {
+          "raw": "the fact checking will take way more time compared to if I look for papers myself",
+          "coded": "time_consuming_fact_checking",
+          "novel": false
+        },
+        {
+          "raw": "the discrepancy in the information",
+          "coded": "information_discrepancy",
+          "novel": true
+        },
+        {
+          "raw": "I really don't trust chativity or copilot or any AI",
+          "coded": "low_trust_in_ai_outputs",
+          "novel": false
+        },
+        {
+          "raw": "I think everything that is made by AI should be checked no matter what",
+          "coded": "needs_universal_verification",
+          "novel": false
+        }
+      ],
+      "q6_ethics": [
+        {
+          "raw": "I always feel guilty, even though I cited",
+          "coded": "citation_does_not_resolve_guilt",
+          "novel": false
+        },
+        {
+          "raw": "I'm not using my own ideas",
+          "coded": "loss_of_own_authorship",
+          "novel": false
+        },
+        {
+          "raw": "I'm afraid that one day I will be dependent on it",
+          "coded": "dependency_concern",
+          "novel": false
+        },
+        {
+          "raw": "it always feels like I'm copying someone else's work compared to doing it myself",
+          "coded": "perceived_copying",
+          "novel": false
+        }
+      ],
+      "q7_recommendations": [
+        {
+          "raw": "use it for inspiration for your works instead of fully copy and pasting it",
+          "coded": "use_for_inspiration_not_copying",
+          "novel": false
+        },
+        {
+          "raw": "it should be required for you to search for the information yourself and see if it's correct or not",
+          "coded": "manual_verification_required",
+          "novel": false
+        },
+        {
+          "raw": "I think that even though they generate new information, it should be required for you to search for the information yourself",
+          "coded": "self_verification_requirement",
+          "novel": false
+        },
+        {
+          "raw": "the library they only put like guidelines to use it responsibly",
+          "coded": "responsible_use_guidelines",
+          "novel": false
+        }
+      ],
+      "preferred_tool_reason": {
+        "raw": "I still prefer not to use it because of the discrepancy in the information",
+        "coded": "prefers_non_ai_due_to_info_discrepancy",
+        "novel": true
+      }
+    }
+  },
+  {
+    "student_id": "S9",
+    "session_id": "S8-S9-S10-S11 Interview Transcript",
+    "literacy_start": "basic",
+    "literacy_start_reasoning": "The student initially describes using ChatGPT only to search for information and basic clarification of concepts, indicating limited but existing AI literacy.",
+    "literacy_end": "intermediate",
+    "literacy_end_reasoning": "By the end, the student reports using AI more selectively for suggestions, in-depth research direction, and cross-checking with books and videos, showing a broader and more critical skill set than before.",
+    "overall_sentiment": "positive",
+    "overall_sentiment_reasoning": "The dominant tone is appreciative of AI as a helpful support for research, understanding concepts, and improving efficiency, even though the student notes risks of dependence and the need for checking.",
+    "prior_ai_context": "personal_only",
+    "prior_ai_context_reasoning": "The student says they used ChatGPT before the semester to find information, with no clear evidence of workplace use.",
+    "student_background": "unknown",
+    "student_background_reasoning": "There is no clear signal about nationality, home country, language background, or international status.",
+    "preferred_tool": "ChatGPT_free",
+    "tutor_role": "positively_credited",
+    "tutor_role_reasoning": "The student says discussions with their teacher and classmates, and the teacher emphasizing issues, helped them realise the importance of disclosure and using screenshots.",
+    "template_helpful": "not_mentioned",
+    "template_helpful_reasoning": "The transcript does not mention the Week 2 template or guidelines specifically.",
+    "group_vs_individual_difference": "more_in_individual",
+    "tools_used": [
+      "ChatGPT_free",
+      "Copilot"
+    ],
+    "prior_use_cases": [
+      "personal_queries"
+    ],
+    "academic_use_cases": [
+      "brainstorming",
+      "research",
+      "summarising",
+      "idea_validation",
+      "weekly_tasks",
+      "individual_assignment",
+      "group_assignment"
+    ],
+    "human_in_loop_mentioned": true,
+    "cultural_shift_mentioned": false,
+    "avoided_ai_in_course": false,
+    "avoided_ai_in_course_reasoning": "The student did not say they avoided AI; instead, they used it repeatedly and said they would continue using it selectively.",
+    "prompt_engineering_mentioned": true,
+    "cross_tool_verification": true,
+    "ai_replaces_thinking_concern": true,
+    "language_support_user": false,
+    "ai_for_language_not_ideas": false,
+    "themes": {
+      "q3_strengths": [
+        {
+          "raw": "searching for information",
+          "coded": "information_search",
+          "novel": false
+        },
+        {
+          "raw": "clarify concepts",
+          "coded": "concept_clarification",
+          "novel": false
+        },
+        {
+          "raw": "gather research materials and offer suggest to improve my assessments",
+          "coded": "research_support_for_assessments",
+          "novel": false
+        },
+        {
+          "raw": "maximum the collection or more the information",
+          "coded": "information_collection_expansion",
+          "novel": false
+        },
+        {
+          "raw": "provide more real life case examples",
+          "coded": "real_world_examples",
+          "novel": false
+        },
+        {
+          "raw": "help me better understand for the business cases presentations",
+          "coded": "presentation_support",
+          "novel": false
+        },
+        {
+          "raw": "quickly learn concepts that might to internally seems difficult",
+          "coded": "rapid_concept_learning",
+          "novel": false
+        },
+        {
+          "raw": "solve my problems faster and to complete assessment more efficiently",
+          "coded": "efficiency",
+          "novel": false
+        },
+        {
+          "raw": "helped me to give up presentations or creating or use chargeability to creating a short videos",
+          "coded": "multimodal_content_creation",
+          "novel": true
+        },
+        {
+          "raw": "open my thinking",
+          "coded": "idea_generation_broadening",
+          "novel": false
+        }
+      ],
+      "q4_limitations": [
+        {
+          "raw": "it depends on how you ask a question",
+          "coded": "prompt_sensitivity",
+          "novel": false
+        },
+        {
+          "raw": "it may be repeat explanations of the concept",
+          "coded": "repetitive_explanations",
+          "novel": false
+        },
+        {
+          "raw": "provide a very brief answers",
+          "coded": "brief_outputs",
+          "novel": false
+        },
+        {
+          "raw": "can lead to dependence on it",
+          "coded": "dependence_risk",
+          "novel": false
+        },
+        {
+          "raw": "difficult to dent Mayor whether the output from AI is in in sodate",
+          "coded": "output_verification_difficulty",
+          "novel": false
+        },
+        {
+          "raw": "the process cannot be monitored",
+          "coded": "unmonitored_use",
+          "novel": true
+        },
+        {
+          "raw": "in deep research I still prefer reading books, check related video materials",
+          "coded": "insufficient_for_deep_research",
+          "novel": false
+        },
+        {
+          "raw": "not as intelligent as I thought",
+          "coded": "limited_capability_reappraisal",
+          "novel": true
+        }
+      ],
+      "q6_ethics": [
+        {
+          "raw": "I realised how important it is",
+          "coded": "ethical_awareness_from_discussion",
+          "novel": true
+        },
+        {
+          "raw": "I plan to use screenshots to show how interacted with the chativity",
+          "coded": "transparency_via_screenshots",
+          "novel": true
+        },
+        {
+          "raw": "only use the tractivity at the tool to assess to with my work and to maintain the original of my assessments",
+          "coded": "maintain_original_work",
+          "novel": false
+        },
+        {
+          "raw": "the father checking is necessary",
+          "coded": "fact_checking_necessary",
+          "novel": false
+        },
+        {
+          "raw": "learn and understand beforehand",
+          "coded": "prior_knowledge_required",
+          "novel": false
+        },
+        {
+          "raw": "you should do some your homework and understand the basic concept at first",
+          "coded": "self_preparation_before_ai_use",
+          "novel": false
+        },
+        {
+          "raw": "AI should be playing a more of an A support supportative role",
+          "coded": "supportive_role_for_ai",
+          "novel": false
+        },
+        {
+          "raw": "students... maybe should have intelligent to use AI",
+          "coded": "responsible_ai_use",
+          "novel": true
+        },
+        {
+          "raw": "maintained to be able to communicate and interaction with your classmate and the teachers",
+          "coded": "human_interaction_preservation",
+          "novel": true
+        },
+        {
+          "raw": "encourage me to be more responsible",
+          "coded": "accountability_prompting",
+          "novel": true
+        }
+      ],
+      "q7_recommendations": [
+        {
+          "raw": "students to use AI tools to research information and combine that their own experience",
+          "coded": "blend_ai_with_personal_experience",
+          "novel": true
+        },
+        {
+          "raw": "comply materials for the presentations and discussion",
+          "coded": "student_generated_presentation_materials",
+          "novel": true
+        },
+        {
+          "raw": "Foster bring more interaction among the peers",
+          "coded": "peer_interaction_enhancement",
+          "novel": true
+        },
+        {
+          "raw": "use screenshots to show how interacted with the chativity",
+          "coded": "document_ai_use",
+          "novel": true
+        },
+        {
+          "raw": "if the machine learning research... my answer or the question AI search for may become someone else answers",
+          "coded": "authorship_identity_concern",
+          "novel": true
+        }
+      ],
+      "preferred_tool_reason": {
+        "raw": "the ChatGPT to find some information",
+        "coded": "prefers_chatgpt_for_information_search",
+        "novel": false
+      }
+    }
+  },
+  {
+    "student_id": "S10",
+    "session_id": "S8-S9-S10-S11 Interview Transcript",
+    "literacy_start": "basic",
+    "literacy_start_reasoning": "The student came in with some workplace familiarity using ChatGPT to generate writing frameworks, but no university-level experience with referencing or academic AI use.",
+    "literacy_end": "intermediate",
+    "literacy_end_reasoning": "By the end, the student described learning to fact-check AI, compare outputs across sources, understand prompt effects, and use AI as a jumping-off point rather than a source of answers, showing new skills and critical awareness.",
+    "overall_sentiment": "mixed",
+    "overall_sentiment_reasoning": "The student valued AI for brainstorming, frameworks, and technical help, but repeatedly stressed accuracy problems, referencing burden, ethical concerns, and the need to avoid overreliance.",
+    "prior_ai_context": "professional_only",
+    "prior_ai_context_reasoning": "The student said ChatGPT was used in a prior job to help generate bid-response skeletons and noted workplace AI use, with no clear personal or hobby use before the course.",
+    "student_background": "unknown",
+    "student_background_reasoning": "There is no clear signal of being domestic or international beyond saying it was their first university experience.",
+    "preferred_tool": "ChatGPT_free",
+    "tutor_role": "positively_credited",
+    "tutor_role_reasoning": "The student said the tutorial session on referencing for ChatGPT was part of what they learned from the course, indicating the tutors and their guidance were part of the learning experience.",
+    "template_helpful": "yes",
+    "template_helpful_reasoning": "The student explicitly said the template was good and useful, even though they joked it was flagged by Turnitin.",
+    "group_vs_individual_difference": "more_in_individual",
+    "tools_used": [
+      "ChatGPT_free",
+      "Copilot"
+    ],
+    "prior_use_cases": [
+      "work_tasks"
+    ],
+    "academic_use_cases": [
+      "weekly_tasks",
+      "individual_assignment",
+      "brainstorming",
+      "idea_validation",
+      "research"
+    ],
+    "human_in_loop_mentioned": true,
+    "cultural_shift_mentioned": true,
+    "avoided_ai_in_course": true,
+    "avoided_ai_in_course_reasoning": "The student said they tended to avoid using AI as much as possible and would literally avoid it so they did not have to worry about referencing it.",
+    "prompt_engineering_mentioned": true,
+    "cross_tool_verification": true,
+    "ai_replaces_thinking_concern": true,
+    "language_support_user": false,
+    "ai_for_language_not_ideas": false,
+    "themes": {
+      "q3_strengths": [
+        {
+          "raw": "generate sort of almost like a skeleton",
+          "coded": "framework_generation",
+          "novel": false
+        },
+        {
+          "raw": "when you've got a blank page and you would otherwise be staring at that with no idea where to go",
+          "coded": "blank_page_support",
+          "novel": false
+        },
+        {
+          "raw": "a real strength of it can be... write me a programme",
+          "coded": "programming_assistance",
+          "novel": false
+        },
+        {
+          "raw": "very simple programming stuff is very... it handles much, much better",
+          "coded": "simple_code_generation",
+          "novel": false
+        },
+        {
+          "raw": "a good jumping off point to leave me to ask further questions",
+          "coded": "idea_sparking",
+          "novel": false
+        },
+        {
+          "raw": "some sort of firm footing to to decide where to go",
+          "coded": "context_support",
+          "novel": false
+        }
+      ],
+      "q4_limitations": [
+        {
+          "raw": "not so much Dolly. Not really into image generation",
+          "coded": "weak_image_generation_use",
+          "novel": false
+        },
+        {
+          "raw": "Co pilot. I never found much use",
+          "coded": "low_copilot_utility",
+          "novel": false
+        },
+        {
+          "raw": "I found the reference... so hard",
+          "coded": "referencing_difficulty",
+          "novel": false
+        },
+        {
+          "raw": "concern about how accurate some of the information might be",
+          "coded": "accuracy_concerns",
+          "novel": false
+        },
+        {
+          "raw": "it provided a reference, but when I chased that reference down, I found it to be false anyways",
+          "coded": "false_reference_problem",
+          "novel": false
+        },
+        {
+          "raw": "it handles... the more literary sort of aspects of it",
+          "coded": "weakness_in_literary_tasks",
+          "novel": false
+        },
+        {
+          "raw": "if I don't learn anything from it, have I really learnt it?",
+          "coded": "learning_dependency_concern",
+          "novel": false
+        },
+        {
+          "raw": "it's just another thing to look at",
+          "coded": "tool_not_special",
+          "novel": true
+        }
+      ],
+      "q6_ethics": [
+        {
+          "raw": "I tended to avoid using it as much as possible",
+          "coded": "avoidance_due_to_ethics_or_process",
+          "novel": false
+        },
+        {
+          "raw": "it was a requirement and that was honestly what put me off",
+          "coded": "required_use_resistance",
+          "novel": false
+        },
+        {
+          "raw": "I could just write it myself",
+          "coded": "prefer_own_work",
+          "novel": false
+        },
+        {
+          "raw": "concern about how accurate some of the information might be",
+          "coded": "verification_ethic",
+          "novel": false
+        },
+        {
+          "raw": "if I don't learn anything from it, have I really learnt it?",
+          "coded": "authentic_learning_concern",
+          "novel": false
+        },
+        {
+          "raw": "wanting to to show that I'm of being professional in the work that I've done",
+          "coded": "professional_integrity",
+          "novel": false
+        },
+        {
+          "raw": "have you just done it a quick copy and paste from somewhere",
+          "coded": "copy_paste_avoidance",
+          "novel": false
+        },
+        {
+          "raw": "it would be, yeah, almost a fireable offence",
+          "coded": "high_stakes_misuse_risk",
+          "novel": false
+        },
+        {
+          "raw": "it's very much considered just a normal part of life that has to be used",
+          "coded": "normalization_of_ai_use",
+          "novel": true
+        },
+        {
+          "raw": "prioritise people with glasses, for example over over others",
+          "coded": "algorithmic_bias_example",
+          "novel": false
+        }
+      ],
+      "q7_recommendations": [
+        {
+          "raw": "perhaps if there could be some sort of module that shows... problematic outputs from from a Gen AI source",
+          "coded": "module_on_problematic_outputs",
+          "novel": false
+        },
+        {
+          "raw": "the difference in? And what how your prompts can really change the information that you get back",
+          "coded": "prompt_effects_training",
+          "novel": false
+        },
+        {
+          "raw": "socialise this with... speaking to some of my peers",
+          "coded": "peer_discussion_recommendation",
+          "novel": true
+        },
+        {
+          "raw": "look at the back end stuff of parts of AI",
+          "coded": "ai_backend_exploration",
+          "novel": true
+        },
+        {
+          "raw": "being able to Fact Check it against other sources as well",
+          "coded": "fact_checking_emphasis",
+          "novel": false
+        },
+        {
+          "raw": "a general context and background to give you some sort of firm footing",
+          "coded": "foundational_context_needed",
+          "novel": false
+        }
+      ],
+      "preferred_tool_reason": {
+        "raw": "chat jbti was using in my prior job... to help me generate sort of almost like a skeleton",
+        "coded": "preferred_for_framework_generation",
+        "novel": false
+      }
+    }
+  },
+  {
+    "student_id": "S11",
+    "session_id": "S8-S9-S10-S11 Interview Transcript",
+    "literacy_start": "advanced",
+    "literacy_start_reasoning": "The student explicitly says their AI literacy was already quite high before the course and describes extensive prior use across multiple tools and tasks.",
+    "literacy_end": "no_change",
+    "literacy_end_reasoning": "They repeatedly state the subject did not significantly impact their AI literacy and that it was already high before the course.",
+    "overall_sentiment": "positive",
+    "overall_sentiment_reasoning": "Despite some concerns about trust and data privacy, the dominant arc is that AI is very useful, saves time, helps with many tasks, and makes things easier.",
+    "prior_ai_context": "personal_only",
+    "prior_ai_context_reasoning": "The student says they used AI mostly for personal life tasks like nutrition, bank disputes, and general personal use, while explicitly saying professional work cannot be done by AI.",
+    "student_background": "unknown",
+    "student_background_reasoning": "There is no clear signal of domestic or international background such as nationality, home country, language background, or migration status.",
+    "preferred_tool": "ChatGPT_free",
+    "tutor_role": "mentioned_neutral",
+    "tutor_role_reasoning": "Tutors are referenced indirectly through course structure and the student does not clearly praise or criticise them.",
+    "template_helpful": "not_mentioned",
+    "template_helpful_reasoning": "The course Week 2 template or guidelines are never mentioned in the transcript.",
+    "group_vs_individual_difference": "not_mentioned",
+    "tools_used": [
+      "ChatGPT_free",
+      "ChatGPT_plus",
+      "Copilot",
+      "Perplexity"
+    ],
+    "prior_use_cases": [
+      "personal_queries",
+      "other"
+    ],
+    "academic_use_cases": [
+      "brainstorming",
+      "research",
+      "weekly_tasks",
+      "individual_assignment"
+    ],
+    "human_in_loop_mentioned": true,
+    "cultural_shift_mentioned": true,
+    "avoided_ai_in_course": false,
+    "avoided_ai_in_course_reasoning": "The student describes using AI throughout the course for brainstorming, research, coding, paraphrasing, and presentations, with no indication of deliberate avoidance.",
+    "prompt_engineering_mentioned": true,
+    "cross_tool_verification": true,
+    "ai_replaces_thinking_concern": true,
+    "language_support_user": true,
+    "ai_for_language_not_ideas": true,
+    "themes": {
+      "q3_strengths": [
+        {
+          "raw": "it definitely saves time",
+          "coded": "time_saving",
+          "novel": false
+        },
+        {
+          "raw": "I can focus on other things while it's doing the basic things",
+          "coded": "automation_of_basic_tasks",
+          "novel": false
+        },
+        {
+          "raw": "I did use AI to brainstorm ideas more than anything",
+          "coded": "brainstorming_support",
+          "novel": false
+        },
+        {
+          "raw": "it just writes me the whole big essay of that",
+          "coded": "draft_generation",
+          "novel": false
+        },
+        {
+          "raw": "I asked ChatGPT to tell me how to use this piece of code",
+          "coded": "coding_guidance",
+          "novel": false
+        },
+        {
+          "raw": "it gave me 5 versions of answer",
+          "coded": "answer_variations",
+          "novel": true
+        },
+        {
+          "raw": "the copilot actually comes with better links than a ChatGPT",
+          "coded": "better_links_for_references",
+          "novel": false
+        },
+        {
+          "raw": "Google is also generating the AI generated outcome ... and they actually cite them and link them there as well",
+          "coded": "cited_ai_outputs",
+          "novel": true
+        },
+        {
+          "raw": "it actually made things way way easier",
+          "coded": "ease_of_use",
+          "novel": false
+        }
+      ],
+      "q4_limitations": [
+        {
+          "raw": "I couldn't find the references on Internet or on scholar",
+          "coded": "missing_verifiable_references",
+          "novel": false
+        },
+        {
+          "raw": "the paper which AI was actually talking about was a hypothetical paper",
+          "coded": "hallucinated_reference",
+          "novel": false
+        },
+        {
+          "raw": "the foundation wasn't strong enough",
+          "coded": "weak_understanding",
+          "novel": true
+        },
+        {
+          "raw": "I was not fully satisfied",
+          "coded": "low_output_satisfaction",
+          "novel": true
+        },
+        {
+          "raw": "it sounds very AI ish",
+          "coded": "detectable_ai_style",
+          "novel": false
+        },
+        {
+          "raw": "it doesn't know the context ... it doesn't know the background",
+          "coded": "missing_context_awareness",
+          "novel": true
+        },
+        {
+          "raw": "without training they actually produce very, very generic data",
+          "coded": "generic_outputs_without_prompting",
+          "novel": false
+        },
+        {
+          "raw": "it can't be used",
+          "coded": "limited_utility_of_generic_output",
+          "novel": true
+        }
+      ],
+      "q6_ethics": [
+        {
+          "raw": "I wanted to avoid plagiarism",
+          "coded": "plagiarism_avoidance",
+          "novel": false
+        },
+        {
+          "raw": "I didn't want myself to fall in any trouble",
+          "coded": "academic_risk_avoidance",
+          "novel": true
+        },
+        {
+          "raw": "I always feel like I was stealing my personal info",
+          "coded": "privacy_concern",
+          "novel": false
+        },
+        {
+          "raw": "what will it do? What is it saving my data somewhere",
+          "coded": "data_storage_anxiety",
+          "novel": true
+        },
+        {
+          "raw": "I refrained to ask anything very personal",
+          "coded": "self_censorship_for_privacy",
+          "novel": true
+        },
+        {
+          "raw": "if children ... I'm not learning anything so I try and avoid using it",
+          "coded": "dependency_reduces_learning",
+          "novel": false
+        },
+        {
+          "raw": "I 100% believe that the data generated by AI should be verified",
+          "coded": "verification_requirement",
+          "novel": false
+        },
+        {
+          "raw": "double check with the actual links on the Internet",
+          "coded": "fact_checking",
+          "novel": false
+        },
+        {
+          "raw": "if the data is sent to the university or something like",
+          "coded": "institutional_data_sharing_concern",
+          "novel": true
+        },
+        {
+          "raw": "it's not very much safe when it comes to very personal info",
+          "coded": "unsafe_for_sensitive_data",
+          "novel": false
+        }
+      ],
+      "q7_recommendations": [
+        {
+          "raw": "students should be trained on how to ask right questions on how to train AI with right information",
+          "coded": "prompt_training",
+          "novel": false
+        },
+        {
+          "raw": "That should be included initially in the subject",
+          "coded": "include_prompt_training_early",
+          "novel": false
+        },
+        {
+          "raw": "AI literacy must be measured in a way that makes more sense than writing a document",
+          "coded": "alternative_assessment",
+          "novel": true
+        },
+        {
+          "raw": "there is a lot of scope for improvement when it comes to increasing the literacy of students",
+          "coded": "increase_student_literacy",
+          "novel": false
+        },
+        {
+          "raw": "give the whole context to AI now ... and then I read through it and I make my own personal changes",
+          "coded": "contextual_prompting_and_editing",
+          "novel": true
+        },
+        {
+          "raw": "it should be in partnership with us",
+          "coded": "human_ai_partnership",
+          "novel": true
+        },
+        {
+          "raw": "verify the data ... whenever it is pulled from the Internet",
+          "coded": "mandatory_fact_checking",
+          "novel": false
+        }
+      ],
+      "preferred_tool_reason": {
+        "raw": "the copilot actually comes with better links than a ChatGPT",
+        "coded": "better_links_for_references",
+        "novel": false
+      }
+    }
+  }
+]

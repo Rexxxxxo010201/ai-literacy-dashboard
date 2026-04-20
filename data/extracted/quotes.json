@@ -1,0 +1,2168 @@
+[
+  {
+    "student_id": "S1",
+    "question": "Q3",
+    "theme": "basic_ai_literacy",
+    "quote": "my AI literacy, literacy was quite basic."
+  },
+  {
+    "student_id": "S1",
+    "question": "Q3",
+    "theme": "brainstorming",
+    "quote": "I was using it for quite just general queries. And, you know, brainstorming ideas."
+  },
+  {
+    "student_id": "S1",
+    "question": "Q3",
+    "theme": "problem_solving",
+    "quote": "using it for actually like. Like problem solving or like putting in questions and asking it to answer according to what you want."
+  },
+  {
+    "student_id": "S1",
+    "question": "Q3",
+    "theme": "fact_checking",
+    "quote": "just some general knowledge of fact checking questions."
+  },
+  {
+    "student_id": "S1",
+    "question": "Q3",
+    "theme": "analysis_support",
+    "quote": "I have these three ideas, but they're looking like the same idea. So how would I break it down into three different ideas? What would I supposedly have to do?"
+  },
+  {
+    "student_id": "S1",
+    "question": "Q3",
+    "theme": "grammar_and_structure",
+    "quote": "check the grammar and check if the content is well organised, well formatted and I did use generative AI to give me suggestions on how can I restructure my content."
+  },
+  {
+    "student_id": "S1",
+    "question": "Q3",
+    "theme": "research_support",
+    "quote": "I did use it to conduct some sort of industry research."
+  },
+  {
+    "student_id": "S1",
+    "question": "Q3",
+    "theme": "analysis_support",
+    "quote": "I use it to assist me with the stakeholder persona mapping and scenario analysis."
+  },
+  {
+    "student_id": "S1",
+    "question": "Q3",
+    "theme": "comparison",
+    "quote": "I found copilot personally to be much. Opinionated and stronger in analysis as compared to chart GPT."
+  },
+  {
+    "student_id": "S1",
+    "question": "Q3",
+    "theme": "updated_information",
+    "quote": "copilot sort of had things more up to date."
+  },
+  {
+    "student_id": "S1",
+    "question": "Q3",
+    "theme": "summarisation",
+    "quote": "I used it a lot for summarising and just making it much more structured."
+  },
+  {
+    "student_id": "S1",
+    "question": "Q3",
+    "theme": "efficiency",
+    "quote": "AI just makes the the main strength is just in making everything really efficient."
+  },
+  {
+    "student_id": "S1",
+    "question": "Q3",
+    "theme": "feedback",
+    "quote": "what else could I incorporate? Are the is the colour scheme good enough for my topic and all of that?"
+  },
+  {
+    "student_id": "S1",
+    "question": "Q3",
+    "theme": "summarisation",
+    "quote": "I used copilot because I found that to be much more quicker and just much more. Just, you know, in general, just efficient."
+  },
+  {
+    "student_id": "S1",
+    "question": "Q4",
+    "theme": "bias",
+    "quote": "the answer was quite biassed and different."
+  },
+  {
+    "student_id": "S1",
+    "question": "Q4",
+    "theme": "outdated_information",
+    "quote": "there's not a lot of updated information."
+  },
+  {
+    "student_id": "S1",
+    "question": "Q4",
+    "theme": "inaccuracy",
+    "quote": "there were occasional inaccuracies in the outputs."
+  },
+  {
+    "student_id": "S1",
+    "question": "Q4",
+    "theme": "wrong_answers",
+    "quote": "some of the answers were wrong."
+  },
+  {
+    "student_id": "S1",
+    "question": "Q4",
+    "theme": "off_topic_output",
+    "quote": "it kind of got away from what I was asking gave me additional information which I think some people might incorporate which I did not."
+  },
+  {
+    "student_id": "S1",
+    "question": "Q4",
+    "theme": "generalised_answer",
+    "quote": "if it just lacks proper references, that means it's a very generalised answer and I don't think I could use that for my assignments or my report."
+  },
+  {
+    "student_id": "S1",
+    "question": "Q4",
+    "theme": "repeated_outputs",
+    "quote": "we from three different laptops, three different GPT accounts we had put in the questions and it it sort of gave us the same answers"
+  },
+  {
+    "student_id": "S1",
+    "question": "Q4",
+    "theme": "wrong_answers",
+    "quote": "some of the answers were wrong, the charge GPD itself provided me, and I was aware of the right answer."
+  },
+  {
+    "student_id": "S1",
+    "question": "Q6",
+    "theme": "plagiarism",
+    "quote": "I was just afraid if there are, you know the the prompt engineering they'd be providing would be. OK. If it would, if it would be plagiarised and things of that sort."
+  },
+  {
+    "student_id": "S1",
+    "question": "Q6",
+    "theme": "ethical_use",
+    "quote": "we were exposed to ethically use it, which I think was a really good exposure."
+  },
+  {
+    "student_id": "S1",
+    "question": "Q6",
+    "theme": "citation",
+    "quote": "I was unaware of how to actually, you know, show that I use generative AI"
+  },
+  {
+    "student_id": "S1",
+    "question": "Q6",
+    "theme": "fact_checking",
+    "quote": "always like fact checking it with my other academic resources and like Google and other engines such as so on."
+  },
+  {
+    "student_id": "S1",
+    "question": "Q6",
+    "theme": "ai_citation",
+    "quote": "I was unable to actually. Ethically, source it because in our assignments we would require to do the citations forb AI as well."
+  },
+  {
+    "student_id": "S1",
+    "question": "Q6",
+    "theme": "cross_reference",
+    "quote": "I will have to Fact Check and cross reference each and everything that I source."
+  },
+  {
+    "student_id": "S1",
+    "question": "Q6",
+    "theme": "plagiarism",
+    "quote": "I was more afraid that I would be plagiarised and it wouldn't come out as the right output"
+  },
+  {
+    "student_id": "S1",
+    "question": "Q6",
+    "theme": "guilt",
+    "quote": "there was definitely a feeling of guilt as to, you know, did I really have to use when Google has better resources?"
+  },
+  {
+    "student_id": "S1",
+    "question": "Q6",
+    "theme": "bias_and_plagiarism",
+    "quote": "citing the resources and citing what information you have got help might help you know reducing risks of bias or plagiarism in the content."
+  },
+  {
+    "student_id": "S1",
+    "question": "Q7",
+    "theme": "citation_template",
+    "quote": "that template gave a very good understanding of how in a box you're supposed to write to the top of the page that you have used generated content and later on how you cite it."
+  },
+  {
+    "student_id": "S1",
+    "question": "Q7",
+    "theme": "case_studies",
+    "quote": "maybe real world case studies or just articles in general on how AI can be implemented would be helpful"
+  },
+  {
+    "student_id": "S1",
+    "question": "Q7",
+    "theme": "workshop",
+    "quote": "a really small like zoom session webinar that could go over it. I think that would be quite helpful."
+  },
+  {
+    "student_id": "S1",
+    "question": "Q7",
+    "theme": "ethics",
+    "quote": "focusing on the whole like, you know, the ethical decision making thing of generative AI could improve like you know, the integration of generative AI into the curriculum"
+  },
+  {
+    "student_id": "S1",
+    "question": "Q7",
+    "theme": "prompt_engineering",
+    "quote": "prompts are very important."
+  },
+  {
+    "student_id": "S1",
+    "question": "Q7",
+    "theme": "prompt_engineering",
+    "quote": "prompt engineering is really, really important."
+  },
+  {
+    "student_id": "S1",
+    "question": "Q8",
+    "theme": "skill_progression",
+    "quote": "before the course, my electricity was very basic level."
+  },
+  {
+    "student_id": "S1",
+    "question": "Q8",
+    "theme": "skill_progression",
+    "quote": "after completing the subject or I knew how to particularly write in my input and our strategy questions in a very. Niche way"
+  },
+  {
+    "student_id": "S1",
+    "question": "Q8",
+    "theme": "skill_progression",
+    "quote": "I would rate my progression as an intermediate to like from a basic to an advanced level."
+  },
+  {
+    "student_id": "S1",
+    "question": "Q8",
+    "theme": "ethical_ai_use",
+    "quote": "I was able to, you know, just. Critically, apply and ethically use these tools in my academic journey."
+  },
+  {
+    "student_id": "S12",
+    "question": "Q1",
+    "theme": "self_assessed_intermediate_literacy",
+    "quote": "I think I will describe my level of understanding to AI tools to intermediate level 'cause."
+  },
+  {
+    "student_id": "S12",
+    "question": "Q1",
+    "theme": "translation_and_proofreading_use",
+    "quote": "I normally just use it for translation and also help me to like proofreading some of my. Emails or some? Messages that I write it on English, so I'll use chatbot to help me to proofreading, to to check in with my grandma are also changing the tone that I should use."
+  },
+  {
+    "student_id": "S12",
+    "question": "Q1",
+    "theme": "weekly_submission_use",
+    "quote": "And once this class started, I use it. To basically to help me with the weekly submissions."
+  },
+  {
+    "student_id": "S12",
+    "question": "Q1",
+    "theme": "no_literacy_gain_from_course",
+    "quote": "This course. Probably didn't like really improve my understanding. Of like to like AI tools because I think I have a pretty good like understanding to AI tools so."
+  },
+  {
+    "student_id": "S12",
+    "question": "Q1",
+    "theme": "intermediate_not_expert",
+    "quote": "I would still define my level like as an intermediate level, but I'll know those concepts, but I just don't have like enough time to explore the other options."
+  },
+  {
+    "student_id": "S12",
+    "question": "Q2",
+    "theme": "brainstorming_and_overview",
+    "quote": "I normally use charge BT for the weekly submission and also my assignment two and the group assignments, especially when I try to brainstorm me or get the overview of the some topics that I'm not familiar with."
+  },
+  {
+    "student_id": "S12",
+    "question": "Q2",
+    "theme": "self_research_preference",
+    "quote": "I prefer to do my own like research to understand the topic."
+  },
+  {
+    "student_id": "S12",
+    "question": "Q2",
+    "theme": "trust_self_more",
+    "quote": "So if I have to choose probably no. So I will like trust myself more. I think."
+  },
+  {
+    "student_id": "S12",
+    "question": "Q3",
+    "theme": "concept_breakdown",
+    "quote": "I think the AI tool like helps me like really breaks down all the concepts and help me like understand the. The concepts or more so I was, think I would say the strength of the tools will be something that I am not very familiar with."
+  },
+  {
+    "student_id": "S12",
+    "question": "Q4",
+    "theme": "diagram_task_failure",
+    "quote": "I encountered the problem with creating the diagram."
+  },
+  {
+    "student_id": "S12",
+    "question": "Q4",
+    "theme": "self_completion_after_failure",
+    "quote": "I still have to, like do it myself."
+  },
+  {
+    "student_id": "S12",
+    "question": "Q5",
+    "theme": "privacy_concern",
+    "quote": "I start to think about my privacy in AI tools like I feel like like my charge BT knows me too much."
+  },
+  {
+    "student_id": "S12",
+    "question": "Q5",
+    "theme": "academic_integrity_and_citation",
+    "quote": "I know it can be used as long as it satisfy the academic integrity and being properly cited."
+  },
+  {
+    "student_id": "S12",
+    "question": "Q5",
+    "theme": "tool_restrictions_differ_by_course",
+    "quote": "One of the other courses. Is open to use. Is open to use AI subject as AI tools. Some of the class didn't say you cannot use and also I have one subject that coordinator like explicitly said we cannot use AI tools."
+  },
+  {
+    "student_id": "S12",
+    "question": "Q6",
+    "theme": "course_support_on_citation",
+    "quote": "This class gives me more understanding in terms of how to site site the that I have been using AI and how do the how do I like properly introduce AI into my academic study?"
+  },
+  {
+    "student_id": "S12",
+    "question": "Q6",
+    "theme": "needs_more_ethics_guidance",
+    "quote": "I am actually lacking of knowledge about like the ethic, ethics of generative AII."
+  },
+  {
+    "student_id": "S12",
+    "question": "Q6",
+    "theme": "guidelines_for_public",
+    "quote": "Maybe academia? Field should give like guidelines or like the research to support the ethics, the understanding of general public's to the AI tools."
+  },
+  {
+    "student_id": "S12",
+    "question": "Q7",
+    "theme": "cross_check_if_needed",
+    "quote": "If I think this task needs to be cross check in, then I'll go to check whether in the like a research paper database or like do some like online checking."
+  },
+  {
+    "student_id": "S12",
+    "question": "Q7",
+    "theme": "bias_management_uncertain",
+    "quote": "I haven't find a good way to manage the risk of biases 'cause I pretty much use my own judgement to decide it."
+  },
+  {
+    "student_id": "S12",
+    "question": "Q7",
+    "theme": "self_regulation_against_plagiarism",
+    "quote": "I believe in the academic integrity, so I wouldn't plagiarism, but I think I think this is also. Can only be managed by everyone themselves."
+  },
+  {
+    "student_id": "S12",
+    "question": "Q7",
+    "theme": "recommend_more_reading_materials",
+    "quote": "Maybe like more reading materials. To give us the ideas about the Advanced Research of generative AI tools will be my recommendation to the course, because like before, I don't know the ethic issues of using AI tools."
+  },
+  {
+    "student_id": "S12",
+    "question": "Q8",
+    "theme": "paying_for_premium",
+    "quote": "I normally use it for the unlimited answer and responses, and also like it can read the screenshots that I provided to to it."
+  },
+  {
+    "student_id": "S12",
+    "question": "Q8",
+    "theme": "database_security_concern",
+    "quote": "There is like more concern with uploading your database to to the you know the the tools."
+  },
+  {
+    "student_id": "S13",
+    "question": "Q1",
+    "theme": "ai_literacy_definition",
+    "quote": "it means that I I can make a conclusion of all all what I know in the AI."
+  },
+  {
+    "student_id": "S13",
+    "question": "Q2",
+    "theme": "tool_usage",
+    "quote": "I usually use chatter gbt and I also use corpora to sell them."
+  },
+  {
+    "student_id": "S13",
+    "question": "Q3",
+    "theme": "understanding_time_saving",
+    "quote": "I can upload it into Chatter GPG so that I can learn some. Make let him to make a conclusion for me to help me to get a better understanding, to reduce my time."
+  },
+  {
+    "student_id": "S13",
+    "question": "Q3",
+    "theme": "planning_support",
+    "quote": "I often use it to. Make him make it to help me make a a future plan when I want to."
+  },
+  {
+    "student_id": "S13",
+    "question": "Q3",
+    "theme": "translation_support",
+    "quote": "it will often helps me to. Gets get through. Some. Often led him to help me to translate into my. My language. My country into, such as in I will translate into Chinese"
+  },
+  {
+    "student_id": "S13",
+    "question": "Q3",
+    "theme": "localized_search",
+    "quote": "let him to find this sound familiar files. That can help me for better understanding such as I always use some literature, some English literature or some English. This types of knowledge so that I can put it into GPT, so let him to tell me find some familiar files in China."
+  },
+  {
+    "student_id": "S13",
+    "question": "Q3",
+    "theme": "idea_generation",
+    "quote": "The AI tool they told me that I can. I can do something from from different. Different part or different topic that I didn't I didn't notice or I didn't know."
+  },
+  {
+    "student_id": "S13",
+    "question": "Q3",
+    "theme": "better_understanding",
+    "quote": "I think AI really did really helps me to. To get to help me have a better understanding."
+  },
+  {
+    "student_id": "S13",
+    "question": "Q4",
+    "theme": "copyright_restrictions",
+    "quote": "the GPD told me that there was a there was a copyright restrictions it it were, and it says that it cannot help me to. Make a make a different types of this form."
+  },
+  {
+    "student_id": "S13",
+    "question": "Q4",
+    "theme": "visual_content_limits",
+    "quote": "So this is I think this is the restriction one of the. In one of my cousin worker, it were told it. I should draw a picture that. Here's the picture that I should use the cartoon. I should use that pattern form to replace the original 1."
+  },
+  {
+    "student_id": "S13",
+    "question": "Q4",
+    "theme": "aesthetic_restrictions",
+    "quote": "I think it's also limited in the nearly years it's becomes. In in recently it will be more and more restriction for the for the. Or the aesthetic condition of considerations."
+  },
+  {
+    "student_id": "S13",
+    "question": "Q4",
+    "theme": "creativity_loss",
+    "quote": "Sometimes it it work. Close stop my creativity, yeah."
+  },
+  {
+    "student_id": "S13",
+    "question": "Q6",
+    "theme": "trust_when_sources_provided",
+    "quote": "If I see the Password's name or I see some. Really site so that I can search it. From Google that I can see the riority paper. Then I will trust him."
+  },
+  {
+    "student_id": "S13",
+    "question": "Q6",
+    "theme": "avoid_plagiarism",
+    "quote": "I think I always use gpt Big M voice such as I I always such as idea or some? Different Pacific walk that can avoid. Let him let the GPT avoid the current collusion."
+  },
+  {
+    "student_id": "S13",
+    "question": "Q6",
+    "theme": "original_work",
+    "quote": "I always do this before and if it actually. Become current. Can I will pick up, pick some point that I think it is? Forbidden and and write down the right thing. Into my my homework or my assignment."
+  },
+  {
+    "student_id": "S13",
+    "question": "Q6",
+    "theme": "partial_ai_use",
+    "quote": "I I always just pick up the GPS. 30% of the their idea and makes my own. Own own idea and I I will always mix them together to get to the. Uh answer, I really want."
+  },
+  {
+    "student_id": "S13",
+    "question": "Q7",
+    "theme": "deeper_thinking",
+    "quote": "I hope it will be more deeper thinking and get some. Get a wider idea."
+  },
+  {
+    "student_id": "S13",
+    "question": "Q7",
+    "theme": "more_sources",
+    "quote": "I think it will be more better if that if the generator AI told me some that is the information. Because the the the earlier of the new, the news is. Better for the lettuce information."
+  },
+  {
+    "student_id": "S13",
+    "question": "Q7",
+    "theme": "check_with_google",
+    "quote": "I will check for the Google or something else to make compare."
+  },
+  {
+    "student_id": "S13",
+    "question": "Q7",
+    "theme": "prompt_with_own_ideas",
+    "quote": "I think I should make the when I wants to use the generate AI tool with the assignment tool, I should put the all the. All my idea with the assignment tool to feed the GPT and let him become thinking like me"
+  },
+  {
+    "student_id": "S13",
+    "question": "Q7",
+    "theme": "creativity_concern",
+    "quote": "I think it's a. It's a kind. It's a mostly. Uh. Killed my creativity."
+  },
+  {
+    "student_id": "S14",
+    "question": "Q3",
+    "theme": "source_reference_finding",
+    "quote": "generative AI, especially copilot, is very strong in fighting source references."
+  },
+  {
+    "student_id": "S14",
+    "question": "Q3",
+    "theme": "grammar_and_drafting_refinement",
+    "quote": "generative AI is also very strong in like refining the project or refining maybe. Some grammar check and also like help help to refine all the paragraph that I have wrote in my own"
+  },
+  {
+    "student_id": "S14",
+    "question": "Q3",
+    "theme": "conversation_memory_support",
+    "quote": "chat GPD can also remember the previous conversation."
+  },
+  {
+    "student_id": "S14",
+    "question": "Q3",
+    "theme": "idea_expansion",
+    "quote": "the output from generative AI may give me like may give me some thoughts or some ideas that I never think about"
+  },
+  {
+    "student_id": "S14",
+    "question": "Q3",
+    "theme": "practical_for_task_completion",
+    "quote": "I think generative AI is more practical."
+  },
+  {
+    "student_id": "S14",
+    "question": "Q4",
+    "theme": "overreliance_in_group_work",
+    "quote": "we think if we use ChatGPT individually in a group assess assignment that will be easy to to go to the wrong direction to lead by chat GPD."
+  },
+  {
+    "student_id": "S14",
+    "question": "Q4",
+    "theme": "meaning_shift_during_refinement",
+    "quote": "it may change your statement like it will like refining the words with other meanings."
+  },
+  {
+    "student_id": "S14",
+    "question": "Q4",
+    "theme": "source_mismatch_or_made_up_references",
+    "quote": "it also made-up and and like makes makes using different sources for one statement."
+  },
+  {
+    "student_id": "S14",
+    "question": "Q4",
+    "theme": "insufficient_user_understanding",
+    "quote": "if you just ask a generative AI to generate some content for you I think. Those kind of like actions will be very dangerous when using generative AI"
+  },
+  {
+    "student_id": "S14",
+    "question": "Q6",
+    "theme": "verify_before_reuse",
+    "quote": "it is also very important to always check before copy past. All the words into your projects again."
+  },
+  {
+    "student_id": "S14",
+    "question": "Q6",
+    "theme": "avoid_uncritical_acceptance",
+    "quote": "don't just like, take all the points that generative AI give to me"
+  },
+  {
+    "student_id": "S14",
+    "question": "Q6",
+    "theme": "prior_knowledge_required",
+    "quote": "I think in the best case that I have to research about smart office and have a like. Understanding have some understanding about about these things and then check your video will be like good tools to to help us to effectively go for the deep dive into this area"
+  },
+  {
+    "student_id": "S14",
+    "question": "Q6",
+    "theme": "tool_as_support_not_substitute",
+    "quote": "I will still take it as. A as a like refining tool when it comes to academic work."
+  },
+  {
+    "student_id": "S14",
+    "question": "Q7",
+    "theme": "clearer_intro_to_ai_use",
+    "quote": "Maybe it the introduction can be more clearly that that we should tag generative AI as a reference and not just not just like copy past all the contact from generative AI AI things in the first in the first class"
+  },
+  {
+    "student_id": "S14",
+    "question": "Q7",
+    "theme": "prompting_skill_development",
+    "quote": "I can like knowing that what I'm going to write and how kind of statement that I will want to talk about in different tasks and then I will leveraging chat. I will leveraging generative AI to to. Give me some extent opinions about based on my structure and instead of just. Like asking generative AI to do the whole project for me"
+  },
+  {
+    "student_id": "S14",
+    "question": "Q7",
+    "theme": "tutor_guided_ai_workflows",
+    "quote": "my tutor also provide us some like. Angle and some aspect or even some some. Actions that we can we can leverage in generative AI into our project"
+  },
+  {
+    "student_id": "S14",
+    "question": "Q7",
+    "theme": "use_ai_for_simple_admin_tasks",
+    "quote": "maybe for some very simple task like organising the the reference index or organising the this kind of like paperwork and then we can then how we can. Do with generative AI"
+  },
+  {
+    "student_id": "S14",
+    "question": "Q7",
+    "theme": "prompting_skill_development",
+    "quote": "I think right now I can make some better prompts to to really. Get what? Get all the answers and like get the reply that I really need and can help me. To do my work more efficiently."
+  },
+  {
+    "student_id": "S14",
+    "question": "Q3",
+    "theme": "practical_for_task_completion",
+    "quote": "it will extend my my opinions about smart office and generate some different ideas to me."
+  },
+  {
+    "student_id": "S15",
+    "question": "Q3",
+    "theme": "language_refinement",
+    "quote": "I also use chativity and copilot before, and usually it'll be for refining or improving my my paragraph or any kind of resume, cover letter or even some in my academic. Research as well."
+  },
+  {
+    "student_id": "S15",
+    "question": "Q3",
+    "theme": "conciseness_improvement",
+    "quote": "It's just for how they can improve or maybe shorten it to be more concise, more precise and also."
+  },
+  {
+    "student_id": "S15",
+    "question": "Q3",
+    "theme": "quick_word_lookup",
+    "quote": "I sometimes I will look up real quick, then probably the meaning of the word act like use chativity for like some kind of dictionary real quick"
+  },
+  {
+    "student_id": "S15",
+    "question": "Q3",
+    "theme": "news_summarisation",
+    "quote": "they can compile the new the latest news maybe for the day and or they can also explain give me a brief description about. So what is happening with that country or that area?"
+  },
+  {
+    "student_id": "S15",
+    "question": "Q3",
+    "theme": "resource_compilation",
+    "quote": "I use copilot for compiling resources, so I can easily I can easily look up articles when probably we have like a task that we need to have references for application of drones."
+  },
+  {
+    "student_id": "S15",
+    "question": "Q3",
+    "theme": "word_meaning_explanation",
+    "quote": "I think ChatGPT does the one area that varies that. It provides really nice meaning of the word."
+  },
+  {
+    "student_id": "S15",
+    "question": "Q3",
+    "theme": "summarisation",
+    "quote": "It worked pretty well, or any kind of PDF that I uploading, then they can summarise, yeah."
+  },
+  {
+    "student_id": "S15",
+    "question": "Q4",
+    "theme": "hallucinated_content",
+    "quote": "I think the limitation that I encounter with generative AI is the made-up content."
+  },
+  {
+    "student_id": "S15",
+    "question": "Q4",
+    "theme": "source_loss",
+    "quote": "sometimes they made-up with like probably where they compiled different sources, so they they were like unable to keep the original resources maybe."
+  },
+  {
+    "student_id": "S15",
+    "question": "Q4",
+    "theme": "imprecise_output",
+    "quote": "when I use copilot it it will not. You know the result is not as precise."
+  },
+  {
+    "student_id": "S15",
+    "question": "Q4",
+    "theme": "unusable_generated_sources",
+    "quote": "I cannot really use that content or that data because it's not. Original somewhere."
+  },
+  {
+    "student_id": "S15",
+    "question": "Q4",
+    "theme": "overreliance_risk",
+    "quote": "I think that. Not for this subject, but maybe when I learn coding or programming then the researching skill like. Detect troubleshooting or detect the bugs or anything. Maybe I have grown to rely more on the generative AI, which I think is not a good thing so."
+  },
+  {
+    "student_id": "S15",
+    "question": "Q6",
+    "theme": "no_ai_generated_references",
+    "quote": "When the resource that the ChatGPT, or any kind of tool generate and given to me, then is also. This is also. Not like acceptable. Because I need to look up the resource myself."
+  },
+  {
+    "student_id": "S15",
+    "question": "Q6",
+    "theme": "independent_understanding",
+    "quote": "I actually want to develop my own understanding."
+  },
+  {
+    "student_id": "S15",
+    "question": "Q6",
+    "theme": "plagiarism_avoidance",
+    "quote": "plagiarism is something I also want to avoid."
+  },
+  {
+    "student_id": "S15",
+    "question": "Q6",
+    "theme": "need_foundational_knowledge",
+    "quote": "We need to have basic knowledge or understanding about the subject or fact."
+  },
+  {
+    "student_id": "S15",
+    "question": "Q6",
+    "theme": "source_and_answer_verification",
+    "quote": "we also developed the habit to check the sources, the validity of the answer."
+  },
+  {
+    "student_id": "S15",
+    "question": "Q7",
+    "theme": "ai_mechanism_intro",
+    "quote": "it would be also good to have like introduction to the basic what we mechanism of how generative AI works."
+  },
+  {
+    "student_id": "S15",
+    "question": "Q7",
+    "theme": "prompting_guidance",
+    "quote": "maybe guiding on on prompting, yeah."
+  },
+  {
+    "student_id": "S15",
+    "question": "Q7",
+    "theme": "provide_assignment_template",
+    "quote": "the template definitely helps a lot."
+  },
+  {
+    "student_id": "S15",
+    "question": "Q7",
+    "theme": "tool_as_last_resort_for_creation",
+    "quote": "if I want to create something new, maybe this just last tool when it's not like the main source or something?"
+  },
+  {
+    "student_id": "S15",
+    "question": "Q8",
+    "theme": "prefers_chatgpt_for_quick_explanations",
+    "quote": "For example, I would use. I would prefer captivity for quick explanation."
+  },
+  {
+    "student_id": "S2",
+    "question": "Q3",
+    "theme": "idea_generation",
+    "quote": "sometimes if I'm very blank that I don't know how to even approach the the problem statement like sometimes."
+  },
+  {
+    "student_id": "S2",
+    "question": "Q3",
+    "theme": "problem_starting_support",
+    "quote": "I would just dump everything like whatever I have in the mind or even if I don't have anything, I would just ask for the AI tools to give me some ideas or else how should I start the."
+  },
+  {
+    "student_id": "S2",
+    "question": "Q3",
+    "theme": "combined_resource_use",
+    "quote": "It is both ways like. Getting the. Knowledge from both the the. Resources and whatever is mentioned in the pre readings or lectures and copalities combination of everything I would say."
+  },
+  {
+    "student_id": "S2",
+    "question": "Q3",
+    "theme": "curriculum_alignment_filter",
+    "quote": "if it is aligning with our curriculum or whatever, we are learning during the lectures and. The Prereadings and everything. So if it is aligning with that then only I have used it like in that cases only I have used it otherwise no."
+  },
+  {
+    "student_id": "S2",
+    "question": "Q3",
+    "theme": "referencing_support",
+    "quote": "we have to reference it again at the, you know, the we have to acknowledge that we have used. This tool so I think it was a copilot that we were allowed as per my knowledge."
+  },
+  {
+    "student_id": "S2",
+    "question": "Q4",
+    "theme": "generic_outputs",
+    "quote": "if someone for the assignments. If we are getting the same question and there are 50 students and everyone is typing the same question in the prompt like in the copilot there it it would almost generate more or less the same answer"
+  },
+  {
+    "student_id": "S2",
+    "question": "Q4",
+    "theme": "needs_human_judgment",
+    "quote": "I wouldn't take it blindly from it."
+  },
+  {
+    "student_id": "S2",
+    "question": "Q4",
+    "theme": "format_uncertainty",
+    "quote": "I mean basically there wasn't any format. I feel I was new here. I did not know like how to put the appendix reference and. Basically the the assignment format."
+  },
+  {
+    "student_id": "S2",
+    "question": "Q4",
+    "theme": "initial_learning_difficulty",
+    "quote": "First week was very stressful, like I couldn't understand anything."
+  },
+  {
+    "student_id": "S2",
+    "question": "Q4",
+    "theme": "insufficient_answer_quality",
+    "quote": "if I'm not satisfied with the answer it gives me, then I will just try to use some other resources like probably I'll just Google it up or search in, you know, in some probably I'll try to use some other resources if I'm not satisfied with the answer."
+  },
+  {
+    "student_id": "S2",
+    "question": "Q6",
+    "theme": "no_copy_paste",
+    "quote": "you just cannot copy paste and everything you have to. Rephrase it and try to get just the ideas."
+  },
+  {
+    "student_id": "S2",
+    "question": "Q6",
+    "theme": "acknowledgement_requirement",
+    "quote": "we have to reference it again at the, you know, the we have to acknowledge that we have used."
+  },
+  {
+    "student_id": "S2",
+    "question": "Q6",
+    "theme": "use_restrictions_needed",
+    "quote": "they should definitely have some restrictions like you know some rules or you have to use only this much percentage or some minimum criteria."
+  },
+  {
+    "student_id": "S2",
+    "question": "Q6",
+    "theme": "rule_awareness",
+    "quote": "make students aware that these are the rules and restrictions that you follow this and if not this case then probably come up with your own ideas and all."
+  },
+  {
+    "student_id": "S2",
+    "question": "Q7",
+    "theme": "provide_assignment_template",
+    "quote": "when the subject coordinator and the tutor, I think when they decided to come up with the template and everything, I feel that that made much more easier."
+  },
+  {
+    "student_id": "S2",
+    "question": "Q7",
+    "theme": "clear_format_guidance",
+    "quote": "they had proper format and for each."
+  },
+  {
+    "student_id": "S2",
+    "question": "Q7",
+    "theme": "concise_guidelines",
+    "quote": "Probably a simple one page. You know the four blocks, like Do's don't's."
+  },
+  {
+    "student_id": "S2",
+    "question": "Q7",
+    "theme": "limited_ai_use_policy",
+    "quote": "you can allow them but with you know like minimum you can just give some restrictions and rules that OK you'll use it but only this percentage or this much only don't go beyond that is what I feel."
+  },
+  {
+    "student_id": "S2",
+    "question": "Q7",
+    "theme": "rubric_aligned_guidance",
+    "quote": "if this is the marking scheme, this is my answer. And if I want to have it in hundred was which ones should I keep and which one should I eliminate? Or which one do I need to enhance it to fewer words?"
+  },
+  {
+    "student_id": "S4",
+    "question": "Q1",
+    "theme": "ai_literacy_self_assessment",
+    "quote": "I think my AI literacy level might be intermediate because I use it quite often."
+  },
+  {
+    "student_id": "S4",
+    "question": "Q3",
+    "theme": "writing_refinement",
+    "quote": "I just use it to refine my paragraph 'cause I'm not that good at writing so, but I feel like when I'm using AII don't really ask it to generate. Something. From scratch for me, I will always give it. Give it something for us and then ask for feedback and also just ask it to refi it instead of asking to like, do everything for me directly and then."
+  },
+  {
+    "student_id": "S4",
+    "question": "Q3",
+    "theme": "summarization_support",
+    "quote": "I sometime ask it to summarize stuff for me, like if there's."
+  },
+  {
+    "student_id": "S4",
+    "question": "Q3",
+    "theme": "tutor_support",
+    "quote": "I feel like it's like a like 24 hours tutor for me and I can check everything if it's correct or if I misunderstand anything and then it will count me it's right."
+  },
+  {
+    "student_id": "S4",
+    "question": "Q3",
+    "theme": "brainstorming_constraint",
+    "quote": "I also use it to brainstorm some time, but I actually don't like don't want to use it that much in this part because it will kind of constraint my creativity and also will lead me to what the answering me yeah, but oh, and then this like that."
+  },
+  {
+    "student_id": "S4",
+    "question": "Q3",
+    "theme": "coding_starter_help",
+    "quote": "I also use it to do the coding. I think it's quite useful because. It's. Like type consuming to start coding. From scratch."
+  },
+  {
+    "student_id": "S4",
+    "question": "Q3",
+    "theme": "group_idea_options",
+    "quote": "So sometime we will just like ask to chat to BT to give us some options. So we can just discuss which one is better."
+  },
+  {
+    "student_id": "S4",
+    "question": "Q4",
+    "theme": "human_authorship",
+    "quote": "I will just still. Write the I was still write the answer myself 1st and then I just get with them and then it can like check the grammar or like refineing the. The right thing and yeah."
+  },
+  {
+    "student_id": "S4",
+    "question": "Q4",
+    "theme": "non_holistic_information",
+    "quote": "I felt like sometime the information gave it's not that holistic."
+  },
+  {
+    "student_id": "S4",
+    "question": "Q4",
+    "theme": "prompt_bound_output",
+    "quote": "it might just. Giving something based on what you ask, but then after I getting those answer or information I can judge by myself or I can think about is there."
+  },
+  {
+    "student_id": "S4",
+    "question": "Q4",
+    "theme": "iterative_clarification",
+    "quote": "Is there any other things I need to take care of as well and then I can just keep asking for further. Information or confirmation and then that's how it will be more. Like structured."
+  },
+  {
+    "student_id": "S4",
+    "question": "Q6",
+    "theme": "human_decision_authority",
+    "quote": "Like human is still quite important in the process. Because like AI, they just gave us a lot of information and suggestion. But human is still the one who make the decision."
+  },
+  {
+    "student_id": "S4",
+    "question": "Q6",
+    "theme": "self_judgement",
+    "quote": "I can judge by myself or I can think about is there. Is there any other things I need to take care of as well"
+  },
+  {
+    "student_id": "S4",
+    "question": "Q7",
+    "theme": "integrated_ai_training",
+    "quote": "They also use AI tools so they will teach how to use these tool to like elaborate. Our like works."
+  },
+  {
+    "student_id": "S4",
+    "question": "Q7",
+    "theme": "time_limited_usefulness",
+    "quote": "For the first one, I would say. Because the time is very limited, so it's very useful to use dosai tool and for me I think I use it as the same way."
+  },
+  {
+    "student_id": "S4",
+    "question": "Q7",
+    "theme": "maintain_self_written_work",
+    "quote": "I mentioned that I would just still. Write the I was still write the answer myself 1st and then I just get with them and then it can like check the grammar or like refineing the. The right thing and yeah."
+  },
+  {
+    "student_id": "S3",
+    "question": "Q1",
+    "theme": "ai_tools_used",
+    "quote": "I have ChatGPT pass. So I pay pay for their subscription service. And yes, I do. And I also use copilot in GitHub as well. Sorry, not GitHub BS code. Excuse me."
+  },
+  {
+    "student_id": "S3",
+    "question": "Q3",
+    "theme": "efficiency",
+    "quote": "In terms of efficiency, I think ChatGPT is better."
+  },
+  {
+    "student_id": "S3",
+    "question": "Q3",
+    "theme": "paid_version_advantage",
+    "quote": "ChatGPT Plus is a nine out of 10. And copilot is A7."
+  },
+  {
+    "student_id": "S3",
+    "question": "Q3",
+    "theme": "tool_comparison",
+    "quote": "So ChatGPT is more of a general specialist, but also I feel like ChatGPT is much more useful than copilot as well."
+  },
+  {
+    "student_id": "S3",
+    "question": "Q3",
+    "theme": "task_suitability",
+    "quote": "I've always gotten copilot to just do the the inefficient tasks that you I would say I'll delete delete every sort of iteration of this particular function because I changed my mind, I wanted to."
+  },
+  {
+    "student_id": "S3",
+    "question": "Q3",
+    "theme": "time_saving",
+    "quote": "it saves me a lot of time."
+  },
+  {
+    "student_id": "S3",
+    "question": "Q3",
+    "theme": "article_summarization",
+    "quote": "It helps me dissect existing articles, so I have if I have an article in front of me that I have to read which is maybe 50 pages long, all I need to do is copy it and paste it into the into GPT and ask it for the main points so it it saves a lot of leg work when it comes to important stuff or important aspects of this home."
+  },
+  {
+    "student_id": "S3",
+    "question": "Q3",
+    "theme": "language_conversion",
+    "quote": "My group I I only had one other group member and she did use ChatGPT, but she used ChatGPT to convert her assignments because she's Chinese."
+  },
+  {
+    "student_id": "S3",
+    "question": "Q3",
+    "theme": "language_support",
+    "quote": "So in terms of language conversion, it's a really good tool. It's a very good tool because an assignment that's written and no offense to internationals, but I mean I would feel the same way if I was writing in Spanish."
+  },
+  {
+    "student_id": "S3",
+    "question": "Q3",
+    "theme": "coding_support",
+    "quote": "I've used it in coding subjects where I've had it code up. I've had it code up a full project in before and I've used that as a framework. To create my own project."
+  },
+  {
+    "student_id": "S3",
+    "question": "Q4",
+    "theme": "learning_tradeoff",
+    "quote": "that does not assist with a learning experience in any shape sensor form."
+  },
+  {
+    "student_id": "S3",
+    "question": "Q4",
+    "theme": "learning_tradeoff",
+    "quote": "If you have something generate the answer for you. How the hell is somebody going to be able to learn?"
+  },
+  {
+    "student_id": "S3",
+    "question": "Q4",
+    "theme": "context_limit",
+    "quote": "with your bigger projects, it can't process the best way."
+  },
+  {
+    "student_id": "S3",
+    "question": "Q4",
+    "theme": "output_degradation",
+    "quote": "the more code that I feed it, the worse the quality of its output, which is interesting."
+  },
+  {
+    "student_id": "S3",
+    "question": "Q4",
+    "theme": "robotic_style",
+    "quote": "it sounds robotic and I know you know how your the people around you speak."
+  },
+  {
+    "student_id": "S3",
+    "question": "Q4",
+    "theme": "limited_context_processing",
+    "quote": "ChatGPT for example can only take so much information."
+  },
+  {
+    "student_id": "S3",
+    "question": "Q4",
+    "theme": "reduced_creativity",
+    "quote": "I don't feel like I get to be creative when I use generative AI."
+  },
+  {
+    "student_id": "S3",
+    "question": "Q4",
+    "theme": "time_saving",
+    "quote": "The main sort of obviously the main benefit with generative AI is saving time."
+  },
+  {
+    "student_id": "S3",
+    "question": "Q4",
+    "theme": "resource_gathering",
+    "quote": "It's very helpful when I'm. Yes, Sir. Yeah, sure."
+  },
+  {
+    "student_id": "S3",
+    "question": "Q4",
+    "theme": "fairness_concern",
+    "quote": "I feel like I'm guaranteed a higher mark if I use generative AI."
+  },
+  {
+    "student_id": "S3",
+    "question": "Q4",
+    "theme": "source_sourcing",
+    "quote": "I never really. Sort of asked it to sort of source material because usually when I ask for source material I either go to ChatGPT or Google."
+  },
+  {
+    "student_id": "S3",
+    "question": "Q6",
+    "theme": "anti_learning_ethic",
+    "quote": "I have a very strong belief now. I agree with generating AI in the workplace, being very helpful because it gets the mundane work done, but that. Does not assist with a learning experience in any shape sensor form."
+  },
+  {
+    "student_id": "S3",
+    "question": "Q6",
+    "theme": "cheating_incentive",
+    "quote": "they would literally copy the question and paste and you can you can prepare ChatGPT before class."
+  },
+  {
+    "student_id": "S3",
+    "question": "Q6",
+    "theme": "plagiarism_risk",
+    "quote": "I know of a few students who use ChatGPT to write up the entire individual segment, yes."
+  },
+  {
+    "student_id": "S3",
+    "question": "Q6",
+    "theme": "ethics_of_automation",
+    "quote": "if it answers the question or if it does the job for you too holistically, then it's unethical."
+  },
+  {
+    "student_id": "S3",
+    "question": "Q6",
+    "theme": "plagiarism_evasion",
+    "quote": "It didn't get flagged for plagiarism. That's a huge risk."
+  },
+  {
+    "student_id": "S3",
+    "question": "Q6",
+    "theme": "lack_of_respect",
+    "quote": "when I started getting emails from my lecturer that said AI generated, I was like, well, that makes me feel a bit unhappy because AI don't feel like I'm being respected or."
+  },
+  {
+    "student_id": "S3",
+    "question": "Q7",
+    "theme": "remove_ai_from_curriculum",
+    "quote": "I would say separate AI completely. Leave it. Don't you do not use AI within the education system because nobody's actually learning anything."
+  },
+  {
+    "student_id": "S3",
+    "question": "Q7",
+    "theme": "separate_ai_subject",
+    "quote": "Teach AI separately."
+  },
+  {
+    "student_id": "S3",
+    "question": "Q7",
+    "theme": "prompt_engineering_training",
+    "quote": "Sure. Pull it. Prompt engineering. That sounds nice, but have one dedicated subject for that and pull AI completely out of all the subject."
+  },
+  {
+    "student_id": "S3",
+    "question": "Q7",
+    "theme": "controlled_assessment_devices",
+    "quote": "You can't allow students to bring their own computer."
+  },
+  {
+    "student_id": "S3",
+    "question": "Q7",
+    "theme": "locked_down_testing_environment",
+    "quote": "We have computer rooms. We have the resources, have them go to the computer room book. A room and make sure that the software on the computer doesn't let you change. Change pages."
+  },
+  {
+    "student_id": "S3",
+    "question": "Q7",
+    "theme": "introductory_ai_guidance",
+    "quote": "I don't think one week at the beginning regarding the do's and don'ts of chatting. Yeah, it would be good. It gives them awareness and consciousness,"
+  },
+  {
+    "student_id": "S3",
+    "question": "Q7",
+    "theme": "address_incentives",
+    "quote": "you haven't removed the incentive. You this the incentive to do well or get a great mark still sits there."
+  },
+  {
+    "student_id": "S3",
+    "question": "Q7",
+    "theme": "separate_ai_stream",
+    "quote": "create a separate subject or a separate stream for like if you want a fancy title for it."
+  },
+  {
+    "student_id": "S3",
+    "question": "Q2",
+    "theme": "preferred_tool_reason",
+    "quote": "ChatGPT is just simply better."
+  },
+  {
+    "student_id": "S3",
+    "question": "Q2",
+    "theme": "preferred_tool_reason",
+    "quote": "I definitely if you haven't had a look at it, I definitely recommend just paying for one month just to see the difference."
+  },
+  {
+    "student_id": "S5",
+    "question": "Q3",
+    "theme": "better_prompt_understanding",
+    "quote": "ChatGPT had better understanding of what I actually wanted to ask for."
+  },
+  {
+    "student_id": "S5",
+    "question": "Q3",
+    "theme": "more_detailed_information",
+    "quote": "Or pilot used to give me more detailed information, but at the same time it needs to be a bit more specific when I."
+  },
+  {
+    "student_id": "S5",
+    "question": "Q3",
+    "theme": "human_like_interaction",
+    "quote": "it's more human to talk to ChatGPT, if that makes sense, because when I'm trying to talk to ChatGPT, the answers are probably the conversation that I have with ChatGPT. It's more like a human thing"
+  },
+  {
+    "student_id": "S5",
+    "question": "Q3",
+    "theme": "copilot_provided_links",
+    "quote": "ChatGPT used to be like that. Yeah, I know this is the. Then, but I don't want to give you the wrong information, so that's why I don't rely on one specific site or one specific website. So that's why ChatGPT didn't give me any hyperlinks or something, but copilot did."
+  },
+  {
+    "student_id": "S5",
+    "question": "Q3",
+    "theme": "translation_support",
+    "quote": "ChatGPT helps in this case a lot because it knows the that that human touch that yeah, this is the exact meaning or this is the exact for example sometimes I love listening to songs, sometimes I don't get it what the lyrics actually meant. So I ask try to ask ChatGPT about this and. Me a short version of this is what it should mean or something. These are really really really helpful."
+  },
+  {
+    "student_id": "S5",
+    "question": "Q3",
+    "theme": "brainstorming_support",
+    "quote": "I think it's really important to use shared GPT for brainstorming sessions."
+  },
+  {
+    "student_id": "S5",
+    "question": "Q3",
+    "theme": "academic_understanding_support",
+    "quote": "I would believe that it really, really really helped me to understand what I am going for and because of that. It it help me deal with the new stuff that I might have struggled with and because of shared Gpdi didn't."
+  },
+  {
+    "student_id": "S5",
+    "question": "Q4",
+    "theme": "needs_more_specific_prompts",
+    "quote": "copilot used to give me more detailed information, but at the same time it needs to be a bit more specific when I."
+  },
+  {
+    "student_id": "S5",
+    "question": "Q4",
+    "theme": "no_source_links",
+    "quote": "ChatGPT didn't give me any hyperlinks or something, but copilot did."
+  },
+  {
+    "student_id": "S5",
+    "question": "Q4",
+    "theme": "limited_novel_creativity",
+    "quote": "the problem is about the creativity. It's still a yes and a no. It's because when it comes to designing or probably image or probably any kind of other."
+  },
+  {
+    "student_id": "S5",
+    "question": "Q4",
+    "theme": "general_ai_limitations",
+    "quote": "AI is really capable of. Introducing. New things to us, I think I I mean. Creativity comes from the human mind,"
+  },
+  {
+    "student_id": "S5",
+    "question": "Q4",
+    "theme": "accuracy_limitations",
+    "quote": "it needs to be more accurate, because sometimes even after if you feel like chatty PDS correct is really not so, it needs to be more accurate."
+  },
+  {
+    "student_id": "S5",
+    "question": "Q6",
+    "theme": "paraphrase_to_disguise_ai_use",
+    "quote": "I can just copy everything from ChatGPT, use it in a Grammarly or something else, to paraphrase my whole thing, and then I just say that no, it's something that I did by myself."
+  },
+  {
+    "student_id": "S5",
+    "question": "Q6",
+    "theme": "detection_difficulty",
+    "quote": "There's no way to check it right."
+  },
+  {
+    "student_id": "S5",
+    "question": "Q6",
+    "theme": "disclose_ai_use",
+    "quote": "ethically. Copying ChatGPT, or taking helpful ChatGPT is completely fine, but you need to mention that in your reports that yeah, this is this is where I use ChatGPT and I think personally that is fine, but there should be a a line which you should not cross and that's about it."
+  },
+  {
+    "student_id": "S5",
+    "question": "Q6",
+    "theme": "responsible_use",
+    "quote": "you should know what to do and what not to do"
+  },
+  {
+    "student_id": "S5",
+    "question": "Q6",
+    "theme": "transparency_requirement",
+    "quote": "even if you do use ChatGPT or something, you should mention it."
+  },
+  {
+    "student_id": "S5",
+    "question": "Q6",
+    "theme": "good_vs_bad_use",
+    "quote": "if you use it for good purposes, it's good for you. But if you use it for bad purposes, it's bad for you."
+  },
+  {
+    "student_id": "S5",
+    "question": "Q7",
+    "theme": "provide_prompt_templates",
+    "quote": "the templates that Fabian gave us was really very, very, very helpful"
+  },
+  {
+    "student_id": "S5",
+    "question": "Q7",
+    "theme": "teach_proper_prompting",
+    "quote": "Fabian actually took his time and then he explained it to me that this is not how it works. And this is not how it's supposed to work."
+  },
+  {
+    "student_id": "S5",
+    "question": "Q7",
+    "theme": "offer_preclass_training",
+    "quote": "Personally, I would believe yes it would, because like I said it it, it was pretty easy for me to catch up that if it doesn't necessarily mean everyone would have the same comfort comfort in that so."
+  },
+  {
+    "student_id": "S5",
+    "question": "Q7",
+    "theme": "more_ai_training",
+    "quote": "More training for chat gpty guess because it needs to be more human. It needs to be more accurate, because sometimes even after if you feel like chatty PDS correct is really not so, it needs to be more accurate."
+  },
+  {
+    "student_id": "S5",
+    "question": "Q7",
+    "theme": "update_training_data",
+    "quote": "integration of new. Data, or probably more, just a minute. Sorry about that."
+  },
+  {
+    "student_id": "S6",
+    "question": "Q3",
+    "theme": "assignment_support",
+    "quote": "after starting my semester I used most of it for my assignments and also if I didn't understand any questions of the assignments, the ChatGPT helped me."
+  },
+  {
+    "student_id": "S6",
+    "question": "Q3",
+    "theme": "summarization_support",
+    "quote": "when I didn't got get the chance to attend it, I will just type in the ChatGPT about my. This is my course and this is what my teacher taught me. And all of that. And Saturday would summarize everything in there."
+  },
+  {
+    "student_id": "S6",
+    "question": "Q3",
+    "theme": "source_traceability",
+    "quote": "Copilot used to give the hyperlink and all of that, but honestly speaking, I found chatty more easier because ChatGPT could understand because because of my history that ChatGPT had always been tracking."
+  },
+  {
+    "student_id": "S6",
+    "question": "Q3",
+    "theme": "brainstorming_support",
+    "quote": "It's it's kind of time saving sometimes because. If we don't have to. Think a lot sometimes and that's is that is the time saving."
+  },
+  {
+    "student_id": "S6",
+    "question": "Q3",
+    "theme": "presentation_ideation",
+    "quote": "it gives me some ideas to how do I give the presentations. How do I? Work the project. And everything."
+  },
+  {
+    "student_id": "S6",
+    "question": "Q4",
+    "theme": "cannot_fully_rely",
+    "quote": "We cannot rely on the chat GP. We cannot depend on the chat GP because just answer the questions."
+  },
+  {
+    "student_id": "S6",
+    "question": "Q4",
+    "theme": "outdated_information",
+    "quote": "it doesn't give the right now answers. I mean, what happens in the present? What is happening in the present but it gives past answers so I quite not depend on the present if I want something, but the present news."
+  },
+  {
+    "student_id": "S6",
+    "question": "Q4",
+    "theme": "creativity_impact",
+    "quote": "Sometimes I feel that it is affecting my creativity."
+  },
+  {
+    "student_id": "S6",
+    "question": "Q4",
+    "theme": "inconsistent_outputs",
+    "quote": "the way we charge gpn copilot, I mean the every AI tool, it was so different."
+  },
+  {
+    "student_id": "S6",
+    "question": "Q4",
+    "theme": "missing_citations",
+    "quote": "because doesn't even give the hyperlink."
+  },
+  {
+    "student_id": "S6",
+    "question": "Q6",
+    "theme": "idea_validation",
+    "quote": "In ethical way is that sometimes we just wanted. If our idea is correct or not."
+  },
+  {
+    "student_id": "S6",
+    "question": "Q6",
+    "theme": "copying_is_unethical",
+    "quote": "Posting the charge of the answers is of course unethical, but. Taking the difference of the charge, DPT is ethical."
+  },
+  {
+    "student_id": "S6",
+    "question": "Q6",
+    "theme": "context_dependent_ethics",
+    "quote": "It kind of depends. Depends on how do we use that tools. So sometimes it ethical and sometimes it's unethical."
+  },
+  {
+    "student_id": "S6",
+    "question": "Q7",
+    "theme": "intro_and_prompt_training",
+    "quote": "I feel they should introduce what charity is, how to use that, and how to use the prompt and everything."
+  },
+  {
+    "student_id": "S6",
+    "question": "Q7",
+    "theme": "structured_skill_progression",
+    "quote": "Since I already told before. I from the beginner I went to the intermediate. So that's how I read like it should be, right in the 12345 or."
+  },
+  {
+    "student_id": "S6",
+    "question": "Q7",
+    "theme": "compare_tools_in_course",
+    "quote": "I think it's good because we are just taking the difference how we take the difference of."
+  },
+  {
+    "student_id": "S6",
+    "question": "Q8",
+    "theme": "history_based_personalization",
+    "quote": "I found chatty more easier because ChatGPT could understand because because of my history that ChatGPT had always been tracking."
+  },
+  {
+    "student_id": "S6",
+    "question": "Q8",
+    "theme": "source_traceability",
+    "quote": "I do agree because because of the hypelling I can know if it's if I can use that or not. If that is information systems reliable or not."
+  },
+  {
+    "student_id": "S6",
+    "question": "Q8",
+    "theme": "verification_practice",
+    "quote": "By by going for another AI tools and comparing them. I have used in Google scholars but. I haven't used the UTS library much."
+  },
+  {
+    "student_id": "S6",
+    "question": "Q8",
+    "theme": "compare_tools_in_course",
+    "quote": "Sometimes I collaborate the two of the tools and. The different answers. I collaborate them and try to get my answers from them by the collaboration."
+  },
+  {
+    "student_id": "S7",
+    "question": "Q3",
+    "theme": "fast_information_retrieval",
+    "quote": "I think AI helped me to get a response for my query, but then like most of the times we're not able to get a direct response for what we need to answer."
+  },
+  {
+    "student_id": "S7",
+    "question": "Q3",
+    "theme": "tutorial_assignment_support",
+    "quote": "Once we had that information, it was very easy to. Answer whatever questions we were asked in the in our assignment."
+  },
+  {
+    "student_id": "S7",
+    "question": "Q3",
+    "theme": "creative_support",
+    "quote": "AI really helped me to, you know, like eliminate that process where I'm I don't have an answer to what is being asked, you know, like one thing is using your creative side."
+  },
+  {
+    "student_id": "S7",
+    "question": "Q3",
+    "theme": "quick_access_to_facts",
+    "quote": "I think AI was a very much on point with getting that information to us very quickly."
+  },
+  {
+    "student_id": "S7",
+    "question": "Q3",
+    "theme": "real_life_oriented_tasks",
+    "quote": "the questions that were given in the tutorials, they were more like I said real life oriented"
+  },
+  {
+    "student_id": "S7",
+    "question": "Q3",
+    "theme": "copilot_links",
+    "quote": "with copilot, what it does is after it generates the response, it does end up giving the link and we were provided a link in our assignments as well to access the website."
+  },
+  {
+    "student_id": "S7",
+    "question": "Q3",
+    "theme": "copilot_exact_links",
+    "quote": "Especially like, yes. So especially with copilot, it used to give us the exact links."
+  },
+  {
+    "student_id": "S7",
+    "question": "Q3",
+    "theme": "main_strength",
+    "quote": "the main strength of AI that I think is to give us the information that we would generally have to go through a lot of websites to."
+  },
+  {
+    "student_id": "S7",
+    "question": "Q3",
+    "theme": "prompt_dependence",
+    "quote": "it really depends on again like what kind of. I would say like a response like. The kind of fonts that you're giving AI."
+  },
+  {
+    "student_id": "S7",
+    "question": "Q3",
+    "theme": "concise_support",
+    "quote": "AI helped me to make that information really concise, match it with the word limit in a way you can say it help me to make that information concise."
+  },
+  {
+    "student_id": "S7",
+    "question": "Q3",
+    "theme": "streamlining_information",
+    "quote": "so it generative AI helped me to even like make more sense of the information that I could even extract from the website in order to again like fit what the question asked."
+  },
+  {
+    "student_id": "S7",
+    "question": "Q3",
+    "theme": "literacy_growth",
+    "quote": "I think my literacy increased quite a lot when it came to AI with all the tutorials that we did and in general also just with researching that the tutorials were really good with like helping us."
+  },
+  {
+    "student_id": "S7",
+    "question": "Q4",
+    "theme": "creativity_block",
+    "quote": "One of the main things that I find like that the the limitation of AI is. This a cap that it puts on the creative mind."
+  },
+  {
+    "student_id": "S7",
+    "question": "Q4",
+    "theme": "overreliance_risk",
+    "quote": "a lot of people prefer. That thing, and they would not hesitate like. Just going with whatever whatever is given to them so."
+  },
+  {
+    "student_id": "S7",
+    "question": "Q4",
+    "theme": "privacy_concern",
+    "quote": "I'm not too sure what kind of. Privacy we have with like say in this case in the case of assignment, you were extracting a lot of generic information, but when it comes to more sensitive data."
+  },
+  {
+    "student_id": "S7",
+    "question": "Q4",
+    "theme": "deep_research_loss",
+    "quote": "slowly the mind will not be able to you know. Accustomed back to all of that deep research that you do through websites or other information."
+  },
+  {
+    "student_id": "S7",
+    "question": "Q4",
+    "theme": "human_touch",
+    "quote": "it doesn't have a mind of its own. So I think that is a human. That's the human touch that only a human being can give, you know,"
+  },
+  {
+    "student_id": "S7",
+    "question": "Q4",
+    "theme": "prompting_precision",
+    "quote": "like I said about information. And if you put, I don't think we can put in that kind of sensitive information as well."
+  },
+  {
+    "student_id": "S7",
+    "question": "Q4",
+    "theme": "data_storage_concern",
+    "quote": "because these tools are constantly stored in data. So I'm not too sure how safe that data is once you. Put it into the AI tools."
+  },
+  {
+    "student_id": "S7",
+    "question": "Q6",
+    "theme": "ai_checks",
+    "quote": "we also had AI cheques. When you were submitting assignments up to a certain percentage, the that plagiarism it was allowed, but then. Above that, it wasn't allowed."
+  },
+  {
+    "student_id": "S7",
+    "question": "Q6",
+    "theme": "academic_standards",
+    "quote": "maintaining those standards is very important when it comes to academics, especially because you are training people to go into the real world and."
+  },
+  {
+    "student_id": "S7",
+    "question": "Q6",
+    "theme": "human_capability",
+    "quote": "There, AI can only help you so much. You know you'll have to use your mind. You'll have to adjust according to circumstances, and that is something AI can't do, only. Human human beings can do so."
+  },
+  {
+    "student_id": "S7",
+    "question": "Q6",
+    "theme": "safe_data_use",
+    "quote": "I'm not too sure how safe that data is once you. Put it into the AI tools."
+  },
+  {
+    "student_id": "S7",
+    "question": "Q6",
+    "theme": "ethical_apprehension",
+    "quote": "I think that apprehension is what? Also didn't allow me to use it so creatively."
+  },
+  {
+    "student_id": "S7",
+    "question": "Q7",
+    "theme": "intro_workshop",
+    "quote": "I think like like when we were doing this and so there was a class that was specifically workshop that was specifically kept on accessing and using Mero. That was in that was a website we were using for diagrams, so I think something like that would be great, like just one or two workshops on how we can understand and use AI in our assignments."
+  },
+  {
+    "student_id": "S7",
+    "question": "Q7",
+    "theme": "initial_confusion",
+    "quote": "I still remember when I had to give my first assignment. I was so new and I just didn't understand how to navigate through a lot of things."
+  },
+  {
+    "student_id": "S7",
+    "question": "Q7",
+    "theme": "more_onboarding_time",
+    "quote": "It took me to three classes to. Understand that and actually begin to use AI in the way the assignments were requiring me to use."
+  },
+  {
+    "student_id": "S7",
+    "question": "Q7",
+    "theme": "human_presentation",
+    "quote": "they just asked us to extract the information from the generative AI, but they wanted us to use our mind to present the information."
+  },
+  {
+    "student_id": "S7",
+    "question": "Q7",
+    "theme": "cross_checking",
+    "quote": "going on certain websites which will which are specifically dedicated to giving out that information, it's good to cross check the information that's generated by."
+  },
+  {
+    "student_id": "S7",
+    "question": "Q7",
+    "theme": "limit_usage",
+    "quote": "I think it should be. Limited to a certain extent like we also had AI cheques."
+  },
+  {
+    "student_id": "S7",
+    "question": "Q8",
+    "theme": "beginner_level",
+    "quote": "before like I said, it was very beginner level and basic understanding. We just knew like I just knew there is charity and whatever you write to it, it gives you a response back."
+  },
+  {
+    "student_id": "S7",
+    "question": "Q8",
+    "theme": "intermediate_growth",
+    "quote": "I think it went at least to an intermediate level from the beginner level."
+  },
+  {
+    "student_id": "S7",
+    "question": "Q8",
+    "theme": "professional_use_only",
+    "quote": "not in my subjects, but professionally. Yes, I was using it here and there like when I was working back in India."
+  },
+  {
+    "student_id": "S7",
+    "question": "Q8",
+    "theme": "copy_paste_culture",
+    "quote": "in India like you are just like going with whatever is given to you you know like like you said about cross checking and all of that"
+  },
+  {
+    "student_id": "S7",
+    "question": "Q8",
+    "theme": "ethics_of_ai_answers",
+    "quote": "it was very weird to me that we were asked to use AI to generate our answers because. In India, we are discouraged to do that."
+  },
+  {
+    "student_id": "S7",
+    "question": "Q8",
+    "theme": "ai_accommodation",
+    "quote": "Indian systems are not accommodating it so much. So it was like, is it ethically right or not? When I'm answering mess."
+  },
+  {
+    "student_id": "S8",
+    "question": "Q1",
+    "theme": "prior_ai_experience",
+    "quote": "I have used ChatGPT and copilot before."
+  },
+  {
+    "student_id": "S8",
+    "question": "Q1",
+    "theme": "high_ai_literacy",
+    "quote": "my level of AI literacy is quite high because I use them in everyday tools"
+  },
+  {
+    "student_id": "S8",
+    "question": "Q2",
+    "theme": "design_brainstorming",
+    "quote": "I usually use it to brainstorm designs because I draw as a hobby and I use generative AI to tell me what kind of drawing I should make."
+  },
+  {
+    "student_id": "S8",
+    "question": "Q2",
+    "theme": "idea_generation",
+    "quote": "I've also used it before for some tasks that needs brainstorming, like for example when I need to think about ideas."
+  },
+  {
+    "student_id": "S8",
+    "question": "Q3",
+    "theme": "academic_first_time",
+    "quote": "this is my first time using it for academic and to be honest it makes me put more time into researching because I'm not sure of the like intimacy of the source of information."
+  },
+  {
+    "student_id": "S8",
+    "question": "Q3",
+    "theme": "brainstorming_strength",
+    "quote": "it is definitely useful in terms of just ideas and brainstorming."
+  },
+  {
+    "student_id": "S8",
+    "question": "Q3",
+    "theme": "fact_checking_limit",
+    "quote": "the fact checking will take way more time compared to if I look for papers myself."
+  },
+  {
+    "student_id": "S8",
+    "question": "Q4",
+    "theme": "guilty_using_ai",
+    "quote": "when I am using th tpdi always feel guilty, even though I cited because I feel like I'm not using my own ideas"
+  },
+  {
+    "student_id": "S8",
+    "question": "Q4",
+    "theme": "dependency_fear",
+    "quote": "I'm afraid that one day I will be dependent on it."
+  },
+  {
+    "student_id": "S8",
+    "question": "Q4",
+    "theme": "ethical_writing_concern",
+    "quote": "it's like I'm writing something that's not from me and from something else."
+  },
+  {
+    "student_id": "S8",
+    "question": "Q5",
+    "theme": "prefers_not_to_use",
+    "quote": "I still prefer not to use it."
+  },
+  {
+    "student_id": "S8",
+    "question": "Q5",
+    "theme": "information_discrepancy",
+    "quote": "because of the discrepancy in the information. It has."
+  },
+  {
+    "student_id": "S8",
+    "question": "Q5",
+    "theme": "verify_everything",
+    "quote": "everything that is made by AI should be checked no matter what"
+  },
+  {
+    "student_id": "S8",
+    "question": "Q5",
+    "theme": "false_info_concern",
+    "quote": "in the Internet a lot of false information exists and the AI definitely read through them and use them to provide us answers."
+  },
+  {
+    "student_id": "S8",
+    "question": "Q6",
+    "theme": "double_check_sources",
+    "quote": "we need to double check the facts and also the papers."
+  },
+  {
+    "student_id": "S8",
+    "question": "Q6",
+    "theme": "academic_use_limited",
+    "quote": "for academic purpose, I think AI is only good for idea generating and also it can help with fact checking."
+  },
+  {
+    "student_id": "S8",
+    "question": "Q6",
+    "theme": "fact_checking_needs_fact_checking",
+    "quote": "that fact checking will need to be fact fact checked again in the end."
+  },
+  {
+    "student_id": "S8",
+    "question": "Q7",
+    "theme": "stuck_for_ideas",
+    "quote": "if I have to it when I am stuck so I have no more ideas about what to make."
+  },
+  {
+    "student_id": "S8",
+    "question": "Q7",
+    "theme": "source_search_after_ai",
+    "quote": "I will always look for another source even though it takes more time because of that, because I really don't trust chativity or copilot or any AI."
+  },
+  {
+    "student_id": "S8",
+    "question": "Q7",
+    "theme": "responsible_use_guidelines",
+    "quote": "they only put like guidelines to use it responsibly, so you must not. Use it 100%, just use it for inspiration for your works instead of fully copy and pasting it"
+  },
+  {
+    "student_id": "S8",
+    "question": "Q7",
+    "theme": "self_verification_recommendation",
+    "quote": "it should be required for you to search for the. Information yourself and see if it's if it's correct or not."
+  },
+  {
+    "student_id": "S8",
+    "question": "Q8",
+    "theme": "guilt_academic_use",
+    "quote": "this is the first time and maybe that is also why I feel super guilty whenever I use them because it's it always feels like I'm copying someone else's work compared to doing it myself."
+  },
+  {
+    "student_id": "S9",
+    "question": "Q3",
+    "theme": "searching_for_information",
+    "quote": "I use charger PT, but only limited to use to searching for information."
+  },
+  {
+    "student_id": "S9",
+    "question": "Q3",
+    "theme": "clarify_concepts",
+    "quote": "I have used the the the tragedy to clarify concepts."
+  },
+  {
+    "student_id": "S9",
+    "question": "Q3",
+    "theme": "research_support_for_assessments",
+    "quote": "the tragedy helps. Uh may gather research materials and offer suggest to improve my assessments."
+  },
+  {
+    "student_id": "S9",
+    "question": "Q3",
+    "theme": "real_world_examples",
+    "quote": "I can ask you to provide more real life case examples."
+  },
+  {
+    "student_id": "S9",
+    "question": "Q3",
+    "theme": "rapid_concept_learning",
+    "quote": "allow me to quickly learn concepts that might to internally seems difficult, such as the BRP BPI this concept."
+  },
+  {
+    "student_id": "S9",
+    "question": "Q3",
+    "theme": "efficiency",
+    "quote": "it could help me to solve my problems faster and to complete assessment more efficiently."
+  },
+  {
+    "student_id": "S9",
+    "question": "Q4",
+    "theme": "prompt_sensitivity",
+    "quote": "it's not as intelligent as I. Thought more important? It depends on how you ask a question."
+  },
+  {
+    "student_id": "S9",
+    "question": "Q4",
+    "theme": "repetitive_explanations",
+    "quote": "if you simply ask a chargeability basically or academic question, it may be repeat explanations of the concept."
+  },
+  {
+    "student_id": "S9",
+    "question": "Q4",
+    "theme": "brief_outputs",
+    "quote": "Or provide a very brief answers"
+  },
+  {
+    "student_id": "S9",
+    "question": "Q4",
+    "theme": "dependence_risk",
+    "quote": "Can lead to dependence on it."
+  },
+  {
+    "student_id": "S9",
+    "question": "Q4",
+    "theme": "insufficient_for_deep_research",
+    "quote": "for the in deep research I still prefer reading books, check related video materials and then summarise my idea to complete my research."
+  },
+  {
+    "student_id": "S9",
+    "question": "Q6",
+    "theme": "transparency_via_screenshots",
+    "quote": "I plan to use screenshots to show how interacted with the chativity."
+  },
+  {
+    "student_id": "S9",
+    "question": "Q6",
+    "theme": "maintain_original_work",
+    "quote": "I only use the tractivity at the tool to assess to with my work and to maintain the original of my assessments."
+  },
+  {
+    "student_id": "S9",
+    "question": "Q6",
+    "theme": "fact_checking_necessary",
+    "quote": "the father checking is necessary so."
+  },
+  {
+    "student_id": "S9",
+    "question": "Q6",
+    "theme": "prior_knowledge_required",
+    "quote": "you need to have some basic knowledge to judge whether the concept from the AI is correct."
+  },
+  {
+    "student_id": "S9",
+    "question": "Q6",
+    "theme": "supportive_role_for_ai",
+    "quote": "I believe AI should be playing a more of an A support supportative role."
+  },
+  {
+    "student_id": "S9",
+    "question": "Q6",
+    "theme": "responsible_ai_use",
+    "quote": "students. Maybe should have intelligent to use AI."
+  },
+  {
+    "student_id": "S9",
+    "question": "Q7",
+    "theme": "blend_ai_with_personal_experience",
+    "quote": "students to use AI tools to research information and combine that their own experience to comply materials for the presentations and discussion."
+  },
+  {
+    "student_id": "S9",
+    "question": "Q7",
+    "theme": "peer_interaction_enhancement",
+    "quote": "Foster bring more interaction among the peers."
+  },
+  {
+    "student_id": "S9",
+    "question": "preferred_tool_reason",
+    "theme": "prefers_chatgpt_for_information_search",
+    "quote": "before the semester I just used the ChatGPT to find some information, yes."
+  },
+  {
+    "student_id": "S10",
+    "question": "Q3",
+    "theme": "framework_generation",
+    "quote": "to help me generate sort of almost like a skeleton for how I might then proceed with writing, for example a bid response, things like that."
+  },
+  {
+    "student_id": "S10",
+    "question": "Q3",
+    "theme": "blank_page_support",
+    "quote": "what I do find is it it's very useful for when you've got a blank page and you would otherwise be staring at that with no idea where to go."
+  },
+  {
+    "student_id": "S10",
+    "question": "Q3",
+    "theme": "programming_assistance",
+    "quote": "The the other strength I would say is not so much in this course, but in more technical courses where the information doesn't change or where it's not the sort of thing that needs referencing."
+  },
+  {
+    "student_id": "S10",
+    "question": "Q3",
+    "theme": "simple_code_generation",
+    "quote": "You know you can say hey, like I want write me a programme."
+  },
+  {
+    "student_id": "S10",
+    "question": "Q3",
+    "theme": "idea_sparking",
+    "quote": "it was a good jumping off point to leave me to ask further questions."
+  },
+  {
+    "student_id": "S10",
+    "question": "Q4",
+    "theme": "referencing_difficulty",
+    "quote": "I know I did in the first task because that was a requirement and that was honestly what put me off because I found the reference."
+  },
+  {
+    "student_id": "S10",
+    "question": "Q4",
+    "theme": "accuracy_concerns",
+    "quote": "concern about how accurate some of the information might be, was one of the things I did try for one of the assignments, try grabbing stuff, but again, it would make a claim."
+  },
+  {
+    "student_id": "S10",
+    "question": "Q4",
+    "theme": "false_reference_problem",
+    "quote": "it would make a claim. And then for the IT did provide a reference, but when I chased that reference down, I found it to be false anyways,"
+  },
+  {
+    "student_id": "S10",
+    "question": "Q4",
+    "theme": "weakness_in_literary_tasks",
+    "quote": "it handles much, much better than it does the more literary sort of aspects of it, that sort of thing."
+  },
+  {
+    "student_id": "S10",
+    "question": "Q4",
+    "theme": "learning_dependency_concern",
+    "quote": "if I don't learn anything from it, have I really learnt it? Is it really good enough for me?"
+  },
+  {
+    "student_id": "S10",
+    "question": "Q6",
+    "theme": "required_use_resistance",
+    "quote": "I tended to avoid using it as much as possible."
+  },
+  {
+    "student_id": "S10",
+    "question": "Q6",
+    "theme": "copy_paste_avoidance",
+    "quote": "I could just write it myself."
+  },
+  {
+    "student_id": "S10",
+    "question": "Q6",
+    "theme": "high_stakes_misuse_risk",
+    "quote": "if someone had found out that you were cheating by using AI, it would be, yeah, almost a fireable offence."
+  },
+  {
+    "student_id": "S10",
+    "question": "Q6",
+    "theme": "normalization_of_ai_use",
+    "quote": "it was very much considered just a normal part of life that has to be used."
+  },
+  {
+    "student_id": "S10",
+    "question": "Q6",
+    "theme": "professional_integrity",
+    "quote": "it's more a case of wanting to to show that I'm of being professional in the work that I've done."
+  },
+  {
+    "student_id": "S10",
+    "question": "Q6",
+    "theme": "algorithmic_bias_example",
+    "quote": "prioritise people with glasses, for example over over others, which is quite strange."
+  },
+  {
+    "student_id": "S10",
+    "question": "Q7",
+    "theme": "module_on_problematic_outputs",
+    "quote": "if there could be some sort of module that shows. You know some some problematic. Outputs from from a Gen AI source."
+  },
+  {
+    "student_id": "S10",
+    "question": "Q7",
+    "theme": "prompt_effects_training",
+    "quote": "the difference in? And what how your prompts can really change the information that you get back."
+  },
+  {
+    "student_id": "S10",
+    "question": "Q7",
+    "theme": "foundational_context_needed",
+    "quote": "it's definitely having that general context and background to give you some sort of firm footing to to decide where to go"
+  },
+  {
+    "student_id": "S10",
+    "question": "Q7",
+    "theme": "fact_checking_emphasis",
+    "quote": "being able to Fact Check it against other sources as well."
+  },
+  {
+    "student_id": "S10",
+    "question": "Q1",
+    "theme": "preferred_for_framework_generation",
+    "quote": "Typically chat jbti was using in my prior job."
+  },
+  {
+    "student_id": "S11",
+    "question": "Q3",
+    "theme": "time_saving",
+    "quote": "it definitely saves time and I can focus on other things while it's doing the basic things."
+  },
+  {
+    "student_id": "S11",
+    "question": "Q3",
+    "theme": "brainstorming_support",
+    "quote": "I did use AI to brainstorm ideas more than anything."
+  },
+  {
+    "student_id": "S11",
+    "question": "Q3",
+    "theme": "draft_generation",
+    "quote": "it just writes me the whole big essay of that, so that that just makes everything so quick."
+  },
+  {
+    "student_id": "S11",
+    "question": "Q3",
+    "theme": "coding_guidance",
+    "quote": "I asked ChatGPT to write the code and at the same time I asked ChatGPT to tell me how to use this piece of code."
+  },
+  {
+    "student_id": "S11",
+    "question": "Q3",
+    "theme": "better_links_for_references",
+    "quote": "The copilot actually comes with better links than a ChatGPT."
+  },
+  {
+    "student_id": "S11",
+    "question": "Q4",
+    "theme": "hallucinated_reference",
+    "quote": "the paper which AI was actually talking about was. A hypothetical paper and it kept doing it over and over again, and at the end I just stopped using it for that."
+  },
+  {
+    "student_id": "S11",
+    "question": "Q4",
+    "theme": "missing_context_awareness",
+    "quote": "it doesn't know the context, it doesn't know the background, it doesn't know the integrity in the problem or whatever unless you inform that to AI."
+  },
+  {
+    "student_id": "S11",
+    "question": "Q4",
+    "theme": "generic_outputs_without_prompting",
+    "quote": "without training. They actually produce very, very generic data which can't be used like it's it's very generic, it can't be used."
+  },
+  {
+    "student_id": "S11",
+    "question": "Q6",
+    "theme": "plagiarism_avoidance",
+    "quote": "I wanted the right references because of course I wanted to avoid plagiarism."
+  },
+  {
+    "student_id": "S11",
+    "question": "Q6",
+    "theme": "privacy_concern",
+    "quote": "I always feel like I was stealing my personal info like. Is it like a too personal to ask? Is it like? What will it do? What is it saving my data somewhere you know?"
+  },
+  {
+    "student_id": "S11",
+    "question": "Q6",
+    "theme": "verification_requirement",
+    "quote": "I 100% believe that the data generated by. AI should be verified, especially when it comes to things like coding and research papers."
+  },
+  {
+    "student_id": "S11",
+    "question": "Q6",
+    "theme": "dependency_reduces_learning",
+    "quote": "if children during my thing, I'm not learning anything so I try and avoid using it."
+  },
+  {
+    "student_id": "S11",
+    "question": "Q6",
+    "theme": "unsafe_for_sensitive_data",
+    "quote": "it's not very much safe when it comes to very personal info, so I just refrained to. I just refrained to, you know, ask anything very personal to and when it comes to cadmium perspective and definitely as S10 mentioned, I feel like if children during my thing, I'm not learning anything so I try and avoid using it."
+  },
+  {
+    "student_id": "S11",
+    "question": "Q6",
+    "theme": "fact_checking",
+    "quote": "I always double checked with the actual links on the Internet."
+  },
+  {
+    "student_id": "S11",
+    "question": "Q6",
+    "theme": "institutional_data_sharing_concern",
+    "quote": "the copilot was at was connected to our student e-mail address, so mostly I felt that with that that what if I'm searching anything for the assignment and if the data is sent to the university or something like."
+  },
+  {
+    "student_id": "S11",
+    "question": "Q7",
+    "theme": "prompt_training",
+    "quote": "Train the students how to train AI because without training they actually produce very, very generic data which can't be used like it's it's very generic, it can't be used."
+  },
+  {
+    "student_id": "S11",
+    "question": "Q7",
+    "theme": "alternative_assessment",
+    "quote": "AI literacy must be measured in a way that makes more sense than writing a document like anyone can find information and write a document."
+  },
+  {
+    "student_id": "S11",
+    "question": "Q7",
+    "theme": "increase_student_literacy",
+    "quote": "there is a lot of scope for improvement when it comes to increasing the literacy of students in the subject."
+  },
+  {
+    "student_id": "S11",
+    "question": "Q7",
+    "theme": "human_ai_partnership",
+    "quote": "it should be in partnership with Arkansas, I believe, because it doesn't know the context, it doesn't know the background, it doesn't know the integrity in the problem or whatever unless you inform that to AI."
+  },
+  {
+    "student_id": "S11",
+    "question": "Q7",
+    "theme": "contextual_prompting_and_editing",
+    "quote": "I give the whole context to AI now ... and then I read through it and I make my own personal changes."
+  },
+  {
+    "student_id": "S11",
+    "question": "Q7",
+    "theme": "mandatory_fact_checking",
+    "quote": "when it comes to professional academic perspective definitely double check"
+  }
+]

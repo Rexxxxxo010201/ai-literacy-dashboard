@@ -1,0 +1,1570 @@
+{
+  "q3_strengths": {
+    "academic_understanding_support": {
+      "group": "Learning Support",
+      "reasoning": "It helps students understand course material better, which is a core learning support benefit."
+    },
+    "ai_literacy_growth": {
+      "group": "Learning Support",
+      "reasoning": "Using the tool helped students build their own understanding of how AI works and how to use it well."
+    },
+    "always_available_tutor": {
+      "group": "Learning Support",
+      "reasoning": "The tool acts like a constant helper for learning whenever students need guidance."
+    },
+    "answer_generation": {
+      "group": "Answer Help",
+      "reasoning": "It directly produces answers for student questions or tasks."
+    },
+    "answer_variations": {
+      "group": "Answer Help",
+      "reasoning": "It gives multiple possible answers that students can compare and use."
+    },
+    "article_summarization": {
+      "group": "Understanding Help",
+      "reasoning": "Summarizing articles makes long text easier for students to understand."
+    },
+    "assignment_refinement": {
+      "group": "Writing Help",
+      "reasoning": "It improves the quality of assignment writing and final submission content."
+    },
+    "assignment_support": {
+      "group": "Writing Help",
+      "reasoning": "It supports students in completing coursework and assignment tasks."
+    },
+    "automation_of_basic_tasks": {
+      "group": "Efficiency",
+      "reasoning": "It reduces the need to do routine tasks manually, saving effort."
+    },
+    "better_links_for_references": {
+      "group": "Research Help",
+      "reasoning": "Finding useful links for references supports research and source collection."
+    },
+    "better_output_generation": {
+      "group": "Writing Help",
+      "reasoning": "It helps produce stronger final outputs for academic work."
+    },
+    "better_prompt_understanding": {
+      "group": "Ease of Use",
+      "reasoning": "It responds better when students express what they want, making it easier to use."
+    },
+    "better_understanding_and_time_saving": {
+      "group": "Efficiency",
+      "reasoning": "It improves comprehension while also reducing the time needed to work."
+    },
+    "blank_page_support": {
+      "group": "Writing Help",
+      "reasoning": "It helps students get started when they do not know how to begin writing."
+    },
+    "brainstorming_overview_support": {
+      "group": "Idea Help",
+      "reasoning": "It supports early idea generation by giving an overview for thinking."
+    },
+    "brainstorming_support": {
+      "group": "Idea Help",
+      "reasoning": "It helps students generate and explore possible ideas."
+    },
+    "cited_ai_outputs": {
+      "group": "Research Help",
+      "reasoning": "Outputs with citations are useful for academic work that needs sources."
+    },
+    "coding_guidance": {
+      "group": "Coding Help",
+      "reasoning": "It provides direction for students working on code."
+    },
+    "coding_starter_help": {
+      "group": "Coding Help",
+      "reasoning": "It helps students begin coding tasks from an initial point."
+    },
+    "coding_support": {
+      "group": "Coding Help",
+      "reasoning": "It assists students with programming-related tasks and problems."
+    },
+    "coherence_and_conciseness": {
+      "group": "Writing Help",
+      "reasoning": "It improves how clearly and briefly students express their ideas in writing."
+    },
+    "combined_resource_use": {
+      "group": "Research Help",
+      "reasoning": "Using multiple resources together reflects broader research support."
+    },
+    "concept_breakdown_support": {
+      "group": "Learning Support",
+      "reasoning": "Breaking concepts into simpler parts helps students learn more effectively."
+    },
+    "concept_clarification": {
+      "group": "Learning Support",
+      "reasoning": "It makes difficult ideas easier for students to understand."
+    },
+    "concise_summarization": {
+      "group": "Understanding Help",
+      "reasoning": "Short summaries help students quickly grasp main points."
+    },
+    "conciseness_improvement": {
+      "group": "Writing Help",
+      "reasoning": "It helps students make their writing shorter and more focused."
+    },
+    "context_support": {
+      "group": "Learning Support",
+      "reasoning": "Providing context helps students understand material more fully."
+    },
+    "conversation_memory_support": {
+      "group": "Ease of Use",
+      "reasoning": "Remembering earlier chat points makes the tool easier to continue using."
+    },
+    "copilot_linked_sources": {
+      "group": "Research Help",
+      "reasoning": "Linked sources make it easier to verify and use information academically."
+    },
+    "copilot_provided_links": {
+      "group": "Research Help",
+      "reasoning": "Provided links support source checking and reference finding."
+    },
+    "cross_domain_ai_understanding": {
+      "group": "Learning Support",
+      "reasoning": "It helps students understand ideas across different subjects and areas."
+    },
+    "curriculum_alignment_filter": {
+      "group": "Research Help",
+      "reasoning": "Filtering for course relevance helps students find material that fits academic needs."
+    },
+    "data_extraction_support": {
+      "group": "Research Help",
+      "reasoning": "Extracting data from sources supports research and analysis tasks."
+    },
+    "document_summarisation": {
+      "group": "Understanding Help",
+      "reasoning": "Summarizing documents helps students understand long materials faster."
+    },
+    "draft_generation": {
+      "group": "Writing Help",
+      "reasoning": "Generating drafts helps students create initial written work."
+    },
+    "ease_of_use": {
+      "group": "Ease of Use",
+      "reasoning": "Simple use makes the tool accessible and convenient for students."
+    },
+    "efficiency": {
+      "group": "Efficiency",
+      "reasoning": "It helps students complete tasks more efficiently."
+    },
+    "enhanced_efficiency": {
+      "group": "Efficiency",
+      "reasoning": "It improves how quickly and smoothly students can work."
+    },
+    "fact_checking_support": {
+      "group": "Research Help",
+      "reasoning": "Checking facts supports accurate academic research and writing."
+    },
+    "fast_pointed_information_retrieval": {
+      "group": "Research Help",
+      "reasoning": "Quickly finding specific information supports study and research work."
+    },
+    "framework_generation": {
+      "group": "Writing Help",
+      "reasoning": "Generating frameworks helps students organize essays or other tasks."
+    },
+    "grammar_and_drafting_refinement": {
+      "group": "Writing Help",
+      "reasoning": "It improves both the draft structure and the quality of language."
+    },
+    "grammar_polishing": {
+      "group": "Writing Help",
+      "reasoning": "Polishing grammar is a direct improvement to written work."
+    },
+    "human_like_interaction": {
+      "group": "Ease of Use",
+      "reasoning": "Natural conversation makes the tool feel easier and more approachable."
+    },
+    "idea_brainstorming_support": {
+      "group": "Idea Help",
+      "reasoning": "It helps students come up with possible ideas."
+    },
+    "idea_coverage": {
+      "group": "Idea Help",
+      "reasoning": "It broadens the range of ideas students can consider."
+    },
+    "idea_expansion": {
+      "group": "Idea Help",
+      "reasoning": "It develops and extends students' original ideas."
+    },
+    "idea_generation": {
+      "group": "Idea Help",
+      "reasoning": "It directly helps students create new ideas."
+    },
+    "idea_generation_broadening": {
+      "group": "Idea Help",
+      "reasoning": "It widens the range of possible ideas for students."
+    },
+    "idea_generation_for_group_choice": {
+      "group": "Idea Help",
+      "reasoning": "It helps students produce ideas when making group decisions."
+    },
+    "idea_generation_help": {
+      "group": "Idea Help",
+      "reasoning": "It supports the process of coming up with ideas."
+    },
+    "idea_sparking": {
+      "group": "Idea Help",
+      "reasoning": "It stimulates new thinking and helps students start idea generation."
+    },
+    "improve_diagram_ideas": {
+      "group": "Idea Help",
+      "reasoning": "It helps students develop better ideas for visual and diagram work."
+    },
+    "information_collection_expansion": {
+      "group": "Research Help",
+      "reasoning": "It helps students gather a wider set of information for tasks."
+    },
+    "information_search": {
+      "group": "Research Help",
+      "reasoning": "Searching for information is a key research support function."
+    },
+    "language_conversion": {
+      "group": "Language Help",
+      "reasoning": "Changing language form helps students work across languages."
+    },
+    "language_refinement": {
+      "group": "Writing Help",
+      "reasoning": "It improves the quality and precision of students' language."
+    },
+    "localized_source_finding": {
+      "group": "Research Help",
+      "reasoning": "Finding local sources supports context-appropriate research."
+    },
+    "more_current_information": {
+      "group": "Research Help",
+      "reasoning": "Access to up-to-date information supports current academic work."
+    },
+    "more_detailed_information": {
+      "group": "Understanding Help",
+      "reasoning": "Extra detail helps students understand topics more fully."
+    },
+    "multimodal_content_creation": {
+      "group": "Writing Help",
+      "reasoning": "Creating content in different formats supports assignment and presentation work."
+    },
+    "news_summarisation": {
+      "group": "Understanding Help",
+      "reasoning": "Summarizing news helps students quickly understand key information."
+    },
+    "output_enhancement": {
+      "group": "Writing Help",
+      "reasoning": "It improves the quality of the final work students produce."
+    },
+    "paid_version_advantage": {
+      "group": "Ease of Use",
+      "reasoning": "Paid features improve access and convenience for students using the tool."
+    },
+    "pdf_summarisation": {
+      "group": "Understanding Help",
+      "reasoning": "Summarizing PDFs makes long documents easier to read and understand."
+    },
+    "planning_support": {
+      "group": "Writing Help",
+      "reasoning": "Planning support helps students organize their work before writing."
+    },
+    "practical_for_task_completion": {
+      "group": "Efficiency",
+      "reasoning": "Being practical helps students finish tasks more effectively."
+    },
+    "presentation_ideation": {
+      "group": "Idea Help",
+      "reasoning": "It helps students think of ideas for presentations."
+    },
+    "presentation_support": {
+      "group": "Writing Help",
+      "reasoning": "It supports preparation and development of presentation work."
+    },
+    "problem_starting_support": {
+      "group": "Writing Help",
+      "reasoning": "It helps students begin tasks when they are stuck at the start."
+    },
+    "programming_assistance": {
+      "group": "Coding Help",
+      "reasoning": "It provides general help with programming tasks."
+    },
+    "question_elaboration": {
+      "group": "Learning Support",
+      "reasoning": "Elaborating questions helps students understand topics in more depth."
+    },
+    "quick_word_lookup": {
+      "group": "Language Help",
+      "reasoning": "Looking up words quickly supports language understanding."
+    },
+    "rapid_concept_learning": {
+      "group": "Learning Support",
+      "reasoning": "It helps students learn concepts faster."
+    },
+    "real_world_examples": {
+      "group": "Learning Support",
+      "reasoning": "Examples from real situations help students understand concepts better."
+    },
+    "referencing_support": {
+      "group": "Research Help",
+      "reasoning": "Helping with references supports academic source use."
+    },
+    "research_support_for_assessments": {
+      "group": "Research Help",
+      "reasoning": "It supports research needed to complete assessed work."
+    },
+    "resource_compilation": {
+      "group": "Research Help",
+      "reasoning": "Compiling resources helps students gather material for study and assignments."
+    },
+    "resource_gathering": {
+      "group": "Research Help",
+      "reasoning": "Gathering resources is a central part of research support."
+    },
+    "screenshot_understanding": {
+      "group": "Learning Support",
+      "reasoning": "It helps students interpret visual information and screenshots."
+    },
+    "simple_code_generation": {
+      "group": "Coding Help",
+      "reasoning": "It produces basic code to support programming tasks."
+    },
+    "source_reference_finding": {
+      "group": "Research Help",
+      "reasoning": "Finding references and sources supports academic credibility."
+    },
+    "source_traceability": {
+      "group": "Research Help",
+      "reasoning": "Being able to trace sources supports verification and academic use."
+    },
+    "stronger_analysis": {
+      "group": "Learning Support",
+      "reasoning": "Better analysis helps students think more deeply about the subject."
+    },
+    "structuring_content": {
+      "group": "Writing Help",
+      "reasoning": "It helps students organize content into a clearer structure."
+    },
+    "summarisation": {
+      "group": "Understanding Help",
+      "reasoning": "Summarizing information helps students grasp key ideas more quickly."
+    },
+    "summarisation_and_tabulation": {
+      "group": "Understanding Help",
+      "reasoning": "Summaries and tables make information easier to digest and compare."
+    },
+    "summarization_support": {
+      "group": "Understanding Help",
+      "reasoning": "It helps students shorten content so they can understand it more easily."
+    },
+    "time_saving": {
+      "group": "Efficiency",
+      "reasoning": "It reduces the time students need to spend on tasks."
+    },
+    "translation_support": {
+      "group": "Language Help",
+      "reasoning": "Translating text helps students work across different languages."
+    },
+    "understanding_support": {
+      "group": "Learning Support",
+      "reasoning": "It helps students understand course content and tasks better."
+    },
+    "unfamiliar_topic_support": {
+      "group": "Learning Support",
+      "reasoning": "It helps students learn about topics they do not know well."
+    },
+    "web_browsing": {
+      "group": "Research Help",
+      "reasoning": "Browsing the web supports information finding and research."
+    },
+    "word_meaning_explanation": {
+      "group": "Language Help",
+      "reasoning": "Explaining word meanings supports vocabulary understanding."
+    },
+    "writing_refinement": {
+      "group": "Writing Help",
+      "reasoning": "It improves the quality, clarity, and polish of written work."
+    }
+  },
+  "q4_limitations": {
+    "accuracy_concerns": {
+      "group": "Accuracy Issues",
+      "reasoning": "This label describes worry that the AI may produce incorrect information."
+    },
+    "accuracy_limitations": {
+      "group": "Accuracy Issues",
+      "reasoning": "This belongs here because it refers to limits in how accurate the AI can be."
+    },
+    "aesthetic_constraint_on_outputs": {
+      "group": "Creative Limits",
+      "reasoning": "This reflects a limitation on the look and style of generated creative work."
+    },
+    "automation_induced_laziness": {
+      "group": "Dependence Risks",
+      "reasoning": "This captures concern that using AI too much may reduce student effort."
+    },
+    "automation_limitations": {
+      "group": "General Limits",
+      "reasoning": "This is a broad statement about the overall limits of automation-based AI use."
+    },
+    "avoids_zero_shot_generation": {
+      "group": "Prompt Needs",
+      "reasoning": "This fits because it shows the AI needs guidance rather than working well without prompting."
+    },
+    "biased_output": {
+      "group": "Bias and Trust",
+      "reasoning": "This refers to outputs that may be unfair or skewed, which affects trust."
+    },
+    "brief_outputs": {
+      "group": "Quality Limits",
+      "reasoning": "This belongs here because the outputs are described as too short or limited in detail."
+    },
+    "broad_web_scraping_style": {
+      "group": "Source Limits",
+      "reasoning": "This points to the way the AI draws from broad web material rather than reliable academic sourcing."
+    },
+    "cannot_fully_rely": {
+      "group": "Bias and Trust",
+      "reasoning": "This reflects low confidence in using the AI output without caution."
+    },
+    "context_window_limits": {
+      "group": "Input Limits",
+      "reasoning": "This is about the AI's restricted ability to handle long or complex input."
+    },
+    "copyright_restrictions": {
+      "group": "Rules and Ethics",
+      "reasoning": "This concerns legal and ethical constraints on what the AI can generate."
+    },
+    "creativity_constraint": {
+      "group": "Creative Limits",
+      "reasoning": "This indicates that the AI restricts creative expression or idea generation."
+    },
+    "creativity_impact": {
+      "group": "Creative Limits",
+      "reasoning": "This refers to the AI affecting the creative process and final creative quality."
+    },
+    "creativity_suppression": {
+      "group": "Creative Limits",
+      "reasoning": "This belongs here because it suggests the AI can reduce originality."
+    },
+    "dependence_risk": {
+      "group": "Dependence Risks",
+      "reasoning": "This captures the risk of becoming too reliant on AI support."
+    },
+    "detectable_ai_style": {
+      "group": "Style Issues",
+      "reasoning": "This refers to text that sounds obviously AI-generated rather than natural."
+    },
+    "diagram_generation_failure": {
+      "group": "Creative Limits",
+      "reasoning": "This is a failure in producing a specific type of creative or visual output."
+    },
+    "factual_inaccuracy_in_details": {
+      "group": "Accuracy Issues",
+      "reasoning": "This describes errors in factual details produced by the AI."
+    },
+    "false_reference_problem": {
+      "group": "Source Limits",
+      "reasoning": "This belongs here because it concerns made-up or incorrect references."
+    },
+    "format_uncertainty": {
+      "group": "Style Issues",
+      "reasoning": "This reflects uncertainty about how the AI will structure or present its response."
+    },
+    "general_ai_limitations": {
+      "group": "General Limits",
+      "reasoning": "This is a broad label for overall constraints of AI use."
+    },
+    "generic_outputs": {
+      "group": "Quality Limits",
+      "reasoning": "This describes outputs that are too generic to be very useful."
+    },
+    "generic_outputs_without_prompting": {
+      "group": "Prompt Needs",
+      "reasoning": "This shows that without prompting the AI tends to give weak or generic answers."
+    },
+    "hallucinated_content": {
+      "group": "Accuracy Issues",
+      "reasoning": "This refers to AI-generated content that is invented or false."
+    },
+    "hallucinated_reference": {
+      "group": "Source Limits",
+      "reasoning": "This concerns fabricated citations or references, which are source problems."
+    },
+    "imprecise_output": {
+      "group": "Quality Limits",
+      "reasoning": "This fits because the AI output lacks precision and exactness."
+    },
+    "inconsistent_outputs": {
+      "group": "Quality Limits",
+      "reasoning": "This indicates the AI gives uneven or unstable results across attempts."
+    },
+    "increasing_content_restrictions": {
+      "group": "Rules and Ethics",
+      "reasoning": "This refers to growing limits on what the AI is allowed to produce."
+    },
+    "information_discrepancy": {
+      "group": "Accuracy Issues",
+      "reasoning": "This captures contradictions or mismatches in the information provided."
+    },
+    "initial_learning_difficulty": {
+      "group": "Usability Challenges",
+      "reasoning": "This belongs here because it describes difficulty learning how to use the AI at first."
+    },
+    "insufficient_answer_quality": {
+      "group": "Quality Limits",
+      "reasoning": "This directly refers to weak overall response quality."
+    },
+    "insufficient_depth": {
+      "group": "Quality Limits",
+      "reasoning": "This means the AI does not go deep enough in its answers."
+    },
+    "insufficient_depth_without_ai": {
+      "group": "Prompt Needs",
+      "reasoning": "This suggests depth only improves when the user guides the AI more closely."
+    },
+    "insufficient_for_deep_research": {
+      "group": "Research Limits",
+      "reasoning": "This shows the AI is not adequate for serious or detailed research work."
+    },
+    "insufficient_user_understanding": {
+      "group": "Usability Challenges",
+      "reasoning": "This reflects difficulty in understanding how to use the tool effectively."
+    },
+    "lack_of_human_judgment": {
+      "group": "Human Oversight",
+      "reasoning": "This belongs here because it points to the need for human judgment in evaluating output."
+    },
+    "lacks_transparency": {
+      "group": "Bias and Trust",
+      "reasoning": "This reflects concern that the AI does not show how it reaches its answers."
+    },
+    "learning_dependency_concern": {
+      "group": "Dependence Risks",
+      "reasoning": "This captures worry that students may rely on AI instead of learning independently."
+    },
+    "learning_tradeoff": {
+      "group": "Dependence Risks",
+      "reasoning": "This refers to a tradeoff where AI use may reduce learning gains."
+    },
+    "less_human_interaction": {
+      "group": "Human Oversight",
+      "reasoning": "This belongs here because it suggests AI use reduces direct human contact and support."
+    },
+    "limited_capability_reappraisal": {
+      "group": "General Limits",
+      "reasoning": "This expresses a reassessment that the AI has narrower capabilities than expected."
+    },
+    "limited_context_processing": {
+      "group": "Input Limits",
+      "reasoning": "This indicates the AI cannot fully process large or complex context."
+    },
+    "limited_ethics_knowledge": {
+      "group": "Rules and Ethics",
+      "reasoning": "This belongs here because it points to weak ethical understanding in the AI."
+    },
+    "limited_input_capacity": {
+      "group": "Input Limits",
+      "reasoning": "This refers to constraints on how much input the AI can accept."
+    },
+    "limited_novel_creativity": {
+      "group": "Creative Limits",
+      "reasoning": "This captures the AI's inability to produce truly original ideas."
+    },
+    "limited_utility_of_generic_output": {
+      "group": "Quality Limits",
+      "reasoning": "This indicates that generic answers are not very useful for the task."
+    },
+    "low_copilot_utility": {
+      "group": "Quality Limits",
+      "reasoning": "This means the AI provides limited practical help to the user."
+    },
+    "low_output_satisfaction": {
+      "group": "Quality Limits",
+      "reasoning": "This reflects disappointment with the quality of the generated output."
+    },
+    "low_trust": {
+      "group": "Bias and Trust",
+      "reasoning": "This directly refers to weak confidence in the AI."
+    },
+    "low_trust_in_ai_outputs": {
+      "group": "Bias and Trust",
+      "reasoning": "This belongs here because it expresses skepticism about the outputs."
+    },
+    "meaning_shift_during_refinement": {
+      "group": "Human Oversight",
+      "reasoning": "This suggests the meaning changes during editing and needs human checking."
+    },
+    "missing_citations": {
+      "group": "Source Limits",
+      "reasoning": "This refers to the absence of citation support in the output."
+    },
+    "missing_context_awareness": {
+      "group": "Input Limits",
+      "reasoning": "This means the AI cannot properly account for the surrounding context."
+    },
+    "missing_references": {
+      "group": "Source Limits",
+      "reasoning": "This belongs here because the AI fails to provide references."
+    },
+    "missing_verifiable_references": {
+      "group": "Source Limits",
+      "reasoning": "This reflects a lack of references that can be checked or confirmed."
+    },
+    "narrow_response_scope": {
+      "group": "Quality Limits",
+      "reasoning": "This means the AI covers only a limited part of the topic."
+    },
+    "needs_academic_research": {
+      "group": "Research Limits",
+      "reasoning": "This indicates the AI alone is not enough and academic sources are needed."
+    },
+    "needs_human_authorship": {
+      "group": "Human Oversight",
+      "reasoning": "This belongs here because final authorship needs a human, not just AI."
+    },
+    "needs_human_judgment": {
+      "group": "Human Oversight",
+      "reasoning": "This captures the need for people to judge whether the AI output is appropriate."
+    },
+    "needs_more_specific_prompts": {
+      "group": "Prompt Needs",
+      "reasoning": "This shows the AI works better when given more detailed instructions."
+    },
+    "needs_recent_information": {
+      "group": "Research Limits",
+      "reasoning": "This belongs here because current information is required beyond the AI's default knowledge."
+    },
+    "needs_universal_verification": {
+      "group": "Human Oversight",
+      "reasoning": "This reflects the need to check the AI output broadly before using it."
+    },
+    "needs_verification": {
+      "group": "Human Oversight",
+      "reasoning": "This directly points to the need for human checking of the output."
+    },
+    "no_source_links": {
+      "group": "Source Limits",
+      "reasoning": "This refers to the lack of links or traceable sources in the output."
+    },
+    "non_holistic_information": {
+      "group": "Quality Limits",
+      "reasoning": "This means the AI gives incomplete rather than fully integrated information."
+    },
+    "off_topic_output": {
+      "group": "Quality Limits",
+      "reasoning": "This captures answers that miss the question or drift away from the topic."
+    },
+    "outdated_information": {
+      "group": "Research Limits",
+      "reasoning": "This refers to information that is no longer current."
+    },
+    "output_inaccuracy": {
+      "group": "Accuracy Issues",
+      "reasoning": "This is a direct statement that the AI output is not accurate."
+    },
+    "output_quality_limit": {
+      "group": "Quality Limits",
+      "reasoning": "This is a general label for limits in the quality of output."
+    },
+    "output_verification_difficulty": {
+      "group": "Human Oversight",
+      "reasoning": "This belongs here because the output is hard to check or confirm reliably."
+    },
+    "overly_detailed_answers": {
+      "group": "Style Issues",
+      "reasoning": "This describes an output style that is more verbose than needed."
+    },
+    "overreliance_in_group_work": {
+      "group": "Dependence Risks",
+      "reasoning": "This indicates students may depend too much on AI in collaborative work."
+    },
+    "overreliance_on_quick_answers": {
+      "group": "Dependence Risks",
+      "reasoning": "This reflects a tendency to depend on fast AI responses rather than deeper thinking."
+    },
+    "overreliance_risk": {
+      "group": "Dependence Risks",
+      "reasoning": "This directly refers to the broader risk of excessive dependence on AI."
+    },
+    "persuasive_but_wrong": {
+      "group": "Bias and Trust",
+      "reasoning": "This captures the problem of convincing but unreliable AI answers."
+    },
+    "prompt_bound_output": {
+      "group": "Prompt Needs",
+      "reasoning": "This shows the output is tightly shaped by the prompt rather than independent understanding."
+    },
+    "prompt_failure_after_attempt": {
+      "group": "Prompt Needs",
+      "reasoning": "This reflects difficulty getting useful results even after trying different prompts."
+    },
+    "prompt_reliance": {
+      "group": "Prompt Needs",
+      "reasoning": "This means the AI depends heavily on how the user frames the prompt."
+    },
+    "prompt_sensitivity": {
+      "group": "Prompt Needs",
+      "reasoning": "This belongs here because small prompt changes strongly affect the output."
+    },
+    "reduced_creativity": {
+      "group": "Creative Limits",
+      "reasoning": "This refers to the AI lowering creative quality or originality."
+    },
+    "referencing_difficulty": {
+      "group": "Source Limits",
+      "reasoning": "This captures difficulty using or producing references with the AI."
+    },
+    "repeated_outputs": {
+      "group": "Quality Limits",
+      "reasoning": "This means the AI keeps producing the same or very similar answers."
+    },
+    "repetitive_explanations": {
+      "group": "Quality Limits",
+      "reasoning": "This describes output that repeats itself instead of adding new value."
+    },
+    "repetitive_group_outputs": {
+      "group": "Quality Limits",
+      "reasoning": "This refers to repeated or duplicated responses in group-level use."
+    },
+    "restricted_visual_outputs": {
+      "group": "Creative Limits",
+      "reasoning": "This belongs here because it concerns limits on visual or image-like generation."
+    },
+    "robotic_style": {
+      "group": "Style Issues",
+      "reasoning": "This describes text that sounds unnatural or machine-like."
+    },
+    "source_loss": {
+      "group": "Source Limits",
+      "reasoning": "This refers to losing track of the original sources behind the content."
+    },
+    "source_mismatch_or_made_up_references": {
+      "group": "Source Limits",
+      "reasoning": "This captures incorrect or fabricated citation problems."
+    },
+    "time_consuming_fact_checking": {
+      "group": "Human Oversight",
+      "reasoning": "This belongs here because people must spend time checking the AI's claims."
+    },
+    "tool_not_special": {
+      "group": "General Limits",
+      "reasoning": "This reflects a view that the AI is not particularly unique or powerful."
+    },
+    "uncertainty_about_accuracy": {
+      "group": "Bias and Trust",
+      "reasoning": "This directly expresses doubt about whether the AI is accurate."
+    },
+    "unclear_sensitive_data_use": {
+      "group": "Rules and Ethics",
+      "reasoning": "This concerns uncertainty about how sensitive data is handled ethically."
+    },
+    "unmonitored_use": {
+      "group": "Human Oversight",
+      "reasoning": "This refers to AI use without supervision or checking."
+    },
+    "unusable_generated_sources": {
+      "group": "Source Limits",
+      "reasoning": "This belongs here because the generated sources cannot be reliably used."
+    },
+    "weak_current_info": {
+      "group": "Research Limits",
+      "reasoning": "This refers to poor access to up-to-date information."
+    },
+    "weak_image_generation_use": {
+      "group": "Creative Limits",
+      "reasoning": "This is a limitation in the AI's ability to generate useful images."
+    },
+    "weak_source_sourcing": {
+      "group": "Source Limits",
+      "reasoning": "This captures poor sourcing quality in the AI output."
+    },
+    "weak_understanding": {
+      "group": "Quality Limits",
+      "reasoning": "This means the AI fails to show strong comprehension of the task."
+    },
+    "weakness_in_literary_tasks": {
+      "group": "Creative Limits",
+      "reasoning": "This reflects poorer performance on writing and literary work."
+    },
+    "wrong_answers": {
+      "group": "Accuracy Issues",
+      "reasoning": "This directly indicates that the AI provides incorrect answers."
+    }
+  },
+  "q6_ethics": {
+    "academic_integrity": {
+      "group": "Integrity",
+      "reasoning": "This label directly refers to maintaining honest academic conduct."
+    },
+    "academic_integrity_commitment": {
+      "group": "Integrity",
+      "reasoning": "It expresses a personal commitment to upholding academic honesty."
+    },
+    "academic_risk_avoidance": {
+      "group": "Integrity",
+      "reasoning": "Avoiding academic risk here reflects concern about violating honest study norms."
+    },
+    "acceptable_ai_use_threshold": {
+      "group": "Integrity",
+      "reasoning": "This is about drawing a line between acceptable and unacceptable academic behavior."
+    },
+    "accountability_prompting": {
+      "group": "Integrity",
+      "reasoning": "Prompting accountability supports responsible and honest use."
+    },
+    "acknowledgement_requirement": {
+      "group": "Integrity",
+      "reasoning": "Requiring acknowledgment is part of being transparent about academic work."
+    },
+    "ai_detection_thresholds": {
+      "group": "Integrity",
+      "reasoning": "Detection thresholds are tied to avoiding misconduct and identifying improper use."
+    },
+    "ai_email_disrespect": {
+      "group": "Respect",
+      "reasoning": "This label concerns disrespectful communication rather than academic performance."
+    },
+    "algorithmic_bias_example": {
+      "group": "Bias",
+      "reasoning": "It refers to examples of unfairness or bias in AI output."
+    },
+    "anti_learning_ethic": {
+      "group": "Learning",
+      "reasoning": "This reflects concern that AI use can work against genuine learning."
+    },
+    "authentic_learning_concern": {
+      "group": "Learning",
+      "reasoning": "It focuses on preserving real understanding and authentic learning."
+    },
+    "avoid_ai_deception": {
+      "group": "Integrity",
+      "reasoning": "Avoiding deception is a core academic honesty concern."
+    },
+    "avoid_overreliance_in_writing": {
+      "group": "Learning",
+      "reasoning": "This is about keeping students engaged in their own writing and learning."
+    },
+    "avoid_plagiarism": {
+      "group": "Integrity",
+      "reasoning": "Avoiding plagiarism is a direct academic integrity concern."
+    },
+    "avoid_uncritical_acceptance": {
+      "group": "Verification",
+      "reasoning": "This emphasizes not accepting AI output without checking it."
+    },
+    "avoidance_due_to_ethics_or_process": {
+      "group": "Integrity",
+      "reasoning": "Avoidance here is driven by ethical and procedural concerns about proper conduct."
+    },
+    "awareness_of_bias": {
+      "group": "Bias",
+      "reasoning": "This label refers to noticing that AI can produce biased output."
+    },
+    "bias_and_plagiarism_reduction": {
+      "group": "Integrity",
+      "reasoning": "Reducing plagiarism is an integrity issue even when bias is also mentioned."
+    },
+    "brainstorming_use": {
+      "group": "Support",
+      "reasoning": "Brainstorming shows AI being used as a helper rather than a replacement."
+    },
+    "cheating_incentive": {
+      "group": "Integrity",
+      "reasoning": "The incentive to cheat is a direct threat to honest academic work."
+    },
+    "citation_does_not_resolve_guilt": {
+      "group": "Integrity",
+      "reasoning": "This reflects moral concern that citing AI may not make its use fully acceptable."
+    },
+    "citation_for_ai_use": {
+      "group": "Transparency",
+      "reasoning": "Citing AI use is mainly about openly disclosing how it was used."
+    },
+    "cite_ai_as_reference_not_copy_paste": {
+      "group": "Integrity",
+      "reasoning": "This distinguishes proper attribution from copying, which is an honesty issue."
+    },
+    "comparing_outputs_for_learning": {
+      "group": "Verification",
+      "reasoning": "Comparing outputs is a checking strategy to improve confidence and learning."
+    },
+    "context_dependent_ethics": {
+      "group": "Integrity",
+      "reasoning": "Whether AI use is acceptable depends on the ethical context of the task."
+    },
+    "copy_paste_avoidance": {
+      "group": "Integrity",
+      "reasoning": "Avoiding copy-paste is central to preventing academic misconduct."
+    },
+    "copying_is_unethical": {
+      "group": "Integrity",
+      "reasoning": "This directly states that copying violates ethical academic standards."
+    },
+    "copyright_compliance": {
+      "group": "Integrity",
+      "reasoning": "Respecting copyright is part of using content legally and ethically."
+    },
+    "creativity_dependency_concern": {
+      "group": "Learning",
+      "reasoning": "This concerns AI limiting the student\u2019s own creative development."
+    },
+    "cross_checking_sources": {
+      "group": "Verification",
+      "reasoning": "Cross-checking sources is a form of fact-checking and validation."
+    },
+    "danger_of_blind_trust": {
+      "group": "Verification",
+      "reasoning": "Blind trust is the opposite of checking AI outputs for accuracy."
+    },
+    "data_safety_concern": {
+      "group": "Privacy",
+      "reasoning": "This label reflects worry about keeping data safe when using AI."
+    },
+    "data_storage_anxiety": {
+      "group": "Privacy",
+      "reasoning": "Concerns about storage are about where personal or course data ends up."
+    },
+    "data_upload_security_risk": {
+      "group": "Privacy",
+      "reasoning": "Uploading data securely is a privacy and security issue."
+    },
+    "dependency_concern": {
+      "group": "Learning",
+      "reasoning": "Dependency on AI can reduce independent student learning."
+    },
+    "dependency_reduces_learning": {
+      "group": "Learning",
+      "reasoning": "This directly states that reliance on AI harms learning."
+    },
+    "detection_difficulty": {
+      "group": "Integrity",
+      "reasoning": "Difficulty detecting misuse matters because it affects academic honesty enforcement."
+    },
+    "direct_answer_cheating": {
+      "group": "Integrity",
+      "reasoning": "Using AI for direct answers to avoid doing the work is cheating."
+    },
+    "disclose_ai_use": {
+      "group": "Transparency",
+      "reasoning": "Disclosing AI use is about being open about assistance received."
+    },
+    "ethical_awareness_from_discussion": {
+      "group": "Integrity",
+      "reasoning": "Discussion increasing awareness supports ethical decision-making about use."
+    },
+    "ethical_boundary": {
+      "group": "Integrity",
+      "reasoning": "Ethical boundaries define what counts as acceptable use."
+    },
+    "ethical_design_consideration": {
+      "group": "Support",
+      "reasoning": "This points to designing AI in ways that better support ethical use."
+    },
+    "ethical_use_exposure": {
+      "group": "Integrity",
+      "reasoning": "Exposure to ethical use norms helps students understand acceptable behavior."
+    },
+    "ethics_of_using_ai_for_answers": {
+      "group": "Integrity",
+      "reasoning": "Using AI for answers raises direct ethical questions about authorship and honesty."
+    },
+    "fact_checking": {
+      "group": "Verification",
+      "reasoning": "Fact-checking is a core process for validating AI output."
+    },
+    "fact_checking_necessary": {
+      "group": "Verification",
+      "reasoning": "This states that checking facts is required before trusting AI."
+    },
+    "good_vs_bad_use": {
+      "group": "Integrity",
+      "reasoning": "Distinguishing good from bad use is about acceptable ethical behavior."
+    },
+    "guilt_about_ai_use": {
+      "group": "Integrity",
+      "reasoning": "Feeling guilt indicates moral tension around AI use."
+    },
+    "high_stakes_misuse_risk": {
+      "group": "Integrity",
+      "reasoning": "High-stakes misuse is a serious ethical and academic risk."
+    },
+    "human_ai_combination": {
+      "group": "Support",
+      "reasoning": "Combining human work with AI shows AI being used as assistance."
+    },
+    "human_decision_authority": {
+      "group": "Judgment",
+      "reasoning": "Keeping human authority means people should make the final call."
+    },
+    "human_in_the_loop": {
+      "group": "Judgment",
+      "reasoning": "This keeps human oversight central in the use process."
+    },
+    "human_interaction_preservation": {
+      "group": "Respect",
+      "reasoning": "Preserving human interaction reflects concern for interpersonal academic values."
+    },
+    "human_judgment_required": {
+      "group": "Judgment",
+      "reasoning": "This directly says human judgment is needed to guide AI use."
+    },
+    "idea_only_use": {
+      "group": "Support",
+      "reasoning": "Using AI only for ideas positions it as a limited support tool."
+    },
+    "idea_validation": {
+      "group": "Verification",
+      "reasoning": "Validating ideas means checking whether AI-generated suggestions are sound."
+    },
+    "independent_understanding": {
+      "group": "Learning",
+      "reasoning": "Independent understanding is a learning goal that AI should not replace."
+    },
+    "institutional_data_sharing_concern": {
+      "group": "Privacy",
+      "reasoning": "Concerns about institutional sharing are about where data may be sent or used."
+    },
+    "iterative_verification": {
+      "group": "Verification",
+      "reasoning": "Repeated checking is a verification practice for improving reliability."
+    },
+    "lack_of_respect": {
+      "group": "Respect",
+      "reasoning": "This label concerns disrespectful treatment or communication."
+    },
+    "loss_of_own_authorship": {
+      "group": "Learning",
+      "reasoning": "Losing authorship suggests students are no longer doing their own work."
+    },
+    "maintain_original_work": {
+      "group": "Integrity",
+      "reasoning": "Keeping the original work intact supports honest authorship."
+    },
+    "mandatory_cross_reference": {
+      "group": "Verification",
+      "reasoning": "Requiring cross-referencing is a checking rule for trustworthy use."
+    },
+    "meaning_distortion_risk": {
+      "group": "Verification",
+      "reasoning": "Risk of distorted meaning requires careful checking of AI outputs."
+    },
+    "need_foundational_knowledge": {
+      "group": "Learning",
+      "reasoning": "Foundational knowledge helps students learn and judge AI output themselves."
+    },
+    "no_ai_generated_references": {
+      "group": "Integrity",
+      "reasoning": "Rejecting AI-generated references reflects concern about fabricated or improper sourcing."
+    },
+    "no_copy_paste": {
+      "group": "Integrity",
+      "reasoning": "Not copying and pasting is a basic academic honesty rule."
+    },
+    "normalization_of_ai_use": {
+      "group": "Support",
+      "reasoning": "Normalizing AI use frames it as an accepted aid in student work."
+    },
+    "outsourcing_learning": {
+      "group": "Learning",
+      "reasoning": "Outsourcing learning means students may avoid doing the thinking themselves."
+    },
+    "paraphrase_to_disguise_ai_use": {
+      "group": "Integrity",
+      "reasoning": "Disguising AI use through paraphrasing is deceptive academic behavior."
+    },
+    "partial_ai_use_with_original_work": {
+      "group": "Support",
+      "reasoning": "Using AI only partly while keeping original work shows it as support."
+    },
+    "peer_ai_understanding_gap": {
+      "group": "Learning",
+      "reasoning": "Differences in peer understanding point to uneven learning about AI use."
+    },
+    "perceived_copying": {
+      "group": "Integrity",
+      "reasoning": "Perceived copying relates to concerns about academic dishonesty."
+    },
+    "plagiarised_prompting_concern": {
+      "group": "Integrity",
+      "reasoning": "This reflects concern that prompts or outputs may involve plagiarism."
+    },
+    "plagiarism_avoidance": {
+      "group": "Integrity",
+      "reasoning": "Avoiding plagiarism is a core academic integrity concern."
+    },
+    "plagiarism_evasion": {
+      "group": "Integrity",
+      "reasoning": "Evasion suggests trying to hide plagiarism rather than avoid it."
+    },
+    "plagiarism_fear": {
+      "group": "Integrity",
+      "reasoning": "Fear of plagiarism reflects anxiety about breaking academic rules."
+    },
+    "plagiarism_unpreventability": {
+      "group": "Integrity",
+      "reasoning": "If plagiarism cannot be prevented, that still points to an integrity problem."
+    },
+    "prefer_own_work": {
+      "group": "Learning",
+      "reasoning": "Preferring one\u2019s own work emphasizes independent student effort."
+    },
+    "prior_knowledge_required": {
+      "group": "Learning",
+      "reasoning": "Prior knowledge is needed to use AI effectively and learn from it."
+    },
+    "privacy_concern": {
+      "group": "Privacy",
+      "reasoning": "This label directly refers to concern about personal privacy."
+    },
+    "privacy_personalization_concern": {
+      "group": "Privacy",
+      "reasoning": "Personalized AI use raises concerns about how personal data is handled."
+    },
+    "professional_integrity": {
+      "group": "Integrity",
+      "reasoning": "Professional integrity is an honesty and trustworthiness issue."
+    },
+    "prompt_training_needed": {
+      "group": "Support",
+      "reasoning": "Training on prompts shows a need for guidance in using AI well."
+    },
+    "reflective_cross_checking": {
+      "group": "Verification",
+      "reasoning": "Reflective cross-checking is a deliberate process of validating AI output."
+    },
+    "required_use_resistance": {
+      "group": "Integrity",
+      "reasoning": "Resisting required use reflects discomfort with whether AI use is appropriate."
+    },
+    "responsible_ai_use": {
+      "group": "Integrity",
+      "reasoning": "Responsible use is about following ethical and honest academic norms."
+    },
+    "responsible_use": {
+      "group": "Integrity",
+      "reasoning": "Responsible use indicates careful and ethical behavior."
+    },
+    "rule_awareness": {
+      "group": "Transparency",
+      "reasoning": "Awareness of rules supports clear understanding of what must be disclosed or followed."
+    },
+    "self_censorship_for_privacy": {
+      "group": "Privacy",
+      "reasoning": "Avoiding sensitive sharing is a privacy-protection behavior."
+    },
+    "self_checking_correctness": {
+      "group": "Verification",
+      "reasoning": "Checking one\u2019s own answers is a verification step before reuse."
+    },
+    "self_judgement_over_ai": {
+      "group": "Judgment",
+      "reasoning": "Prioritizing self-judgment over AI keeps human decision-making central."
+    },
+    "self_preparation_before_ai_use": {
+      "group": "Learning",
+      "reasoning": "Preparing oneself first shows a learning-oriented approach to AI use."
+    },
+    "source_and_answer_verification": {
+      "group": "Verification",
+      "reasoning": "Verifying sources and answers is a direct accuracy-checking practice."
+    },
+    "supportive_role_for_ai": {
+      "group": "Support",
+      "reasoning": "This frames AI as a helper rather than a substitute for student work."
+    },
+    "tool_as_support_not_substitute": {
+      "group": "Support",
+      "reasoning": "Seeing AI as support rather than replacement is a helper-oriented view."
+    },
+    "transparency_requirement": {
+      "group": "Transparency",
+      "reasoning": "A transparency requirement means students should openly explain AI use."
+    },
+    "transparency_via_screenshots": {
+      "group": "Transparency",
+      "reasoning": "Using screenshots to show AI use is a disclosure practice."
+    },
+    "unclear_ai_citation": {
+      "group": "Transparency",
+      "reasoning": "Unclear citation reflects uncertainty about how to disclose AI use properly."
+    },
+    "understand_answer_reasoning": {
+      "group": "Verification",
+      "reasoning": "Understanding the reasoning behind answers is part of checking AI quality."
+    },
+    "unsafe_for_sensitive_data": {
+      "group": "Privacy",
+      "reasoning": "Sensitive data concerns are fundamentally about privacy and safety."
+    },
+    "use_restrictions_needed": {
+      "group": "Integrity",
+      "reasoning": "Restrictions are needed to keep AI use within ethical academic limits."
+    },
+    "verification_ethic": {
+      "group": "Verification",
+      "reasoning": "Making verification a norm shows a strong commitment to checking AI output."
+    },
+    "verification_requirement": {
+      "group": "Verification",
+      "reasoning": "A verification requirement explicitly calls for checking before use."
+    },
+    "verify_before_reuse": {
+      "group": "Verification",
+      "reasoning": "Verifying before reuse is a direct validation practice."
+    }
+  },
+  "q7_recommendations": {
+    "academic_writing_support": {
+      "group": "Skill Support",
+      "reasoning": "This suggests using AI to help students improve a core academic task through guided support."
+    },
+    "address_incentives": {
+      "group": "Course Design",
+      "reasoning": "Changing incentives is a course-level decision about how AI use is encouraged or discouraged."
+    },
+    "advanced_research_guidance": {
+      "group": "Skill Support",
+      "reasoning": "This is about helping students use AI in more advanced research-related work."
+    },
+    "ai_backend_exploration": {
+      "group": "AI Literacy",
+      "reasoning": "Learning how AI works underneath the surface fits broader understanding of the tool itself."
+    },
+    "ai_implementation_examples": {
+      "group": "Course Design",
+      "reasoning": "Examples of how to use AI in practice are teaching materials that support course delivery."
+    },
+    "ai_mechanism_intro": {
+      "group": "AI Literacy",
+      "reasoning": "An introduction to how AI functions is part of building basic AI understanding."
+    },
+    "alternative_assessment": {
+      "group": "Course Design",
+      "reasoning": "Changing assessment type is a structural course decision rather than a student skill issue."
+    },
+    "authorship_identity_concern": {
+      "group": "Ethics and Integrity",
+      "reasoning": "Concerns about authorship and identity relate to ownership, honesty, and academic integrity."
+    },
+    "be_more_specific": {
+      "group": "Guidance and Templates",
+      "reasoning": "This calls for clearer instructions, which is part of providing better guidance."
+    },
+    "blend_ai_with_personal_experience": {
+      "group": "Skill Support",
+      "reasoning": "Combining AI output with personal experience is a practical skill for using the tool well."
+    },
+    "case_studies_for_implementation": {
+      "group": "Course Design",
+      "reasoning": "Case studies are teaching examples that show how AI can be implemented in learning."
+    },
+    "citation_template_support": {
+      "group": "Guidance and Templates",
+      "reasoning": "Citation templates are a form of structured guidance for correct academic practice."
+    },
+    "clear_format_guidance": {
+      "group": "Guidance and Templates",
+      "reasoning": "Clear format instructions help students understand exactly how to complete tasks."
+    },
+    "clearer_intro_to_ai_use": {
+      "group": "AI Literacy",
+      "reasoning": "A clearer introduction is about improving early understanding of AI use."
+    },
+    "compare_tools_in_course": {
+      "group": "AI Literacy",
+      "reasoning": "Comparing different tools helps students understand the strengths and limits of AI systems."
+    },
+    "concise_guidelines": {
+      "group": "Guidance and Templates",
+      "reasoning": "Short, direct rules are part of making guidance easy to follow."
+    },
+    "contextual_prompting_and_editing": {
+      "group": "Prompting Skills",
+      "reasoning": "This is about improving the way students ask AI questions and refine outputs."
+    },
+    "controlled_assessment_devices": {
+      "group": "Course Design",
+      "reasoning": "Using controlled devices during assessment is a course policy and assessment arrangement."
+    },
+    "dedicated_ai_course": {
+      "group": "Course Design",
+      "reasoning": "A separate AI course is a structural curriculum change."
+    },
+    "document_ai_use": {
+      "group": "Ethics and Integrity",
+      "reasoning": "Requiring disclosure of AI use relates to transparency and academic honesty."
+    },
+    "encourage_longer_reflection": {
+      "group": "Skill Support",
+      "reasoning": "Longer reflection supports deeper thinking about AI use and learning."
+    },
+    "encourage_research_then_use_ai": {
+      "group": "Skill Support",
+      "reasoning": "This promotes a better workflow where students research first and then use AI."
+    },
+    "ethics_focused_curriculum": {
+      "group": "Ethics and Integrity",
+      "reasoning": "An ethics-focused curriculum directly addresses responsible and principled AI use."
+    },
+    "fact_checking_emphasis": {
+      "group": "Verification and Accuracy",
+      "reasoning": "Fact-checking is about confirming whether AI output is correct."
+    },
+    "foundational_context_needed": {
+      "group": "AI Literacy",
+      "reasoning": "Students asking for background context shows a need for basic understanding first."
+    },
+    "human_ai_partnership": {
+      "group": "Skill Support",
+      "reasoning": "Framing AI as a partner reflects guidance on combining human judgment with AI assistance."
+    },
+    "improve_accuracy": {
+      "group": "Verification and Accuracy",
+      "reasoning": "Improving accuracy is directly about making AI-supported work more correct."
+    },
+    "improve_first_tutorial_explanation": {
+      "group": "AI Literacy",
+      "reasoning": "Better tutorial explanation is part of helping students understand AI from the start."
+    },
+    "improve_output_consideration": {
+      "group": "Verification and Accuracy",
+      "reasoning": "Considering outputs more carefully is a way to check quality and reliability."
+    },
+    "improve_reasoning_depth": {
+      "group": "Skill Support",
+      "reasoning": "Deeper reasoning is a learning skill that supports stronger use of AI."
+    },
+    "include_prompt_training_early": {
+      "group": "Prompting Skills",
+      "reasoning": "Early prompt training is about teaching students how to ask AI effectively."
+    },
+    "increase_idea_breadth": {
+      "group": "Skill Support",
+      "reasoning": "Broadening ideas is a creative and cognitive benefit of AI-supported learning."
+    },
+    "increase_student_literacy": {
+      "group": "AI Literacy",
+      "reasoning": "Raising student literacy means improving general understanding of AI."
+    },
+    "integrate_ai_training_in_courses": {
+      "group": "Course Design",
+      "reasoning": "Embedding AI training in existing courses is a curriculum design choice."
+    },
+    "intro_and_prompt_training": {
+      "group": "Prompting Skills",
+      "reasoning": "An introduction paired with prompt training focuses on learning how to interact with AI."
+    },
+    "intro_workshop_webinar": {
+      "group": "AI Literacy",
+      "reasoning": "Workshops and webinars are introductory formats for building awareness of AI use."
+    },
+    "introductory_ai_guidance": {
+      "group": "AI Literacy",
+      "reasoning": "Introductory guidance is aimed at helping students get started with AI."
+    },
+    "introductory_ai_workshops": {
+      "group": "AI Literacy",
+      "reasoning": "Introductory workshops are a way to build basic AI understanding."
+    },
+    "keep_ai_in_coursework": {
+      "group": "Course Design",
+      "reasoning": "Keeping AI in coursework is a decision about how the curriculum is structured."
+    },
+    "limit_ai_usage": {
+      "group": "Ethics and Integrity",
+      "reasoning": "Limiting AI use reflects concerns about appropriate and responsible use."
+    },
+    "limited_ai_use_policy": {
+      "group": "Ethics and Integrity",
+      "reasoning": "A limited-use policy is a formal rule governing acceptable AI behavior."
+    },
+    "locked_down_testing_environment": {
+      "group": "Course Design",
+      "reasoning": "A locked-down environment is an assessment setup intended to control AI access."
+    },
+    "mandatory_fact_checking": {
+      "group": "Verification and Accuracy",
+      "reasoning": "Requiring fact-checking is a direct method for improving trust in AI output."
+    },
+    "manual_verification_required": {
+      "group": "Verification and Accuracy",
+      "reasoning": "Manual verification ensures students check AI content themselves."
+    },
+    "module_on_problematic_outputs": {
+      "group": "Verification and Accuracy",
+      "reasoning": "Teaching about problematic outputs helps students spot errors and weaknesses in AI."
+    },
+    "more_ai_training": {
+      "group": "AI Literacy",
+      "reasoning": "More training is a general request for stronger understanding of AI."
+    },
+    "more_checkins": {
+      "group": "Course Design",
+      "reasoning": "Regular check-ins are a teaching process used to support course engagement."
+    },
+    "more_reading_materials": {
+      "group": "Guidance and Templates",
+      "reasoning": "Extra reading materials are supporting resources that guide student learning."
+    },
+    "more_time_for_onboarding": {
+      "group": "Course Design",
+      "reasoning": "More onboarding time is a course planning issue about how learning is staged."
+    },
+    "offer_preclass_training": {
+      "group": "AI Literacy",
+      "reasoning": "Pre-class training is an early education step to build AI understanding."
+    },
+    "peer_discussion_recommendation": {
+      "group": "Course Design",
+      "reasoning": "Peer discussion is a learning activity that shapes how the course is experienced."
+    },
+    "peer_interaction_enhancement": {
+      "group": "Course Design",
+      "reasoning": "Improving peer interaction is a classroom design decision."
+    },
+    "personalized_prompting": {
+      "group": "Prompting Skills",
+      "reasoning": "Personalized prompts are about tailoring how students ask AI for help."
+    },
+    "presentation_support": {
+      "group": "Skill Support",
+      "reasoning": "Using AI to support presentations is a practical academic skill application."
+    },
+    "prompt_effects_training": {
+      "group": "Prompting Skills",
+      "reasoning": "Understanding prompt effects is part of learning how prompts shape responses."
+    },
+    "prompt_engineering_training": {
+      "group": "Prompting Skills",
+      "reasoning": "Training in prompt engineering is directly about effective AI questioning."
+    },
+    "prompt_training": {
+      "group": "Prompting Skills",
+      "reasoning": "Prompt training is focused on teaching students how to write effective prompts."
+    },
+    "prompt_with_student_ideas": {
+      "group": "Prompting Skills",
+      "reasoning": "Using student ideas in prompts is a technique for better AI interaction."
+    },
+    "prompting_guidance": {
+      "group": "Prompting Skills",
+      "reasoning": "Prompting guidance directly supports students in asking better questions."
+    },
+    "prompting_skill_development": {
+      "group": "Prompting Skills",
+      "reasoning": "Developing prompting skill is central to learning effective AI use."
+    },
+    "provide_assignment_template": {
+      "group": "Guidance and Templates",
+      "reasoning": "Assignment templates help students understand the expected structure of work."
+    },
+    "provide_more_source_information": {
+      "group": "Guidance and Templates",
+      "reasoning": "More source information is supportive material that guides student work."
+    },
+    "provide_prompt_templates": {
+      "group": "Guidance and Templates",
+      "reasoning": "Prompt templates give students ready-made structures to follow."
+    },
+    "question_clarification": {
+      "group": "Prompting Skills",
+      "reasoning": "Clarifying questions is part of improving how students communicate with AI."
+    },
+    "remove_ai_from_curriculum": {
+      "group": "Course Design",
+      "reasoning": "Removing AI from the curriculum is a major structural decision about course content."
+    },
+    "responsible_use_guidelines": {
+      "group": "Ethics and Integrity",
+      "reasoning": "Responsible-use guidelines are rules for ethical and appropriate behavior."
+    },
+    "rubric_aligned_guidance": {
+      "group": "Guidance and Templates",
+      "reasoning": "Guidance aligned with the rubric helps students meet assessment expectations."
+    },
+    "self_verification_requirement": {
+      "group": "Verification and Accuracy",
+      "reasoning": "Self-verification requires students to check their own AI-assisted work."
+    },
+    "separate_ai_subject": {
+      "group": "Course Design",
+      "reasoning": "A separate AI subject is a curriculum-level response to AI education needs."
+    },
+    "structure_information_workflow": {
+      "group": "Skill Support",
+      "reasoning": "Structuring the workflow is about managing the process of using AI well."
+    },
+    "structured_skill_progression": {
+      "group": "Course Design",
+      "reasoning": "A staged progression of skills is a way to organize learning over time."
+    },
+    "student_generated_presentation_materials": {
+      "group": "Skill Support",
+      "reasoning": "Creating presentation materials is a practical task where AI can support student work."
+    },
+    "teach_ai_citation_practice": {
+      "group": "Ethics and Integrity",
+      "reasoning": "Teaching citation practice is tied to proper attribution and academic integrity."
+    },
+    "teach_ai_plus_human_presentation": {
+      "group": "Skill Support",
+      "reasoning": "Combining AI and human input in presentations reflects a practical support strategy."
+    },
+    "teach_cross_checking": {
+      "group": "Verification and Accuracy",
+      "reasoning": "Cross-checking is a verification method for improving reliability."
+    },
+    "teach_prior_research_before_prompting": {
+      "group": "Skill Support",
+      "reasoning": "Doing research before prompting is a better learning workflow."
+    },
+    "teach_proper_prompting": {
+      "group": "Prompting Skills",
+      "reasoning": "Teaching proper prompting is directly about improving how students ask AI for help."
+    },
+    "teacher_provided_guidelines": {
+      "group": "Guidance and Templates",
+      "reasoning": "Teacher-provided guidelines are structured instructions that support student use."
+    },
+    "template_usefulness": {
+      "group": "Guidance and Templates",
+      "reasoning": "Templates are useful because they give students a clear format to follow."
+    },
+    "templates_and_training": {
+      "group": "Guidance and Templates",
+      "reasoning": "Combining templates with training provides both structure and support."
+    },
+    "tool_as_last_resort_for_creation": {
+      "group": "Ethics and Integrity",
+      "reasoning": "Using AI only as a last resort reflects cautious and responsible use norms."
+    },
+    "tool_comparison_learning": {
+      "group": "AI Literacy",
+      "reasoning": "Learning by comparing tools helps build informed understanding of AI options."
+    },
+    "tutor_guided_ai_workflows": {
+      "group": "Course Design",
+      "reasoning": "Tutor-guided workflows describe a teaching approach for organizing AI use in learning."
+    },
+    "update_training_data": {
+      "group": "AI Literacy",
+      "reasoning": "Understanding training data is part of how students learn what shapes AI outputs."
+    },
+    "use_ai_as_tutor_with_verification": {
+      "group": "Verification and Accuracy",
+      "reasoning": "Using AI as a tutor while verifying its advice keeps accuracy checks central."
+    },
+    "use_ai_for_simple_admin_tasks": {
+      "group": "Skill Support",
+      "reasoning": "Using AI for simple administrative work is a practical support use rather than deep learning."
+    },
+    "use_caution_on_important_tasks": {
+      "group": "Ethics and Integrity",
+      "reasoning": "Caution on important tasks reflects responsible and risk-aware AI use."
+    },
+    "use_for_inspiration_not_copying": {
+      "group": "Ethics and Integrity",
+      "reasoning": "Using AI for inspiration rather than copying is a clear integrity-related boundary."
+    },
+    "verification_practice": {
+      "group": "Verification and Accuracy",
+      "reasoning": "Verification practice is focused on checking whether AI output can be trusted."
+    }
+  }
+}
