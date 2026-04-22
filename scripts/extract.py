@@ -319,7 +319,7 @@ def call_chat_completion(
 ) -> dict[str, Any]:
     try:
         response = client.chat.completions.create(
-            model="gpt-5.4-mini",
+            model="gpt-5.4",
             messages=[
                 {"role": "system", "content": system_prompt},
                 {"role": "user", "content": user_prompt},

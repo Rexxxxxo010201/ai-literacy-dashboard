@@ -35,6 +35,7 @@ Return this exact format:
 ]"""
 
 THEME_FIELDS = ["q3_strengths", "q4_limitations", "q6_ethics", "q7_recommendations"]
+RERUN_ONLY: list[str] = ["q7_recommendations"]
 
 
 def strip_code_fences(content: str) -> str:
@@ -96,7 +97,7 @@ def call_grouping_api(client: OpenAI, theme_type: str, labels: list[str]) -> lis
 
     try:
         response = client.chat.completions.create(
-            model="gpt-5.4-mini",
+            model="gpt-5.4",
             messages=[
                 {"role": "system", "content": SYSTEM_PROMPT},
                 {"role": "user", "content": user_prompt},
@@ -184,9 +185,21 @@ def main() -> None:
         return
 
     unique_values = collect_unique_coded_values(records)
-    output: dict[str, dict[str, dict[str, str]]] = {}
 
-    for theme_type in THEME_FIELDS:
+    fields_to_process = [f for f in THEME_FIELDS if not RERUN_ONLY or f in RERUN_ONLY]
+    if RERUN_ONLY:
+        print(f"RERUN_ONLY mode: processing {fields_to_process}, skipping all others.\n")
+
+    try:
+        existing_output: dict[str, dict[str, dict[str, str]]] = json.loads(
+            output_path.read_text(encoding="utf-8")
+        ) if output_path.exists() else {}
+    except Exception:
+        existing_output = {}
+
+    output: dict[str, dict[str, dict[str, str]]] = dict(existing_output)
+
+    for theme_type in fields_to_process:
         labels = unique_values.get(theme_type, [])
         if not labels:
             print(f"\nTheme type: {theme_type}")
@@ -203,7 +216,7 @@ def main() -> None:
             print(f"\nError processing {theme_type}: {exc}")
             try:
                 response = client.chat.completions.create(
-                    model="gpt-5.4-mini",
+                    model="gpt-5.4",
                     messages=[
                         {"role": "system", "content": SYSTEM_PROMPT},
                         {

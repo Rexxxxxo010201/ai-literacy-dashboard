@@ -1,0 +1,553 @@
+{
+  "S1": [
+    {
+      "tool": "ChatGPT_free",
+      "task": "brainstorming",
+      "evidence": "And, you know, brainstorming ideas.",
+      "confidence": "high"
+    },
+    {
+      "tool": "ChatGPT_free",
+      "task": "brainstorming",
+      "evidence": "So I put it on to chat gpty, you know, I had this problem that, you know, I have these three ideas, but they're looking like the same idea. So how would I break it down into three different ideas? What would I supposedly have to do?",
+      "confidence": "high"
+    },
+    {
+      "tool": "ChatGPT_free",
+      "task": "research",
+      "evidence": "because strategy does have access to, I think Google Resources and they did, it did give us. So you know links to the resources where it's getting from. So I did, yeah, I use it for that.",
+      "confidence": "medium"
+    },
+    {
+      "tool": "ChatGPT_free",
+      "task": "summarising",
+      "evidence": "I put my information on to ChatGPT and Auster to make it into summaries and make it into tables",
+      "confidence": "high"
+    },
+    {
+      "tool": "ChatGPT_free",
+      "task": "idea_validation",
+      "evidence": "Whenever I sort of made any things on it, I kind of used to also ask EPT if this visual you know looks good. What else could I incorporate? Are the is the colour scheme good enough for my topic and all of that?",
+      "confidence": "low"
+    },
+    {
+      "tool": "Copilot",
+      "task": "individual_assignment",
+      "evidence": "Yes, I did that, but most probably for my assignments, I used copilot because I found that to be much more quicker and just much more. Just, you know, in general, just efficient.",
+      "confidence": "medium"
+    },
+    {
+      "tool": "ChatGPT_free",
+      "task": "summarising",
+      "evidence": "So I remember that we had put it all on, put our PDFs on to charge EPT and asked her to summarise it for us.",
+      "confidence": "high"
+    },
+    {
+      "tool": "ChatGPT_free",
+      "task": "group_assignment",
+      "evidence": "I remember once me and my team mates were also looking at certain or you know just the reports of other companies for our assignment for our Assignment 3, the group assignment. So I remember that we had put it all on, put our PDFs on to charge EPT and asked her to summarise it for us.",
+      "confidence": "high"
+    }
+  ],
+  "S12": [
+    {
+      "tool": "ChatGPT_plus",
+      "task": "translation",
+      "evidence": "Before this course started I normally just use it for translation",
+      "confidence": "medium"
+    },
+    {
+      "tool": "ChatGPT_plus",
+      "task": "grammar_polish",
+      "evidence": "so I'll use chatbot to help me to proofreading, to to check in with my grandma are also changing the tone that I should use.",
+      "confidence": "medium"
+    },
+    {
+      "tool": "ChatGPT_plus",
+      "task": "weekly_tasks",
+      "evidence": "And once this class started, I use it. To basically to help me with the weekly submissions.",
+      "confidence": "medium"
+    },
+    {
+      "tool": "ChatGPT_plus",
+      "task": "weekly_tasks",
+      "evidence": "I think for this question I normally use charge BT for the weekly submission",
+      "confidence": "high"
+    },
+    {
+      "tool": "ChatGPT_plus",
+      "task": "individual_assignment",
+      "evidence": "I think for this question I normally use charge BT for the weekly submission and also my assignment two",
+      "confidence": "high"
+    },
+    {
+      "tool": "ChatGPT_plus",
+      "task": "group_assignment",
+      "evidence": "I think for this question I normally use charge BT for the weekly submission and also my assignment two and the group assignments",
+      "confidence": "high"
+    },
+    {
+      "tool": "ChatGPT_plus",
+      "task": "brainstorming",
+      "evidence": "especially when I try to brainstorm me or get the overview of the some topics that I'm not familiar with.",
+      "confidence": "high"
+    },
+    {
+      "tool": "ChatGPT_plus",
+      "task": "research",
+      "evidence": "I probably like still I will still like start with using charge BT to get the overview but I prefer to do my own like research to understand the topic.",
+      "confidence": "medium"
+    }
+  ],
+  "S13": [
+    {
+      "tool": "ChatGPT_free",
+      "task": "summarising",
+      "evidence": "When I submit her, when I get a file I I can. PDF or word files I can send. I can upload it into Chatter GPG so that I can learn some. Make let him to make a conclusion for me to help me to get a better understanding, to reduce my time.",
+      "confidence": "high"
+    },
+    {
+      "tool": "ChatGPT_free",
+      "task": "translation",
+      "evidence": "and also I am international student. I will often it will often helps me to. Gets get through. Some. Often led him to help me to translate into my. My language. My country into, such as in I will translate into Chinese",
+      "confidence": "medium"
+    },
+    {
+      "tool": "ChatGPT_free",
+      "task": "brainstorming",
+      "evidence": "I will put this questions into the GP TS or or something else. The AI tool they told me that I can. I can do something from from different. Different part or different topic that I didn't I didn't notice or I didn't know.",
+      "confidence": "medium"
+    },
+    {
+      "tool": "ChatGPT_free",
+      "task": "individual_assignment",
+      "evidence": "Wiring the assignment 2. It helps me to make a. Better frying for the for this. This this assignment. For like how to? How to make a compare with how many words for the different task and how to make the whole work assignment become more? It seems like a seems better",
+      "confidence": "medium"
+    }
+  ],
+  "S14": [
+    {
+      "tool": "ChatGPT_free",
+      "task": "brainstorming",
+      "evidence": "I will quickly ask GPD about how how this the first step. Like that I can quickly get into the project",
+      "confidence": "high"
+    },
+    {
+      "tool": "ChatGPT_free",
+      "task": "research",
+      "evidence": "So I will ask check GBD about like. What kind of stakeholders will usually involved in these kind of projects",
+      "confidence": "high"
+    },
+    {
+      "tool": "ChatGPT_free",
+      "task": "reference_finding",
+      "evidence": "As chat gvd to give me some references that I can. Go for the like, continue with my work",
+      "confidence": "high"
+    },
+    {
+      "tool": "ChatGPT_free",
+      "task": "group_assignment",
+      "evidence": "We like we only use ChatGPT for the like the beginning of the project. Like when we are first gathering our ideas together that we leverage generative AI to to know more about how to like what is our first step.",
+      "confidence": "high"
+    },
+    {
+      "tool": "Copilot",
+      "task": "reference_finding",
+      "evidence": "For me, I think there are two strands that generative AI tools can help me with my projects. The first one is, I think, generative AI, especially copilot, is very strong in fighting source references.",
+      "confidence": "medium"
+    },
+    {
+      "tool": "Copilot",
+      "task": "reference_finding",
+      "evidence": "if I'm leveraging copilot and then I when I found a maybe some academic article that I want to reference in my in my project and I can easy to just copy past some statement to copilot and quickly find the like a suitable references that I can use in my project.",
+      "confidence": "high"
+    },
+    {
+      "tool": "ChatGPT_free",
+      "task": "grammar_polish",
+      "evidence": "But I think with ChatGPT I think it is like more easily to and quickly to effectively find out all the mistake you have made and. In this kind of like. Like when leveraging ChatGPT to to do for some refining",
+      "confidence": "high"
+    },
+    {
+      "tool": "ChatGPT_plus",
+      "task": "reference_finding",
+      "evidence": "I think I think ChatGPT right now. I'm not sure if it is because I have subscribed the 404 module, but right now they do have provide some link reference link for for the for the answering.",
+      "confidence": "medium"
+    },
+    {
+      "tool": "ChatGPT_free",
+      "task": "brainstorming",
+      "evidence": "I will just. Printing a plump and ask ChatGPT about how I can start doing this project",
+      "confidence": "high"
+    },
+    {
+      "tool": "ChatGPT_free",
+      "task": "grammar_polish",
+      "evidence": "I also asked Jbd about some like refining of my paragraph",
+      "confidence": "high"
+    }
+  ],
+  "S15": [
+    {
+      "tool": "ChatGPT_free",
+      "task": "grammar_polish",
+      "evidence": "I before the semesters starts I also use chativity and copilot before, and usually it'll be for refining or improving my my paragraph or any kind of resume, cover letter or even some in my academic. Research as well.",
+      "confidence": "high"
+    },
+    {
+      "tool": "Copilot",
+      "task": "grammar_polish",
+      "evidence": "I before the semesters starts I also use chativity and copilot before, and usually it'll be for refining or improving my my paragraph or any kind of resume, cover letter or even some in my academic. Research as well.",
+      "confidence": "high"
+    },
+    {
+      "tool": "Copilot",
+      "task": "group_assignment",
+      "evidence": "for the group assignment we are mainly use generative AI, specifically copilot for the final assignment, which is in Group",
+      "confidence": "high"
+    },
+    {
+      "tool": "ChatGPT_free",
+      "task": "brainstorming",
+      "evidence": "we actually just only use ChatGPT when we want to brainstorm. At first.",
+      "confidence": "high"
+    },
+    {
+      "tool": "ChatGPT_free",
+      "task": "group_assignment",
+      "evidence": "we don't rely on the chativity for the group assignment, only for the beginning when brainstorming and at the end for refining language, yeah.",
+      "confidence": "medium"
+    },
+    {
+      "tool": "ChatGPT_free",
+      "task": "grammar_polish",
+      "evidence": "we don't rely on the chativity for the group assignment, only for the beginning when brainstorming and at the end for refining language, yeah.",
+      "confidence": "high"
+    },
+    {
+      "tool": "Copilot",
+      "task": "reference_finding",
+      "evidence": "copilot. I use copilot for compiling resources, so I can easily I can easily look up articles when probably we have like a task that we need to have references for application of drones.",
+      "confidence": "high"
+    },
+    {
+      "tool": "ChatGPT_free",
+      "task": "research",
+      "evidence": "For example, I will use. I would prefer captivity for quick explanation.",
+      "confidence": "medium"
+    },
+    {
+      "tool": "ChatGPT_free",
+      "task": "translation",
+      "evidence": "For example, I probably need to translate between different kind of languages and they really look up and generate like the result is really relevant.",
+      "confidence": "medium"
+    },
+    {
+      "tool": "ChatGPT_free",
+      "task": "summarising",
+      "evidence": "the chativity can help me compile resources and summarise everything",
+      "confidence": "medium"
+    }
+  ],
+  "S2": [
+    {
+      "tool": "Copilot",
+      "task": "weekly_tasks",
+      "evidence": "I think like for we had weekly submissions. I think all of us used. Copilot in all the weeks.",
+      "confidence": "high"
+    },
+    {
+      "tool": "Copilot",
+      "task": "weekly_tasks",
+      "evidence": "I mean we had weekly submissions, so each week we had different task so for that. I think all of us have used copilot and we have referenced it.",
+      "confidence": "high"
+    },
+    {
+      "tool": "Copilot",
+      "task": "brainstorming",
+      "evidence": "So a copilot like we have because we have to create low fidelity models. So in that we should have the features or the. What the the screens and all. So for that to get the idea like what screens do we need to add. What would be the better features and or probably we just took the headings like just the. Broader headings and then we saw, like we googled it up and then we saw the other companies or whatever, like how they have that that feature and all and then. We developed our own model.",
+      "confidence": "medium"
+    },
+    {
+      "tool": "Copilot",
+      "task": "group_assignment",
+      "evidence": "So a copilot like we have because we have to create low fidelity models. So in that we should have the features or the. What the the screens and all. So for that to get the idea like what screens do we need to add. What would be the better features and or probably we just took the headings like just the. Broader headings and then we saw, like we googled it up and then we saw the other companies or whatever, like how they have that that feature and all and then. We developed our own model.",
+      "confidence": "medium"
+    }
+  ],
+  "S4": [
+    {
+      "tool": "ChatGPT_free",
+      "task": "brainstorming",
+      "evidence": "So sometime we will just like ask to chat to BT to give us some options. So we can just discuss which one is better.",
+      "confidence": "medium"
+    }
+  ],
+  "S3": [
+    {
+      "tool": "Copilot",
+      "task": "coding",
+      "evidence": "I've always gotten copilot to just do the the inefficient tasks that you I would say I'll delete delete every sort of iteration of this particular function because I changed my mind, I wanted to. I didn't like the function or change the placeholder or update the name. Or can you write me a function to do XYZ?",
+      "confidence": "high"
+    },
+    {
+      "tool": "ChatGPT_plus",
+      "task": "coding",
+      "evidence": "I've used it in coding subjects where I've had it code up. I've had it code up a full project in before and I've used that as a framework. To create my own project.",
+      "confidence": "medium"
+    },
+    {
+      "tool": "ChatGPT_plus",
+      "task": "summarising",
+      "evidence": "It helps me dissect existing articles, so I have if I have an article in front of me that I have to read which is maybe 50 pages long, all I need to do is copy it and paste it into the into GPT and ask it for the main. Points",
+      "confidence": "high"
+    },
+    {
+      "tool": "ChatGPT_free",
+      "task": "translation",
+      "evidence": "My group I I only had one other group member and she did use ChatGPT, but she used ChatGPT to convert her assignments because she's Chinese. So she she used ChatGPT to. To convert the way she so she would write her part of the assignments and then she would use ChatGPT to clean her up.",
+      "confidence": "medium"
+    },
+    {
+      "tool": "ChatGPT_free",
+      "task": "grammar_polish",
+      "evidence": "My group I I only had one other group member and she did use ChatGPT, but she used ChatGPT to convert her assignments because she's Chinese. So she she used ChatGPT to. To convert the way she so she would write her part of the assignments and then she would use ChatGPT to clean her up.",
+      "confidence": "medium"
+    },
+    {
+      "tool": "ChatGPT_free",
+      "task": "group_assignment",
+      "evidence": "This. Person you in our group assignment. He used ChatGPT to write up his entire assignment, and he did this within half an hour.",
+      "confidence": "high"
+    },
+    {
+      "tool": "ChatGPT_free",
+      "task": "individual_assignment",
+      "evidence": "I know of a few students who use ChatGPT to write up the entire individual segment, yes.",
+      "confidence": "medium"
+    },
+    {
+      "tool": "ChatGPT_free",
+      "task": "research",
+      "evidence": "I ask it to do Google searches. I'd ask it to do research",
+      "confidence": "high"
+    }
+  ],
+  "S5": [
+    {
+      "tool": "ChatGPT_free",
+      "task": "translation",
+      "evidence": "there was one Chinese girl who used to have some issues. The translation and ChatGPT helped her a lot",
+      "confidence": "high"
+    },
+    {
+      "tool": "ChatGPT_free",
+      "task": "translation",
+      "evidence": "whenever I try to speak something or whenever I try to say something, I think about it in Bangla. And then I translate it in my head and then I speak in English. So it takes a bit of a bit of a time, you know like. More processor power if it makes makes sense. So that part where you have to think where you have to, you know, make sure that whether this translation is perfect or not a ChatGPT helps in this case a lot",
+      "confidence": "high"
+    },
+    {
+      "tool": "ChatGPT_free",
+      "task": "brainstorming",
+      "evidence": "K So for the first part, I think it's really important to use shared GPT for brainstorming sessions.",
+      "confidence": "high"
+    },
+    {
+      "tool": "ChatGPT_free",
+      "task": "brainstorming",
+      "evidence": "To narrow down what you actually want or what you're actually planning to do, share GPD does that for you. And to be honest, I'd use them all the time. If I need it help in generating ideas",
+      "confidence": "high"
+    },
+    {
+      "tool": "ChatGPT_free",
+      "task": "group_assignment",
+      "evidence": "when I started working on. My project, especially the group project I I threw some random ideas to my team mates and they used my ideas and then they used it to use the Proms in ChatGPT so and then they got more details on what I whatever I was planning to do.",
+      "confidence": "medium"
+    }
+  ],
+  "S6": [
+    {
+      "tool": "ChatGPT_free",
+      "task": "summarising",
+      "evidence": "I will just type in the ChatGPT about my. This is my course and this is what my teacher taught me. And all of that. And Saturday would summarize everything in there.",
+      "confidence": "high"
+    },
+    {
+      "tool": "ChatGPT_free",
+      "task": "weekly_tasks",
+      "evidence": "I use that for and also for in the weekly submission assignments. I used to ChatGPT and copilot both because.",
+      "confidence": "high"
+    },
+    {
+      "tool": "Copilot",
+      "task": "weekly_tasks",
+      "evidence": "I use that for and also for in the weekly submission assignments. I used to ChatGPT and copilot both because.",
+      "confidence": "high"
+    },
+    {
+      "tool": "ChatGPT_free",
+      "task": "brainstorming",
+      "evidence": "If I use this iggpi I just charge it to answer the my questions just the way I use it. If I. Yes, it's quite good for Ben Stroman and giving ideas. Directly use the ChatGPT.",
+      "confidence": "high"
+    },
+    {
+      "tool": "ChatGPT_free",
+      "task": "brainstorming",
+      "evidence": "At first I will. I'll concert with the group and if. If if we get the different kinds of ideas, and if we do not find any ideas, then I would refer to the ChatGPT.",
+      "confidence": "high"
+    },
+    {
+      "tool": "Copilot",
+      "task": "group_assignment",
+      "evidence": "since we used. Copilot in a group project",
+      "confidence": "high"
+    },
+    {
+      "tool": "ChatGPT_free",
+      "task": "individual_assignment",
+      "evidence": "The first thing is obviously the questions because the questions sometimes is very understandable. So charge DP could even elaborate what? Our assignment is asking us to do so.",
+      "confidence": "medium"
+    },
+    {
+      "tool": "ChatGPT_free",
+      "task": "individual_assignment",
+      "evidence": "Oh yeah, first thing is to elaborate the questions and also the 2nd is in what way we can write the questions I I mean write the answers if this is the questions then the modules will be this. If I am doing the presentations then the topic can be. The topic for every presentation slides can be this so. That is how I use the ChatGPT also.",
+      "confidence": "medium"
+    },
+    {
+      "tool": "ChatGPT_free",
+      "task": "idea_validation",
+      "evidence": "In ethical way is that sometimes we just wanted. If our idea is correct or not. I have done it many times. It if our point of view is correct or not. I have used for that too",
+      "confidence": "medium"
+    },
+    {
+      "tool": "ChatGPT_free",
+      "task": "brainstorming",
+      "evidence": "but mostly we used to use the charge Depay in enabling enterprise because it was kind of. Brainstorming type of questions in enabling enterprise.",
+      "confidence": "medium"
+    }
+  ],
+  "S7": [
+    {
+      "tool": "Copilot",
+      "task": "research",
+      "evidence": "So first thing is of course your own judgement is now will play a crucial role. But when it comes to just a Fact Check, I think. Going on certain websites which will which are specifically dedicated to giving out that information, it's good to cross check the information that's generated by. Oh, so with copilot it it generally generates a link, so even if it's writing the name of the organisation, it would be in a link form.",
+      "confidence": "medium"
+    }
+  ],
+  "S8": [],
+  "S9": [
+    {
+      "tool": "ChatGPT_free",
+      "task": "research",
+      "evidence": "I use charger PT, but only limited to use to searching for information.",
+      "confidence": "high"
+    },
+    {
+      "tool": "ChatGPT_free",
+      "task": "research",
+      "evidence": "before the semester I just used the ChatGPT to find some information, yes.",
+      "confidence": "high"
+    },
+    {
+      "tool": "ChatGPT_free",
+      "task": "brainstorming",
+      "evidence": "I have used the the the tragedy to clarify concepts. General ideas for the assessments and analysis case studies.",
+      "confidence": "medium"
+    },
+    {
+      "tool": "ChatGPT_free",
+      "task": "research",
+      "evidence": "For example I have used chargeability to explore business analysis in the context for digital transformation and to review and discuss.",
+      "confidence": "medium"
+    },
+    {
+      "tool": "ChatGPT_free",
+      "task": "research",
+      "evidence": "so the tragedy helps. Uh may gather research materials and offer suggest to improve my assessments.",
+      "confidence": "medium"
+    },
+    {
+      "tool": "ChatGPT_free",
+      "task": "research",
+      "evidence": "the general AI tourism, like the charity BT and the compiler can maximum the collection or more the information",
+      "confidence": "medium"
+    },
+    {
+      "tool": "Copilot",
+      "task": "research",
+      "evidence": "the general AI tourism, like the charity BT and the compiler can maximum the collection or more the information",
+      "confidence": "medium"
+    },
+    {
+      "tool": "ChatGPT_free",
+      "task": "research",
+      "evidence": "Especially when doing some in depth research. I will ask tragically for suggestions and directions",
+      "confidence": "medium"
+    },
+    {
+      "tool": "ChatGPT_free",
+      "task": "brainstorming",
+      "evidence": "I use chargeability in a limited way mostly other, since since tent provide ideas suggests and have open my thinking.",
+      "confidence": "medium"
+    }
+  ],
+  "S10": [
+    {
+      "tool": "ChatGPT_free",
+      "task": "brainstorming",
+      "evidence": "To help me generate sort of almost like a skeleton for how I might then proceed with writing, for example a bid response, things like that. Something that would give me a general framework that would that would sort of help me then fill it out later.",
+      "confidence": "medium"
+    },
+    {
+      "tool": "ChatGPT_free",
+      "task": "reference_finding",
+      "evidence": "one of the things I did try for one of the assignments, try grabbing stuff, but again, it would make a claim. And then for the IT did provide a reference, but when I chased that reference down, I found it to be false anyways",
+      "confidence": "low"
+    },
+    {
+      "tool": "ChatGPT_free",
+      "task": "coding",
+      "evidence": "I think one time I even asked it to, you know write me or give me a random number to assign to people and you know write write a programme so that some we could have like a dice roll as to who was going to go first in doing something",
+      "confidence": "medium"
+    }
+  ],
+  "S11": [
+    {
+      "tool": "ChatGPT_free",
+      "task": "coding",
+      "evidence": "so chanchapidi was my only mentor for that subject, so.",
+      "confidence": "medium"
+    },
+    {
+      "tool": "ChatGPT_free",
+      "task": "coding",
+      "evidence": "Yeah, I mean, I I asked Charger PD to write the code and at the same time I asked Charger PD to tell me how to use this piece of code.",
+      "confidence": "high"
+    },
+    {
+      "tool": "ChatGPT_free",
+      "task": "weekly_tasks",
+      "evidence": "So sometimes I just like post in the question what was asked at what was asked by then. And I just ask the ChatGPT to make 5 versions of answer for this question and I just pick one which was favourite and yeah, and I just spoke it.",
+      "confidence": "high"
+    },
+    {
+      "tool": "Copilot",
+      "task": "reference_finding",
+      "evidence": "so definitely I use copilot where I wanted the references and the right links.",
+      "confidence": "high"
+    },
+    {
+      "tool": "ChatGPT_free",
+      "task": "brainstorming",
+      "evidence": "So content is originally mine, but then I ask child GPD either I ask it for the idea or I ask it to reframe the paragraphs.",
+      "confidence": "high"
+    },
+    {
+      "tool": "ChatGPT_free",
+      "task": "grammar_polish",
+      "evidence": "So content is originally mine, but then I ask child GPD either I ask it for the idea or I ask it to reframe the paragraphs.",
+      "confidence": "high"
+    }
+  ]
+}
